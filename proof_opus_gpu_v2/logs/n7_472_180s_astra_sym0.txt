@@ -1,0 +1,20 @@
+# v2 n=7 init=472 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=1.33s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128, "SYM": 0}
+# tables=..\proof_opus_gpu\tables\n7 prices P=astra-default H=astra-default kernel=kernel_v3.cu
+t=    10.1s nodes=2.1931e+10 rate= 2169.49M/s active=29184 queue=17776 budget=14160 best=472 launches=74 splits=10
+t=    20.2s nodes=4.4325e+10 rate= 2195.25M/s active=29184 queue=17353 budget=14093 best=472 launches=141 splits=10
+t=    30.3s nodes=6.6806e+10 rate= 2206.87M/s active=29184 queue=17021 budget=14116 best=472 launches=208 splits=10
+t=    40.4s nodes=8.9339e+10 rate= 2214.07M/s active=29184 queue=16786 budget=14265 best=472 launches=275 splits=10
+t=    50.4s nodes=1.1165e+11 rate= 2213.79M/s active=29184 queue=16603 budget=14067 best=472 launches=342 splits=10
+t=    60.5s nodes=1.3397e+11 rate= 2213.94M/s active=29184 queue=16422 budget=14199 best=472 launches=409 splits=10
+t=    70.6s nodes=1.5629e+11 rate= 2213.77M/s active=29184 queue=16198 budget=13812 best=472 launches=476 splits=10
+t=    80.7s nodes=1.7884e+11 rate= 2216.73M/s active=29184 queue=16012 budget=14228 best=472 launches=543 splits=10
+t=    90.8s nodes=2.0108e+11 rate= 2215.22M/s active=29184 queue=15821 budget=13567 best=472 launches=610 splits=10
+t=   100.9s nodes=2.2344e+11 rate= 2215.53M/s active=29184 queue=15644 budget=13572 best=472 launches=677 splits=10
+t=   110.9s nodes=2.4578e+11 rate= 2215.66M/s active=29184 queue=15486 budget=13763 best=472 launches=744 splits=10
+t=   121.0s nodes=2.6812e+11 rate= 2215.68M/s active=29184 queue=15347 budget=13804 best=472 launches=811 splits=10
+t=   131.1s nodes=2.9069e+11 rate= 2217.59M/s active=29184 queue=15197 budget=14265 best=472 launches=878 splits=10
+t=   141.2s nodes=3.1304e+11 rate= 2217.49M/s active=29184 queue=15058 budget=14065 best=472 launches=945 splits=10
+t=   151.2s nodes=3.3540e+11 rate= 2217.55M/s active=29184 queue=14922 budget=14116 best=472 launches=1012 splits=10
+t=   161.3s nodes=3.5771e+11 rate= 2217.26M/s active=29184 queue=14806 budget=13800 best=472 launches=1079 splits=10
+t=   171.4s nodes=3.8016e+11 rate= 2217.85M/s active=29184 queue=14649 budget=14072 best=472 launches=1146 splits=10
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 399673868076, "cuts": 112440995474, "leaves": 154007881455, "symskips": 0, "roots": [0, 1, 2, 3], "wall": 180.13841200000024, "rate_M": 2218.7042932076, "identity": null, "launches": 1204, "splits": 10, "threads": 29184, "hollow": true, "peakMiB": 1717, "regs": 80, "setup": 1.33}

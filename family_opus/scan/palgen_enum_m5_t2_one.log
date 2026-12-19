@@ -1,0 +1,601 @@
+P=('T', '0') resets=[(('T', '0'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=29422636 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '1'), ('B', '-2'))] designs=0 bestM=0 DONE nodes=28031530 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', 'c'), ('B', 'c'))] designs=0 bestM=0 DONE nodes=29589937 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '-2'), ('B', '1'))] designs=0 bestM=0 DONE nodes=32000043 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('T', '-1'), ('B', '0'))] designs=30 bestM=4 DONE nodes=35825946 accepted=105 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=47683971 accepted=0 time=0.4s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=46840592 accepted=0 time=0.4s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=47462146 accepted=0 time=0.4s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=51023268 accepted=0 time=0.4s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=36842048 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=31632468 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=31894134 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=33434172 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=36074975 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=40404771 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '0'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=40404771 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=39275676 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', 'c'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=40188045 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('L', '1'))] designs=0 bestM=0 DONE nodes=42786680 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=47849710 accepted=0 time=0.4s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('B', '-1')), (('T', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=24749683 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('B', '-1')), (('T', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=23319045 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('B', '-1')), (('T', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=22766267 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('B', '-1')), (('T', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23013776 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '-1'), ('B', '-1')), (('T', '0'), ('B', '0'))] designs=0 bestM=0 DONE nodes=19381262 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '-2'), ('B', '-1')), (('T', '0'), ('B', '1'))] designs=0 bestM=0 DONE nodes=17952599 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '0'), ('B', 'c')), (('T', 'c'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=16961630 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('T', '0'), ('B', '-2')), (('T', '1'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=16176635 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('B', '-1')), (('T', '0'), ('L', '0'))] designs=0 bestM=0 DONE nodes=24085789 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('B', '-1')), (('T', '0'), ('L', '1'))] designs=0 bestM=0 DONE nodes=21923492 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', 'c'), ('B', '-1')), (('T', '0'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=20768505 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '1'), ('B', '-1')), (('T', '0'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=20210122 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '0'), ('B', '-1')), (('T', '0'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=20254856 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('B', '-1')), (('T', '0'), ('R', '0'))] designs=0 bestM=0 DONE nodes=22179466 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('B', '-1')), (('T', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=20307527 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('B', '-1')), (('T', '0'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=19059138 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('B', '-1')), (('T', '0'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=18131434 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('B', '-1')), (('T', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=17466099 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('B', '-2')), (('T', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=17863877 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('B', '-2')), (('T', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=21173192 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('B', '-2')), (('T', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=19902877 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('B', '-2')), (('T', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=19683695 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '-1'), ('B', '-2')), (('T', '1'), ('B', '0'))] designs=0 bestM=0 DONE nodes=18731877 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '-2'), ('B', '-2')), (('T', '1'), ('B', '1'))] designs=0 bestM=0 DONE nodes=17480463 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('T', '1'), ('B', 'c')), (('T', 'c'), ('B', '-2'))] designs=0 bestM=0 DONE nodes=16730810 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('B', '-2')), (('T', '1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=24371571 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('B', '-2')), (('T', '1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=21844166 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', 'c'), ('B', '-2')), (('T', '1'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=20543015 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '1'), ('B', '-2')), (('T', '1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=19814845 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '0'), ('B', '-2')), (('T', '1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=19600666 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('B', '-2')), (('T', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=19119234 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('B', '-2')), (('T', '1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18037690 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('B', '-2')), (('T', '1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17331441 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('B', '-2')), (('T', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16827872 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('B', '-2')), (('T', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16480856 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('B', 'c')), (('T', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=23238537 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('B', 'c')), (('T', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=25366939 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('B', 'c')), (('T', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=20436472 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('B', 'c')), (('T', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=19809897 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '-1'), ('B', 'c')), (('T', 'c'), ('B', '0'))] designs=0 bestM=0 DONE nodes=19071762 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '-2'), ('B', 'c')), (('T', 'c'), ('B', '1'))] designs=0 bestM=0 DONE nodes=17738702 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('B', 'c')), (('T', 'c'), ('L', '0'))] designs=0 bestM=0 DONE nodes=26686414 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('B', 'c')), (('T', 'c'), ('L', '1'))] designs=0 bestM=0 DONE nodes=23467408 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', 'c'), ('B', 'c')), (('T', 'c'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=21726996 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '1'), ('B', 'c')), (('T', 'c'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=20651816 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '0'), ('B', 'c')), (('T', 'c'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=20134835 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('B', 'c')), (('T', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=19069223 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('B', 'c')), (('T', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18086472 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('B', 'c')), (('T', 'c'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17457359 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('B', 'c')), (('T', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=17024687 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('B', 'c')), (('T', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16748911 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('B', '1')), (('T', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=29088984 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('B', '1')), (('T', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=29520068 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('B', '1')), (('T', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=23697525 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('B', '1')), (('T', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=20861566 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('T', '-1'), ('B', '1')), (('T', '-2'), ('B', '0'))] designs=0 bestM=0 DONE nodes=19815245 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('B', '1')), (('T', '-2'), ('L', '0'))] designs=0 bestM=0 DONE nodes=29647995 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('B', '1')), (('T', '-2'), ('L', '1'))] designs=0 bestM=0 DONE nodes=25548348 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', 'c'), ('B', '1')), (('T', '-2'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=23251050 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '1'), ('B', '1')), (('T', '-2'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=21732802 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '0'), ('B', '1')), (('T', '-2'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=20818701 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('B', '1')), (('T', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=19488273 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('B', '1')), (('T', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18495592 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('B', '1')), (('T', '-2'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17878104 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('B', '1')), (('T', '-2'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=17475782 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('B', '1')), (('T', '-2'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=17250741 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('B', '0')), (('T', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=35862121 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('B', '0')), (('T', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=35402094 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('B', '0')), (('T', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=28390612 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('B', '0')), (('T', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=24285493 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('B', '0')), (('T', '-1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=33620401 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('B', '0')), (('T', '-1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=28315887 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', 'c'), ('B', '0')), (('T', '-1'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=25264839 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '1'), ('B', '0')), (('T', '-1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=23152570 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '0'), ('B', '0')), (('T', '-1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=21704746 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('B', '0')), (('T', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20438647 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('B', '0')), (('T', '-1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=19322832 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('B', '0')), (('T', '-1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=18657996 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('B', '0')), (('T', '-1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=18258451 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('B', '0')), (('T', '-1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=18081418 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('T', '-1')), (('B', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=41255589 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('T', '-1')), (('B', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=38086761 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('T', 'c')), (('B', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=31347865 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('T', '-2')), (('B', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=28592722 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('L', '0')), (('R', '-1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=38122169 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('L', '1')), (('R', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=33314818 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('L', 'c')), (('R', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=29949787 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('L', '-2')), (('R', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=27009387 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('L', '-1')), (('R', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=24272715 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('R', '0')), (('L', '-1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=24668422 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('R', '1')), (('L', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23791378 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('R', 'c')), (('L', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23099698 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('R', '-2')), (('L', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=22312780 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '0'), ('R', '-1')), (('L', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=21458304 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('T', '-2')), (('B', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=35605891 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('T', '-2')), (('B', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=34763868 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('T', 'c')), (('B', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=29267305 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('L', '0')), (('R', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=36504704 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('L', '1')), (('R', '-2'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=32869412 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('L', 'c')), (('R', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=30623530 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('L', '-2')), (('R', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=28911707 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('L', '-1')), (('R', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=27691116 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('R', '0')), (('L', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=26830202 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('R', '1')), (('L', '-2'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=25212374 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('R', 'c')), (('L', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=23967635 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('R', '-2')), (('L', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=22766321 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '1'), ('R', '-1')), (('L', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=21602515 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('T', 'c')), (('B', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=31337840 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('T', 'c')), (('B', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=33713047 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('L', '0')), (('R', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=36937361 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('L', '1')), (('R', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=34101305 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('L', 'c')), (('R', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=32741403 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('L', '-2')), (('R', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=32071895 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('L', '-1')), (('R', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=32225944 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('R', '0')), (('L', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=30565451 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('R', '1')), (('L', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=27992547 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('R', 'c')), (('L', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=26038571 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('R', '-2')), (('L', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=24266643 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', 'c'), ('R', '-1')), (('L', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=22628986 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('T', '1')), (('B', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=28635166 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('L', '0')), (('R', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=40356678 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('L', '1')), (('R', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=37954142 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('L', 'c')), (('R', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=37335757 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('L', '-2')), (('R', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=37682568 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('L', '-1')), (('R', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=39331239 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('R', '0')), (('L', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=37352086 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('R', '1')), (('L', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=33253299 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('R', 'c')), (('L', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=30185311 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('R', '-2')), (('L', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=27500889 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-2'), ('R', '-1')), (('L', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=25097974 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('L', '0')), (('R', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=33711951 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('L', '1')), (('R', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=33709963 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('L', 'c')), (('R', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=34879510 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('L', '-2')), (('R', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=36758567 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('L', '-1')), (('R', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=39764208 accepted=0 time=0.4s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('R', '0')), (('L', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=42629905 accepted=0 time=0.4s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('R', '1')), (('L', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=37138336 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('R', 'c')), (('L', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=32844439 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('R', '-2')), (('L', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=28918504 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('B', '-1'), ('R', '-1')), (('L', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=25211593 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('L', '1')), (('R', '-2'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=20328894 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('L', 'c')), (('R', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=19094526 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('L', '-2')), (('R', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=18522756 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('L', '-1')), (('R', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=18486124 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('R', '-1')), (('L', '0'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20182429 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('R', '-1')), (('L', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18648586 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('R', 'c')), (('L', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=17703716 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', '0'), ('R', '-2')), (('L', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=17088938 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('L', '0')), (('R', '-1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=23248669 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('L', 'c')), (('R', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=20026026 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('L', '-2')), (('R', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=19013635 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('L', '-1')), (('R', '0'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=18794452 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('R', '-2')), (('L', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20695682 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('R', '-2')), (('L', '1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18972288 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '1'), ('R', 'c')), (('L', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=17973229 accepted=0 time=0.1s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('L', '0')), (('R', '-1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=26250140 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('L', '1')), (('R', '-2'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=21922266 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('L', '-2')), (('R', '1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=20130698 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', 'c'), ('L', '-1')), (('R', '0'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=19473771 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('R', 'c')), (('L', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=21339105 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('R', 'c')), (('L', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=19481238 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('L', '0')), (('R', '-1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=29921755 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('L', '1')), (('R', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=25158763 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('L', 'c')), (('R', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=21982218 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-2'), ('L', '-1')), (('R', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=20766970 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('R', '1')), (('L', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=22286329 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('L', '0')), (('R', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=34627892 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('L', '1')), (('R', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=29528849 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('L', 'c')), (('R', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=25952955 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('L', '-1'), ('L', '-2')), (('R', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=23207110 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('L', '-1')), (('R', '0'), ('L', '0'))] designs=0 bestM=0 DONE nodes=34861680 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('L', '-1')), (('R', '0'), ('L', '1'))] designs=0 bestM=0 DONE nodes=29146550 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '0'), ('L', 'c')), (('R', 'c'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=26093402 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '0'), ('L', '-2')), (('R', '1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=24481521 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('L', '-2')), (('R', '1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=32196637 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('L', '-2')), (('R', '1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=27069019 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '1'), ('L', 'c')), (('R', 'c'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=24560425 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('L', 'c')), (('R', 'c'), ('L', '0'))] designs=0 bestM=0 DONE nodes=30873870 accepted=0 time=0.3s limit_hit=0
+P=('T', '0') resets=[(('R', '-2'), ('L', 'c')), (('R', 'c'), ('L', '1'))] designs=0 bestM=0 DONE nodes=26203520 accepted=0 time=0.2s limit_hit=0
+P=('T', '0') resets=[(('R', '-1'), ('L', '1')), (('R', '-2'), ('L', '0'))] designs=0 bestM=0 DONE nodes=30743871 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('T', '0'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=28031555 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('T', '1'), ('B', '-2'))] designs=0 bestM=0 DONE nodes=25720184 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('T', 'c'), ('B', 'c'))] designs=0 bestM=0 DONE nodes=25758182 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('T', '-2'), ('B', '1'))] designs=0 bestM=0 DONE nodes=28237286 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('T', '-1'), ('B', '0'))] designs=0 bestM=0 DONE nodes=32000935 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=46554913 accepted=0 time=0.4s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=45696148 accepted=0 time=0.4s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=46442070 accepted=0 time=0.4s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=32357056 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=50513165 accepted=0 time=0.4s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=31894134 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=31651818 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=32804850 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=35149584 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=39275676 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('R', '0'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=36074975 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('R', '1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=35149584 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('R', 'c'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=35998350 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('L', '1'))] designs=0 bestM=0 DONE nodes=38323566 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=42786680 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('B', '-1')), (('T', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=15848317 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('B', '-1')), (('T', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=24140196 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('B', '-1')), (('T', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=21825066 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('B', '-1')), (('T', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=21482958 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('T', '-1'), ('B', '-1')), (('T', '0'), ('B', '0'))] designs=0 bestM=0 DONE nodes=16141492 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('T', '-2'), ('B', '-1')), (('T', '0'), ('B', '1'))] designs=0 bestM=0 DONE nodes=15338655 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('T', '0'), ('B', 'c')), (('T', 'c'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=14941934 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('T', '0'), ('B', '-2')), (('T', '1'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=15197325 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('B', '-1')), (('T', '0'), ('L', '0'))] designs=0 bestM=0 DONE nodes=18702229 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('B', '-1')), (('T', '0'), ('L', '1'))] designs=0 bestM=0 DONE nodes=17508892 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', 'c'), ('B', '-1')), (('T', '0'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=16845429 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '1'), ('B', '-1')), (('T', '0'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=16520818 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '0'), ('B', '-1')), (('T', '0'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=16546344 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('B', '-1')), (('T', '0'), ('R', '0'))] designs=0 bestM=0 DONE nodes=19830591 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('B', '-1')), (('T', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18034389 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('B', '-1')), (('T', '0'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=16874148 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('B', '-1')), (('T', '0'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16008129 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('B', '-1')), (('T', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=15352265 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('B', '-2')), (('T', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=22623850 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('B', '-2')), (('T', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=21914742 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('B', '-2')), (('T', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=21175653 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('B', '-2')), (('T', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=21333526 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('T', '-1'), ('B', '-2')), (('T', '1'), ('B', '0'))] designs=0 bestM=0 DONE nodes=16881234 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('T', '-2'), ('B', '-2')), (('T', '1'), ('B', '1'))] designs=0 bestM=0 DONE nodes=15506658 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('T', '1'), ('B', 'c')), (('T', 'c'), ('B', '-2'))] designs=0 bestM=0 DONE nodes=14532069 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('B', '-2')), (('T', '1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=21512895 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('B', '-2')), (('T', '1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=19607377 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', 'c'), ('B', '-2')), (('T', '1'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=18530107 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '1'), ('B', '-2')), (('T', '1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=17949657 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '0'), ('B', '-2')), (('T', '1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=17870007 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('B', '-2')), (('T', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20501045 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('B', '-2')), (('T', '1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18757528 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('B', '-2')), (('T', '1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17653604 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('B', '-2')), (('T', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16902240 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('B', '-2')), (('T', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16472365 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('B', 'c')), (('T', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=24743487 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('B', 'c')), (('T', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=15021220 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('B', 'c')), (('T', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=18791575 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('B', 'c')), (('T', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=18028580 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('T', '-1'), ('B', 'c')), (('T', 'c'), ('B', '0'))] designs=0 bestM=0 DONE nodes=15761152 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('T', '-2'), ('B', 'c')), (('T', 'c'), ('B', '1'))] designs=0 bestM=0 DONE nodes=14893268 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('B', 'c')), (('T', 'c'), ('L', '0'))] designs=0 bestM=0 DONE nodes=20245963 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('B', 'c')), (('T', 'c'), ('L', '1'))] designs=0 bestM=0 DONE nodes=18437893 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', 'c'), ('B', 'c')), (('T', 'c'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=17405422 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '1'), ('B', 'c')), (('T', 'c'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=16752297 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '0'), ('B', 'c')), (('T', 'c'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=16438818 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('B', 'c')), (('T', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=17353711 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('B', 'c')), (('T', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=16364386 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('B', 'c')), (('T', 'c'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=15743194 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('B', 'c')), (('T', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=15338004 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('B', 'c')), (('T', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=15129097 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('B', '1')), (('T', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=28106739 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('B', '1')), (('T', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=22505946 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('B', '1')), (('T', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=22380056 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('B', '1')), (('T', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=18733355 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('T', '-1'), ('B', '1')), (('T', '-2'), ('B', '0'))] designs=0 bestM=0 DONE nodes=16399074 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('B', '1')), (('T', '-2'), ('L', '0'))] designs=0 bestM=0 DONE nodes=22718093 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('B', '1')), (('T', '-2'), ('L', '1'))] designs=0 bestM=0 DONE nodes=20234070 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', 'c'), ('B', '1')), (('T', '-2'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=18747306 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '1'), ('B', '1')), (('T', '-2'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=17730617 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '0'), ('B', '1')), (('T', '-2'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=17102006 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('B', '1')), (('T', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=17441257 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('B', '1')), (('T', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=16516955 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('B', '1')), (('T', '-2'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=15956401 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('B', '1')), (('T', '-2'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=15616842 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('B', '1')), (('T', '-2'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=15484105 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('B', '0')), (('T', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=33064991 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('B', '0')), (('T', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=30784160 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('B', '0')), (('T', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=26613564 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('B', '0')), (('T', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=22125108 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('B', '0')), (('T', '-1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=26021442 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('B', '0')), (('T', '-1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=22615807 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', 'c'), ('B', '0')), (('T', '-1'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=20517288 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '1'), ('B', '0')), (('T', '-1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=19016028 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '0'), ('B', '0')), (('T', '-1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=17965331 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('B', '0')), (('T', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=18162008 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('B', '0')), (('T', '-1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=17163616 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('B', '0')), (('T', '-1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=16586882 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('B', '0')), (('T', '-1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16271158 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('B', '0')), (('T', '-1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16201550 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('T', '-1')), (('B', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=41996579 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('T', '-1')), (('B', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=36671261 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('T', 'c')), (('B', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=32262962 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('T', '-2')), (('B', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=28446550 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('L', '0')), (('R', '-1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=33193590 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('L', '1')), (('R', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=29343124 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('L', 'c')), (('R', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=26487353 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('L', '-2')), (('R', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23956298 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('L', '-1')), (('R', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=21599073 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('R', '0')), (('L', '-1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23891012 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('R', '1')), (('L', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23346605 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('R', 'c')), (('L', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23143411 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('R', '-2')), (('L', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23030990 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '0'), ('R', '-1')), (('L', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23138755 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('T', '-2')), (('B', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=39949721 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('T', '-2')), (('B', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=29512869 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('T', 'c')), (('B', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=30572193 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('L', '0')), (('R', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=32476578 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('L', '1')), (('R', '-2'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=29448843 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('L', 'c')), (('R', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=27466463 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('L', '-2')), (('R', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=25962104 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('L', '-1')), (('R', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=24940082 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('R', '0')), (('L', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=26478600 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('R', '1')), (('L', '-2'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=25069856 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('R', 'c')), (('L', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=24238084 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('R', '-2')), (('L', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=23666155 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '1'), ('R', '-1')), (('L', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=23453109 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('T', 'c')), (('B', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=42153401 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('T', 'c')), (('B', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=23847138 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('L', '0')), (('R', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=34709378 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('L', '1')), (('R', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=31983104 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('L', 'c')), (('R', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=30540563 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('L', '-2')), (('R', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=29826397 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('L', '-1')), (('R', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=30004163 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('R', '0')), (('L', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=31453327 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('R', '1')), (('L', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=28881926 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('R', 'c')), (('L', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=27260377 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('R', '-2')), (('L', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=26131594 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', 'c'), ('R', '-1')), (('L', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=25577183 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('T', '1')), (('B', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=25636369 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('L', '0')), (('R', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=36044892 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('L', '1')), (('R', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=34945675 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('L', 'c')), (('R', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=34939443 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('L', '-2')), (('R', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=35616296 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('L', '-1')), (('R', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=37312334 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('R', '0')), (('L', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=40782314 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('R', '1')), (('L', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=36754989 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('R', 'c')), (('L', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=33940376 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('R', '-2')), (('L', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=31652825 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-2'), ('R', '-1')), (('L', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=29876939 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('L', '0')), (('R', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=30170146 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('L', '1')), (('R', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=30288360 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('L', 'c')), (('R', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=31195898 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('L', '-2')), (('R', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=32648046 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('L', '-1')), (('R', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=35112358 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('R', '0')), (('L', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=38264480 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('R', '1')), (('L', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=33362425 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('R', 'c')), (('L', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=29618422 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('R', '-2')), (('L', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=26323079 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('B', '-1'), ('R', '-1')), (('L', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=23293745 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('L', '1')), (('R', '-2'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=18106308 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('L', 'c')), (('R', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=17041473 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('L', '-2')), (('R', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16552452 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('L', '-1')), (('R', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16504881 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('R', '-1')), (('L', '0'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20842207 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('R', '-1')), (('L', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18751911 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('R', 'c')), (('L', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=17489551 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '0'), ('R', '-2')), (('L', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16734347 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('L', '0')), (('R', '-1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=20300262 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('L', 'c')), (('R', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=17734254 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('L', '-2')), (('R', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16873801 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('L', '-1')), (('R', '0'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16676902 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('R', '-2')), (('L', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20631374 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('R', '-2')), (('L', '1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18514345 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '1'), ('R', 'c')), (('L', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=17327454 accepted=0 time=0.1s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('L', '0')), (('R', '-1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=22777085 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('L', '1')), (('R', '-2'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=19276501 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('L', '-2')), (('R', '1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17780053 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', 'c'), ('L', '-1')), (('R', '0'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17212671 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('R', 'c')), (('L', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20778254 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('R', 'c')), (('L', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18658737 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('L', '0')), (('R', '-1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=25815753 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('L', '1')), (('R', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=22016268 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('L', 'c')), (('R', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=19320031 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-2'), ('L', '-1')), (('R', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18294833 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('R', '1')), (('L', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=21408642 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('L', '0')), (('R', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=29728335 accepted=0 time=0.3s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('L', '1')), (('R', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=25715728 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('L', 'c')), (('R', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=22725780 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('L', '-1'), ('L', '-2')), (('R', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20358684 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('L', '-1')), (('R', '0'), ('L', '0'))] designs=0 bestM=0 DONE nodes=27341449 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('L', '-1')), (('R', '0'), ('L', '1'))] designs=0 bestM=0 DONE nodes=23526205 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '0'), ('L', 'c')), (('R', 'c'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=21340129 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '0'), ('L', '-2')), (('R', '1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=20139499 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('L', '-2')), (('R', '1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=25712183 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('L', '-2')), (('R', '1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=22189963 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '1'), ('L', 'c')), (('R', 'c'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=20344047 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('L', 'c')), (('R', 'c'), ('L', '0'))] designs=0 bestM=0 DONE nodes=24985191 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-2'), ('L', 'c')), (('R', 'c'), ('L', '1'))] designs=0 bestM=0 DONE nodes=21709224 accepted=0 time=0.2s limit_hit=0
+P=('T', '1') resets=[(('R', '-1'), ('L', '1')), (('R', '-2'), ('L', '0'))] designs=0 bestM=0 DONE nodes=25146491 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', '0'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=29589590 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', '1'), ('B', '-2'))] designs=0 bestM=0 DONE nodes=25757993 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', 'c'), ('B', 'c'))] designs=0 bestM=0 DONE nodes=24678478 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', '-2'), ('B', '1'))] designs=0 bestM=0 DONE nodes=25757993 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', '-1'), ('B', '0'))] designs=0 bestM=0 DONE nodes=29589590 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=47419107 accepted=0 time=0.4s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=46420890 accepted=0 time=0.4s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=31103898 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=46420890 accepted=0 time=0.4s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=47419107 accepted=0 time=0.4s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=33434172 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=32804850 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=33741824 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=35998350 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=40188045 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('R', '0'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=33434172 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('R', '1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=32804850 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('R', 'c'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=33741824 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('L', '1'))] designs=0 bestM=0 DONE nodes=35998350 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=40188045 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('B', '-1')), (('T', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=22855067 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('B', '-1')), (('T', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=24376667 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('B', '-1')), (('T', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=26314309 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('B', '-1')), (('T', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=25279097 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', '-1'), ('B', '-1')), (('T', '0'), ('B', '0'))] designs=0 bestM=0 DONE nodes=15468721 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('T', '-2'), ('B', '-1')), (('T', '0'), ('B', '1'))] designs=0 bestM=0 DONE nodes=14826089 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('T', '0'), ('B', 'c')), (('T', 'c'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=15598780 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('T', '0'), ('B', '-2')), (('T', '1'), ('B', '-1'))] designs=0 bestM=0 DONE nodes=14748660 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('B', '-1')), (('T', '0'), ('L', '0'))] designs=0 bestM=0 DONE nodes=17667521 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('B', '-1')), (('T', '0'), ('L', '1'))] designs=0 bestM=0 DONE nodes=16640161 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', 'c'), ('B', '-1')), (('T', '0'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=16062361 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '1'), ('B', '-1')), (('T', '0'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=15770077 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '0'), ('B', '-1')), (('T', '0'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=15764317 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('B', '-1')), (('T', '0'), ('R', '0'))] designs=0 bestM=0 DONE nodes=21935507 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('B', '-1')), (('T', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=19504947 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('B', '-1')), (('T', '0'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17964505 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('B', '-1')), (('T', '0'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16844307 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('B', '-1')), (('T', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16042308 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('B', '-2')), (('T', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=18706924 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('B', '-2')), (('T', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=14498857 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('B', '-2')), (('T', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=22748981 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('B', '-2')), (('T', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=21404669 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', '-1'), ('B', '-2')), (('T', '1'), ('B', '0'))] designs=0 bestM=0 DONE nodes=14826089 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('T', '-2'), ('B', '-2')), (('T', '1'), ('B', '1'))] designs=0 bestM=0 DONE nodes=14278765 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('T', '1'), ('B', 'c')), (('T', 'c'), ('B', '-2'))] designs=0 bestM=0 DONE nodes=14255011 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('B', '-2')), (('T', '1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=17226427 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('B', '-2')), (('T', '1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=16220220 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', 'c'), ('B', '-2')), (('T', '1'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=15620722 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '1'), ('B', '-2')), (('T', '1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=15276129 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '0'), ('B', '-2')), (('T', '1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=15186069 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('B', '-2')), (('T', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=19086239 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('B', '-2')), (('T', '1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=17420368 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('B', '-2')), (('T', '1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=16400755 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('B', '-2')), (('T', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=15691037 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('B', '-2')), (('T', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=15236954 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('B', 'c')), (('T', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=21399693 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('B', 'c')), (('T', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=21381172 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('B', 'c')), (('T', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=21381172 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('B', 'c')), (('T', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=21399693 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', '-1'), ('B', 'c')), (('T', 'c'), ('B', '0'))] designs=0 bestM=0 DONE nodes=15598780 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('T', '-2'), ('B', 'c')), (('T', 'c'), ('B', '1'))] designs=0 bestM=0 DONE nodes=14255011 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('B', 'c')), (('T', 'c'), ('L', '0'))] designs=0 bestM=0 DONE nodes=20431948 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('B', 'c')), (('T', 'c'), ('L', '1'))] designs=0 bestM=0 DONE nodes=18656508 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', 'c'), ('B', 'c')), (('T', 'c'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=17595387 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '1'), ('B', 'c')), (('T', 'c'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=16950641 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '0'), ('B', 'c')), (('T', 'c'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=16712103 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('B', 'c')), (('T', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=20431948 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('B', 'c')), (('T', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18656508 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('B', 'c')), (('T', 'c'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17595387 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('B', 'c')), (('T', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16950641 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('B', 'c')), (('T', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16712103 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('B', '1')), (('T', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=21404669 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('B', '1')), (('T', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=22748981 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('B', '1')), (('T', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=14498857 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('B', '1')), (('T', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=18706924 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('T', '-1'), ('B', '1')), (('T', '-2'), ('B', '0'))] designs=0 bestM=0 DONE nodes=14748660 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('B', '1')), (('T', '-2'), ('L', '0'))] designs=0 bestM=0 DONE nodes=19086239 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('B', '1')), (('T', '-2'), ('L', '1'))] designs=0 bestM=0 DONE nodes=17420368 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', 'c'), ('B', '1')), (('T', '-2'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=16400755 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '1'), ('B', '1')), (('T', '-2'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=15691037 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('R', '0'), ('B', '1')), (('T', '-2'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=15236954 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('B', '1')), (('T', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=17226427 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('B', '1')), (('T', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=16220220 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('B', '1')), (('T', '-2'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=15620722 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('B', '1')), (('T', '-2'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=15276129 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('B', '1')), (('T', '-2'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=15186069 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('B', '0')), (('T', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=25279097 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('B', '0')), (('T', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=26314309 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('B', '0')), (('T', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=24376667 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('B', '0')), (('T', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=22855067 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('B', '0')), (('T', '-1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=21935507 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('B', '0')), (('T', '-1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=19504947 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', 'c'), ('B', '0')), (('T', '-1'), ('L', 'c'))] designs=0 bestM=0 DONE nodes=17964505 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '1'), ('B', '0')), (('T', '-1'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=16844307 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '0'), ('B', '0')), (('T', '-1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=16042308 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('B', '0')), (('T', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=17667521 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('B', '0')), (('T', '-1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=16640161 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('B', '0')), (('T', '-1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=16062361 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('B', '0')), (('T', '-1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=15770077 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('B', '0')), (('T', '-1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=15764317 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('T', '-1')), (('B', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=38046395 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('T', '-1')), (('B', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=38488770 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('T', 'c')), (('B', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=31786746 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('T', '-2')), (('B', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=32544915 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('L', '0')), (('R', '-1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=33336518 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('L', '1')), (('R', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=29392527 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('L', 'c')), (('R', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=26405841 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('L', '-2')), (('R', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=23765130 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('L', '-1')), (('R', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=21319528 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('R', '0')), (('L', '-1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=25544907 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('R', '1')), (('L', '-2'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=25306170 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('R', 'c')), (('L', 'c'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=25592411 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('R', '-2')), (('L', '1'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=26162985 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '0'), ('R', '-1')), (('L', '0'), ('T', '-1'))] designs=0 bestM=0 DONE nodes=27281792 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('T', '-2')), (('B', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=38488466 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('T', '-2')), (('B', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=38845055 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('T', 'c')), (('B', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=23166700 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('L', '0')), (('R', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=34300016 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('L', '1')), (('R', '-2'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=30785703 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('L', 'c')), (('R', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=28427369 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('L', '-2')), (('R', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=26666540 accepted=0 time=0.4s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('L', '-1')), (('R', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=25513409 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('R', '0')), (('L', '-1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=29682488 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('R', '1')), (('L', '-2'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=28202318 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('R', 'c')), (('L', 'c'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=27638141 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('R', '-2')), (('L', '1'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=27622640 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '1'), ('R', '-1')), (('L', '0'), ('T', '-2'))] designs=0 bestM=0 DONE nodes=28388950 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('T', 'c')), (('B', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=31786746 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('T', 'c')), (('B', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=23166700 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('L', '0')), (('R', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=38669714 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('L', '1')), (('R', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=36090056 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('L', 'c')), (('R', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=34696601 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('L', '-2')), (('R', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=33955825 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('L', '-1')), (('R', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=34038206 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('R', '0')), (('L', '-1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=38669714 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('R', '1')), (('L', '-2'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=36090056 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('R', 'c')), (('L', 'c'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=34696601 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('R', '-2')), (('L', '1'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=33955825 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', 'c'), ('R', '-1')), (('L', '0'), ('T', 'c'))] designs=0 bestM=0 DONE nodes=34038206 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('T', '1')), (('B', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=32544915 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('L', '0')), (('R', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=29682488 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('L', '1')), (('R', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=28202318 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('L', 'c')), (('R', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=27638141 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('L', '-2')), (('R', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=27622640 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('L', '-1')), (('R', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=28388950 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('R', '0')), (('L', '-1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=34300016 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('R', '1')), (('L', '-2'), ('T', '1'))] designs=0 bestM=0 DONE nodes=30785703 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('R', 'c')), (('L', 'c'), ('T', '1'))] designs=0 bestM=0 DONE nodes=28427369 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('R', '-2')), (('L', '1'), ('T', '1'))] designs=0 bestM=0 DONE nodes=26666540 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-2'), ('R', '-1')), (('L', '0'), ('T', '1'))] designs=0 bestM=0 DONE nodes=25513409 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('L', '0')), (('R', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=25544907 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('L', '1')), (('R', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=25306170 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('L', 'c')), (('R', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=25592411 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('L', '-2')), (('R', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=26162985 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('L', '-1')), (('R', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=27281792 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('R', '0')), (('L', '-1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=33336518 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('R', '1')), (('L', '-2'), ('T', '0'))] designs=0 bestM=0 DONE nodes=29392527 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('R', 'c')), (('L', 'c'), ('T', '0'))] designs=0 bestM=0 DONE nodes=26405841 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('R', '-2')), (('L', '1'), ('T', '0'))] designs=0 bestM=0 DONE nodes=23765130 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('B', '-1'), ('R', '-1')), (('L', '0'), ('T', '0'))] designs=0 bestM=0 DONE nodes=21319528 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('L', '1')), (('R', '-2'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=17543464 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('L', 'c')), (('R', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16523405 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('L', '-2')), (('R', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=16043624 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('L', '-1')), (('R', '0'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=15952531 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('R', '-1')), (('L', '0'), ('R', '0'))] designs=0 bestM=0 DONE nodes=23215200 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('R', '-1')), (('L', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=20408001 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('R', 'c')), (('L', 'c'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=18745489 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '0'), ('R', '-2')), (('L', '1'), ('R', '-1'))] designs=0 bestM=0 DONE nodes=17798760 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('L', '0')), (('R', '-1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=19533870 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('L', 'c')), (('R', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=17109368 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('L', '-2')), (('R', '1'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16275947 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('L', '-1')), (('R', '0'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=16043624 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('R', '-2')), (('L', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=22320127 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('R', '-2')), (('L', '1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=19635924 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '1'), ('R', 'c')), (('L', 'c'), ('R', '-2'))] designs=0 bestM=0 DONE nodes=18174778 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('L', '0')), (('R', '-1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=21834634 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('L', '1')), (('R', '-2'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=18564851 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('L', '-2')), (('R', '1'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=17109368 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', 'c'), ('L', '-1')), (('R', '0'), ('R', 'c'))] designs=0 bestM=0 DONE nodes=16523405 accepted=0 time=0.1s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('R', 'c')), (('L', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=22030339 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('R', 'c')), (('L', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=19463057 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('L', '0')), (('R', '-1'), ('R', '1'))] designs=0 bestM=0 DONE nodes=24690607 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('L', '1')), (('R', '-2'), ('R', '1'))] designs=0 bestM=0 DONE nodes=21152047 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('L', 'c')), (('R', 'c'), ('R', '1'))] designs=0 bestM=0 DONE nodes=18564851 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-2'), ('L', '-1')), (('R', '0'), ('R', '1'))] designs=0 bestM=0 DONE nodes=17543464 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('R', '1')), (('L', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=22412251 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('L', '0')), (('R', '-1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=28426036 accepted=0 time=0.3s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('L', '1')), (('R', '-2'), ('R', '0'))] designs=0 bestM=0 DONE nodes=24696055 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('L', 'c')), (('R', 'c'), ('R', '0'))] designs=0 bestM=0 DONE nodes=21837307 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('L', '-1'), ('L', '-2')), (('R', '1'), ('R', '0'))] designs=0 bestM=0 DONE nodes=19533870 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('L', '-1')), (('R', '0'), ('L', '0'))] designs=0 bestM=0 DONE nodes=23215200 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('L', '-1')), (('R', '0'), ('L', '1'))] designs=0 bestM=0 DONE nodes=20408001 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '0'), ('L', 'c')), (('R', 'c'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=18745489 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '0'), ('L', '-2')), (('R', '1'), ('L', '-1'))] designs=0 bestM=0 DONE nodes=17798760 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('L', '-2')), (('R', '1'), ('L', '0'))] designs=0 bestM=0 DONE nodes=22320127 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('L', '-2')), (('R', '1'), ('L', '1'))] designs=0 bestM=0 DONE nodes=19635924 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '1'), ('L', 'c')), (('R', 'c'), ('L', '-2'))] designs=0 bestM=0 DONE nodes=18174778 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('L', 'c')), (('R', 'c'), ('L', '0'))] designs=0 bestM=0 DONE nodes=22030339 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-2'), ('L', 'c')), (('R', 'c'), ('L', '1'))] designs=0 bestM=0 DONE nodes=19463057 accepted=0 time=0.2s limit_hit=0
+P=('T', 'c') resets=[(('R', '-1'), ('L', '1')), (('R', '-2'), ('L', '0'))] designs=0 bestM=0 DONE nodes=22412251 accepted=0 time=0.2s limit_hit=0
+DONE 600 runs 129s

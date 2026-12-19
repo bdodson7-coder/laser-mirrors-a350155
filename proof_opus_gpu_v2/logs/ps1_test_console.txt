@@ -1,0 +1,20 @@
+# table n7_313_422/any_H.bin sha256=80f2961eb2d1818e628406b8349b53b6d99aa7c69ffc5b035e2295cef448e8ae MATCH
+# table n7_313_422/any_P.bin sha256=8284fe30a380d1ab06822dd0a7cb69890ce5bcfe37af17ff612c270ccdb9eaaa MATCH
+# table n7_313_422/free_H.bin sha256=a1c9b1549c1446fb0b3577eca5e12ba48eea56ebb6cedd2a9a3337299dcf305f MATCH
+# table n7_313_422/free_P.bin sha256=5861509051ed8fe9f9655476d4fac0b866c87da1c31b5332fec0f2579d6f0cbe MATCH
+# table n7_313_422/geo.txt sha256=6588eef477fcca1372848ec9d60c3e22d35b0a8d944a4e1284ff617e925bfc70 MATCH
+# v2 n=7 init=640 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=2.92s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128, "FCACHE": 2, "SYM": 1}
+# tables=tables\n7_313_422 prices P=3,1,3 H=4,2,2 kernel=kernel_v3.cu
+t=    10.0s nodes=2.4512e+10 rate= 2447.09M/s active=29184 queue=18088 budget=15574 best=640 launches=73 splits=14
+run_full_7x7_v2: python exited with code -1; resuming from the last checkpoint in 5 s (restart 1 of 20).
+# table n7_313_422/any_H.bin sha256=80f2961eb2d1818e628406b8349b53b6d99aa7c69ffc5b035e2295cef448e8ae MATCH
+# table n7_313_422/any_P.bin sha256=8284fe30a380d1ab06822dd0a7cb69890ce5bcfe37af17ff612c270ccdb9eaaa MATCH
+# table n7_313_422/free_H.bin sha256=a1c9b1549c1446fb0b3577eca5e12ba48eea56ebb6cedd2a9a3337299dcf305f MATCH
+# table n7_313_422/free_P.bin sha256=5861509051ed8fe9f9655476d4fac0b866c87da1c31b5332fec0f2579d6f0cbe MATCH
+# table n7_313_422/geo.txt sha256=6588eef477fcca1372848ec9d60c3e22d35b0a8d944a4e1284ff617e925bfc70 MATCH
+# resumed ckpt\ps1_test.pt: prior wall 10.3s, nodes so far 25,263,857,809
+# v2 n=7 init=640 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=2.96s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128, "FCACHE": 2, "SYM": 1}
+# tables=tables\n7_313_422 prices P=3,1,3 H=4,2,2 kernel=kernel_v3.cu
+t=    20.3s nodes=5.0226e+10 rate= 2469.40M/s active=29184 queue=34016 budget=15353 best=640 launches=141 splits=18
+{"n": 7, "init": 640, "done": true, "best": 640, "nodes": 59546907317, "cuts": 20999429799, "leaves": 18698508412, "symskips": 5, "roots": [0, 1, 2, 3], "wall": 24.583353900001384, "rate_M": 2422.245050826716, "identity": true, "launches": 171, "splits": 29, "threads": 29184, "hollow": true, "peakMiB": 1747, "regs": 80, "setup": 2.96}
+run_full_7x7_v2: search COMPLETE and verified (see the last line of logs\ps1_test.txt).

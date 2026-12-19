@@ -1,0 +1,4 @@
+n=5 gate=0 stride=1 initial=0 done=true best=120 nodes=500292 cuts=111267 leaves=222262 tests=278030 sec=0.195962 Mnodes/s=2.553
+n=5 gate=0 stride=1 initial=0 done=true best=120 nodes=500292 cuts=111267 leaves=222262 tests=278030 sec=0.072736 Mnodes/s=6.878
+n=5 gate=0 stride=1 initial=120 done=true best=120 nodes=429960 cuts=103992 leaves=182649 tests=247311 sec=0.062448 Mnodes/s=6.885
+target=120 proved=true

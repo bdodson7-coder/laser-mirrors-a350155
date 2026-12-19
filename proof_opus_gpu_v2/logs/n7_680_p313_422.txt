@@ -1,0 +1,3 @@
+# v2 n=7 init=680 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=2.04s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128, "FCACHE": 2, "SYM": 1}
+# tables=tables\n7_313_422 prices P=3,1,3 H=4,2,2 kernel=kernel_v3.cu
+{"n": 7, "init": 680, "done": true, "best": 680, "nodes": 9272774804, "cuts": 3496053188, "leaves": 2685796681, "symskips": 5, "roots": [0, 1, 2, 3], "wall": 4.6088449000017135, "rate_M": 2011.952019473806, "identity": true, "launches": 40, "splits": 27, "threads": 29184, "hollow": true, "peakMiB": 1717, "regs": 80, "setup": 2.04}

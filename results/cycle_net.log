@@ -1,0 +1,37 @@
+CycleNet NVIDIA GeForce RTX 3060 Ti Namespace(gens=6, samples=1024, steps=9000, threads=4, epochs=4, batch=64, top=480, seed=6472)
+gen=1 train=1301 loss=0.73613 aux=0.06111 edits=869 peak_cuda_MiB=97.3
+baseline boards=28884 families=28519 high=472 asym=380 asymC6=377 asymMixed=374
+seconds=1.714 workers=4 seed=6572
+evals=7821869 retained=1 best=472 asym=380 asymC6=377 mixed=374 new=341 newC6=341 newMixed=256 newOuter=256 newLongest=82
+verified pool additions=3
+{'gen': 1, 'elapsed_sec': 6.6, 'cum_evals': 7821869, 'loss': 0.73613, 'raw_mean': 50.4, 'raw_top10': 323.6, 'raw_max': 374, 'boost_mean': 125.1, 'boost_top10': 372.8, 'boost_max': 378, 'global_best': 472, 'pool_size': 28887}
+gen=2 train=1301 loss=0.62222 aux=0.02710 edits=826 peak_cuda_MiB=99.8
+baseline boards=28887 families=28522 high=472 asym=380 asymC6=377 asymMixed=374
+seconds=1.531 workers=4 seed=6672
+evals=7434826 retained=0 best=472 asym=380 asymC6=377 mixed=374 new=321 newC6=321 newMixed=224 newOuter=224 newLongest=90
+verified pool additions=3
+{'gen': 2, 'elapsed_sec': 11.5, 'cum_evals': 15256695, 'loss': 0.62222, 'raw_mean': 60.7, 'raw_top10': 338.5, 'raw_max': 374, 'boost_mean': 127.6, 'boost_top10': 373.7, 'boost_max': 378, 'global_best': 472, 'pool_size': 28890}
+gen=3 train=1301 loss=0.57714 aux=0.02189 edits=801 peak_cuda_MiB=99.8
+baseline boards=28890 families=28525 high=472 asym=380 asymC6=377 asymMixed=374
+seconds=1.477 workers=4 seed=6772
+evals=7209801 retained=0 best=472 asym=380 asymC6=377 mixed=374 new=323 newC6=323 newMixed=259 newOuter=259 newLongest=90
+verified pool additions=3
+{'gen': 3, 'elapsed_sec': 16.6, 'cum_evals': 22466496, 'loss': 0.57714, 'raw_mean': 55.7, 'raw_top10': 302.0, 'raw_max': 369, 'boost_mean': 127.1, 'boost_top10': 355.3, 'boost_max': 378, 'global_best': 472, 'pool_size': 28893}
+gen=4 train=1301 loss=0.55479 aux=0.01815 edits=806 peak_cuda_MiB=99.8
+baseline boards=28893 families=28528 high=472 asym=380 asymC6=377 asymMixed=374
+seconds=1.478 workers=4 seed=6872
+evals=7254806 retained=0 best=472 asym=380 asymC6=377 mixed=374 new=320 newC6=320 newMixed=262 newOuter=262 newLongest=82
+verified pool additions=3
+{'gen': 4, 'elapsed_sec': 21.6, 'cum_evals': 29721302, 'loss': 0.55479, 'raw_mean': 57.1, 'raw_top10': 350.7, 'raw_max': 366, 'boost_mean': 128.3, 'boost_top10': 372.2, 'boost_max': 378, 'global_best': 472, 'pool_size': 28896}
+gen=5 train=1301 loss=0.52959 aux=0.01484 edits=750 peak_cuda_MiB=99.8
+baseline boards=28896 families=28531 high=472 asym=380 asymC6=377 asymMixed=374
+seconds=1.292 workers=4 seed=6972
+evals=6750750 retained=0 best=472 asym=380 asymC6=377 mixed=374 new=323 newC6=323 newMixed=252 newOuter=252 newLongest=90
+verified pool additions=3
+{'gen': 5, 'elapsed_sec': 26.6, 'cum_evals': 36472052, 'loss': 0.52959, 'raw_mean': 56.4, 'raw_top10': 299.6, 'raw_max': 364, 'boost_mean': 126.5, 'boost_top10': 373.6, 'boost_max': 472, 'global_best': 472, 'pool_size': 28899}
+gen=6 train=1301 loss=0.50248 aux=0.01303 edits=746 peak_cuda_MiB=99.8
+baseline boards=28899 families=28534 high=472 asym=380 asymC6=377 asymMixed=374
+seconds=1.344 workers=4 seed=7072
+evals=6714746 retained=1 best=472 asym=380 asymC6=377 mixed=374 new=325 newC6=325 newMixed=267 newOuter=267 newLongest=82
+verified pool additions=3
+{'gen': 6, 'elapsed_sec': 31.2, 'cum_evals': 43186798, 'loss': 0.50248, 'raw_mean': 63.9, 'raw_top10': 368.0, 'raw_max': 374, 'boost_mean': 134.2, 'boost_top10': 372.2, 'boost_max': 380, 'global_best': 472, 'pool_size': 28902}

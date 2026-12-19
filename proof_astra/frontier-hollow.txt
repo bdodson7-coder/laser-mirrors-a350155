@@ -1,0 +1,14 @@
+mode=hollow n=7 cutoff=472 K=12000 reps=12 seed=356407
+rep=1 nodes=5.690959e+13
+rep=2 nodes=4.971317e+13
+rep=3 nodes=6.594325e+13
+rep=4 nodes=5.681221e+13
+rep=5 nodes=7.393560e+13
+rep=6 nodes=4.437538e+13
+rep=7 nodes=6.047431e+13
+rep=8 nodes=6.475496e+13
+rep=9 nodes=4.965392e+13
+rep=10 nodes=7.013502e+13
+rep=11 nodes=6.942497e+13
+rep=12 nodes=6.927545e+13
+mean=6.095065e+13 SE=2.747e+12

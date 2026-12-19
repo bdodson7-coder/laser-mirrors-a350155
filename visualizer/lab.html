@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Observations Lab — MirrorGPT</title>
+<style>
+  :root {
+    --bg: #080a0f;
+    --panel: #10141e;
+    --border: #1e2638;
+    --text: #e6edf7;
+    --muted: #8492a6;
+    --cyan: #22d3ee;
+    --gold: #fbbf24;
+    --magenta: #f472b6;
+    --green: #34d399;
+    --red: #fb7185;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(circle at 20% 0%, #111827 0%, var(--bg) 60%);
+    color: var(--text);
+    font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    padding: 16px 20px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  header h1 { font-size: 20px; font-weight: 700; }
+  header p { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .nav-links { display: flex; gap: 8px; }
+  .nav-btn {
+    background: rgba(34, 211, 238, 0.14);
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .top-grid {
+    display: grid;
+    grid-template-columns: minmax(360px, 1.05fr) minmax(480px, 1.35fr);
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  @media (max-width: 1120px) { .top-grid { grid-template-columns: 1fr; } }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+  }
+  .panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .panel-head h2 { font-size: 15px; font-weight: 700; }
+  .legend { display: flex; gap: 10px; font-size: 11px; color: var(--muted); flex-wrap: wrap; }
+  .dot-sw { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: 4px; }
+  canvas {
+    background: #06080d;
+    border: 1px solid #182133;
+    border-radius: 10px;
+    display: block;
+  }
+  #scatterCanvas { width: 100%; height: 340px; cursor: crosshair; }
+  .compare-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .board-box { text-align: center; }
+  .board-box canvas { width: 100%; max-width: 290px; aspect-ratio: 1/1; margin: 0 auto; }
+  .board-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+  .ctrl {
+    background: #182032;
+    border: 1px solid #29354d;
+    color: var(--text);
+    padding: 5px 10px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .ctrl:hover { background: #222d45; }
+  .ctrl.active, .ctrl.primary {
+    background: rgba(34, 211, 238, 0.16);
+    border-color: var(--cyan);
+    color: var(--cyan);
+  }
+  .ctrl.gold {
+    background: rgba(251, 191, 36, 0.15);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+  .presets { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .sync-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  #rhythmCanvas { width: 100%; height: 220px; cursor: pointer; }
+  .tooltip {
+    position: fixed;
+    pointer-events: none;
+    background: rgba(10, 14, 24, 0.95);
+    border: 1px solid var(--cyan);
+    color: var(--text);
+    font-size: 11px;
+    padding: 6px 9px;
+    border-radius: 7px;
+    display: none;
+    z-index: 40;
+  }
+  .hint { font-size: 11px; color: var(--muted); margin-top: 7px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Observations Lab — Landscape, Diff &amp; Laser Heartbeat</h1>
+    <p>Explore the fitness landscape, compare any two mirror machines side-by-side, and inspect their ring-by-ring binary-counter rhythm</p>
+  </div>
+  <div class="nav-links">
+    <a class="nav-btn" href="/">← Live Training</a>
+    <a class="nav-btn" href="/gallery">Top Gallery</a>
+  </div>
+</header>
+
+<div class="top-grid">
+  <!-- 1. Fitness Landscape Map -->
+  <div class="panel">
+    <div class="panel-head">
+      <h2>1. Fitness Landscape Map</h2>
+      <div class="legend">
+        <span><span class="dot-sw" style="background:var(--green)"></span>X-Frame (≤14)</span>
+        <span><span class="dot-sw" style="background:var(--cyan)"></span>Non-X Sparse</span>
+        <span><span class="dot-sw" style="background:#a78bfa"></span>Hybrid</span>
+        <span><span class="dot-sw" style="background:var(--magenta)"></span>Dense</span>
+      </div>
+    </div>
+    <canvas id="scatterCanvas" width="560" height="340"></canvas>
+    <div class="hint">
+      <strong>Left-click</strong> dot → Board A · <strong>Shift/Right-click</strong> → Board B · <strong>Scroll</strong> to zoom · <strong>Drag</strong> to pan
+      <span style="float:right;display:inline-flex;gap:5px;">
+        <button id="btnZoomReset" class="ctrl" style="padding:3px 8px;font-size:11px;">Reset Zoom</button>
+        <button id="btnReloadMap" class="ctrl" style="padding:3px 8px;font-size:11px;">Refresh Pool</button>
+      </span>
+    </div>
+  </div>
+
+  <!-- 2. Side-by-Side Diff & Divergence Viewer -->
+  <div class="panel">
+    <div class="panel-head">
+      <h2>2. Side-by-Side Diff &amp; Divergence</h2>
+      <span id="diffSummary" style="font-size:12px;color:var(--gold);font-weight:600;">—</span>
+    </div>
+    <div class="presets">
+      <button class="ctrl" id="pre1">428 vs 380 (Core Diff)</button>
+      <button class="ctrl" id="pre2">428 vs 377 (X vs Dense)</button>
+      <button class="ctrl" id="pre3">428 vs 372 (Non-X Sparse)</button>
+      <button class="ctrl" id="pre4">377 vs 369 (Dense vs Hybrid)</button>
+    </div>
+    <div class="compare-row">
+      <div class="board-box">
+        <div class="board-title">
+          <strong id="lblA" style="color:var(--cyan)">Board A</strong>
+          <span id="cntA" style="color:var(--muted)">0 / 0</span>
+        </div>
+        <canvas id="cvsA" width="290" height="290"></canvas>
+      </div>
+      <div class="board-box">
+        <div class="board-title">
+          <strong id="lblB" style="color:var(--magenta)">Board B</strong>
+          <span id="cntB" style="color:var(--muted)">0 / 0</span>
+        </div>
+        <canvas id="cvsB" width="290" height="290"></canvas>
+      </div>
+    </div>
+    <div class="sync-bar">
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button id="btnPlay" class="ctrl primary">Pause</button>
+        <button id="btnRestart" class="ctrl">Restart</button>
+        <button id="btnSplit" class="ctrl gold">Jump to Split</button>
+        <button id="btnBack" class="ctrl">-1</button>
+        <button id="btnFwd" class="ctrl">+1</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;color:var(--muted);">
+        <span>Speed <strong id="spdOut">20</strong>/s</span>
+        <input id="spdRange" type="range" min="1" max="80" value="20" style="width:90px;accent-color:var(--cyan)" />
+      </div>
+    </div>
+    <div class="hint">Gold outlines mark every cell where Board A and Board B differ.</div>
+  </div>
+</div>
+
+<!-- 3. Laser Heartbeat / Rhythm Roll -->
+<div class="panel">
+  <div class="panel-head">
+    <h2>3. Laser Heartbeat / Rhythm Roll (Rows sorted: Outer Ring → Inner Core)</h2>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+      <button id="rhyA" class="ctrl active">Board A</button>
+      <button id="rhyB" class="ctrl">Board B</button>
+      <span class="legend">
+        <span><span class="dot-sw" style="background:var(--cyan)"></span>Flip \ → /</span>
+        <span><span class="dot-sw" style="background:var(--gold)"></span>Flip / → \</span>
+        <span><span class="dot-sw" style="background:var(--red)"></span>Split Point</span>
+      </span>
+    </div>
+  </div>
+  <canvas id="rhythmCanvas" width="1200" height="220"></canvas>
+  <div class="hint">Click anywhere on the timeline to scrub the laser to that exact bounce. On binary-counter boards (like 428), watch the outer ring tick half as fast as each inner ring!</div>
+</div>
+
+<div id="tooltip" class="tooltip"></div>
+
+<script>
+(() => {
+  const scatterCvs = document.getElementById("scatterCanvas");
+  const sCtx = scatterCvs.getContext("2d");
+  const cvsA = document.getElementById("cvsA"), ctxA = cvsA.getContext("2d");
+  const cvsB = document.getElementById("cvsB"), ctxB = cvsB.getContext("2d");
+  const rhyCvs = document.getElementById("rhythmCanvas"), rCtx = rhyCvs.getContext("2d");
+  const tooltip = document.getElementById("tooltip");
+
+  let N = 7;
+  let points = [];       // [{hits, col, mirrors, dist428, bucket, board, px, py}]
+  let boardA = null, boardB = null;
+  let simA = null, simB = null;
+  let splitStep = -1;
+  let diffCells = new Set();
+  let stepPos = 0;
+  let playing = true;
+  let speed = 20;
+  let rhythmTarget = "A";
+  let lastT = performance.now();
+
+  function simulate(n, col, boardStr) {
+    const init = Array.from(boardStr, ch => ch === "\\" ? 1 : (ch === "/" ? 2 : 0));
+    const g = init.slice();
+    const steps = [{ r: -1, c: col, hit: false, hits: 0, cellIdx: -1, afterVal: 0 }];
+    const flips = []; // [{bounceIdx, stepIdx, cellIdx, afterVal}]
+    let r = 0, c = col, dr = 1, dc = 0, hits = 0;
+    while (r >= 0 && r < n && c >= 0 && c < n) {
+      const idx = r * n + c;
+      const v = g[idx];
+      let hit = false, afterVal = v;
+      if (v === 1) { [dr, dc] = [dc, dr]; g[idx] = 2; afterVal = 2; hit = true; hits++; }
+      else if (v === 2) { [dr, dc] = [-dc, -dr]; g[idx] = 1; afterVal = 1; hit = true; hits++; }
+      const sIdx = steps.length;
+      steps.push({ r, c, hit, hits, cellIdx: idx, afterVal });
+      if (hit) flips.push({ bounceIdx: hits, stepIdx: sIdx, cellIdx: idx, afterVal });
+      r += dr; c += dc;
+    }
+    steps.push({ r, c, hit: false, hits, cellIdx: -1, afterVal: 0 });
+    return { n, col, init, steps, flips, totalHits: hits };
+  }
+
+  function computeDiffAndSplit() {
+    diffCells = new Set();
+    splitStep = -1;
+    if (!boardA || !boardB) return;
+    for (let i = 0; i < boardA.board.length; i++) {
+      if (boardA.board[i] !== boardB.board[i]) diffCells.add(i);
+    }
+    const maxS = Math.min(simA.steps.length, simB.steps.length);
+    for (let i = 0; i < maxS; i++) {
+      const a = simA.steps[i], b = simB.steps[i];
+      if (a.r !== b.r || a.c !== b.c || a.hit !== b.hit || a.afterVal !== b.afterVal) {
+        splitStep = i;
+        break;
+      }
+    }
+    const splitBounce = splitStep > 0 ? simA.steps[Math.max(0, splitStep - 1)].hits : 0;
+    document.getElementById("diffSummary").textContent =
+      `Diff: ${diffCells.size} cells · Lasers split at bounce #${splitBounce}`;
+  }
+
+  function setBoard(slot, pt) {
+    if (!pt) return;
+    if (slot === "A") {
+      boardA = pt;
+      simA = simulate(N, pt.col, pt.board);
+      document.getElementById("lblA").textContent = `A: ${pt.hits} (${pt.mirrors}m, d=${pt.dist428})`;
+    } else {
+      boardB = pt;
+      simB = simulate(N, pt.col, pt.board);
+      document.getElementById("lblB").textContent = `B: ${pt.hits} (${pt.mirrors}m, d=${pt.dist428})`;
+    }
+    stepPos = 0;
+    computeDiffAndSplit();
+    drawScatter();
+    drawRhythm();
+  }
+
+  function pointColor(p) {
+    if (p.dist428 <= 14) return "#34d399";
+    if (p.bucket === 0) return "#22d3ee";
+    if (p.bucket === 3) return "#f472b6";
+    return "#a78bfa";
+  }
+
+  let sView = { minM: 14, maxM: 49, minH: 120, maxH: 500, custom: false };
+  let sDrag = null;
+  let sDragged = false;
+
+  function drawScatter() {
+    const W = scatterCvs.width, H = scatterCvs.height;
+    sCtx.clearRect(0, 0, W, H);
+    if (!points.length) return;
+    const padL = 46, padR = 18, padT = 18, padB = 34;
+    const pw = W - padL - padR, ph = H - padT - padB;
+    if (!sView.custom) {
+      sView.minM = 14;
+      sView.maxM = N * N;
+      sView.minH = Math.max(0, Math.min(...points.map(p => p.hits)) - 20);
+      sView.maxH = Math.max(490, Math.max(...points.map(p => p.hits)) + 20);
+    }
+    const { minM, maxM, minH, maxH } = sView;
+
+    const xOf = m => padL + ((m - minM) / Math.max(0.5, maxM - minM)) * pw;
+    const yOf = h => padT + ph - ((h - minH) / Math.max(1, maxH - minH)) * ph;
+
+    // Grid
+    const hStep = (maxH - minH) > 250 ? 50 : ((maxH - minH) > 100 ? 25 : 10);
+    const mStep = (maxM - minM) > 18 ? 5 : ((maxM - minM) > 8 ? 2 : 1);
+    sCtx.strokeStyle = "#141c2c";
+    sCtx.lineWidth = 1;
+    sCtx.fillStyle = "#64748b";
+    sCtx.font = "11px Inter, sans-serif";
+    for (let h = Math.ceil(minH / hStep) * hStep; h <= maxH; h += hStep) {
+      const y = yOf(h);
+      sCtx.beginPath(); sCtx.moveTo(padL, y); sCtx.lineTo(W - padR, y); sCtx.stroke();
+      sCtx.fillText(String(h), 8, y + 4);
+    }
+    for (let m = Math.ceil(minM / mStep) * mStep; m <= maxM; m += mStep) {
+      const x = xOf(m);
+      sCtx.beginPath(); sCtx.moveTo(x, padT); sCtx.lineTo(x, H - padB); sCtx.stroke();
+      sCtx.fillText(String(m), x - 6, H - 14);
+    }
+    sCtx.fillText("Mirror Count →", W / 2 - 36, H - 3);
+
+    // Clip dots inside plot box
+    sCtx.save();
+    sCtx.beginPath(); sCtx.rect(padL, padT, pw, ph); sCtx.clip();
+
+    for (const p of points) {
+      const jitter = ((p.board.charCodeAt(0) + p.board.charCodeAt(5) * 7) % 11 - 5) * 0.55;
+      p.px = xOf(p.mirrors) + jitter;
+      p.py = yOf(p.hits);
+      if (p.px < padL - 10 || p.px > W - padR + 10 || p.py < padT - 10 || p.py > H - padB + 10) continue;
+      sCtx.fillStyle = pointColor(p);
+      sCtx.globalAlpha = p.hits >= 360 ? 0.95 : 0.48;
+      sCtx.beginPath();
+      sCtx.arc(p.px, p.py, p.hits >= 365 ? 4.4 : 2.8, 0, Math.PI * 2);
+      sCtx.fill();
+    }
+    sCtx.globalAlpha = 1;
+
+    function ringSel(pt, col, tag) {
+      if (!pt || pt.px === undefined) return;
+      sCtx.strokeStyle = col;
+      sCtx.lineWidth = 2.4;
+      sCtx.beginPath(); sCtx.arc(pt.px, pt.py, 7.5, 0, Math.PI * 2); sCtx.stroke();
+      sCtx.fillStyle = col;
+      sCtx.font = "bold 11px Inter, sans-serif";
+      sCtx.fillText(tag, pt.px + 9, pt.py + 4);
+    }
+    ringSel(boardA, "#22d3ee", "A");
+    ringSel(boardB, "#f472b6", "B");
+    sCtx.restore();
+  }
+
+  // Smooth zoom & drag-pan on Fitness Landscape Map
+  scatterCvs.addEventListener("wheel", ev => {
+    ev.preventDefault();
+    const r = scatterCvs.getBoundingClientRect();
+    const padL = 46, padR = 18, padT = 18, padB = 34;
+    const pw = scatterCvs.width - padL - padR, ph = scatterCvs.height - padT - padB;
+    const mx = (ev.clientX - r.left) * (scatterCvs.width / r.width);
+    const my = (ev.clientY - r.top) * (scatterCvs.height / r.height);
+    const fx = Math.max(0, Math.min(1, (mx - padL) / pw));
+    const fy = Math.max(0, Math.min(1, 1 - (my - padT) / ph));
+    const factor = ev.deltaY > 0 ? 1.25 : 0.78;
+    const spanM = Math.max(3, Math.min(N * N - 10, (sView.maxM - sView.minM) * factor));
+    const spanH = Math.max(25, Math.min(600, (sView.maxH - sView.minH) * factor));
+    const curM = sView.minM + fx * (sView.maxM - sView.minM);
+    const curH = sView.minH + fy * (sView.maxH - sView.minH);
+    sView.minM = curM - fx * spanM;
+    sView.maxM = sView.minM + spanM;
+    sView.minH = curH - fy * spanH;
+    sView.maxH = sView.minH + spanH;
+    sView.custom = true;
+    drawScatter();
+  }, { passive: false });
+
+  scatterCvs.addEventListener("mousedown", ev => {
+    if (ev.button !== 0) return;
+    sDragged = false;
+    sDrag = { x: ev.clientX, y: ev.clientY, minM: sView.minM, maxM: sView.maxM, minH: sView.minH, maxH: sView.maxH };
+  });
+  window.addEventListener("mousemove", ev => {
+    if (!sDrag) return;
+    const dxPx = ev.clientX - sDrag.x, dyPx = ev.clientY - sDrag.y;
+    if (Math.abs(dxPx) + Math.abs(dyPx) > 4) sDragged = true;
+    if (!sDragged) return;
+    const r = scatterCvs.getBoundingClientRect();
+    const dm = (dxPx / r.width) * (sDrag.maxM - sDrag.minM);
+    const dh = (dyPx / r.height) * (sDrag.maxH - sDrag.minH);
+    sView.minM = sDrag.minM - dm; sView.maxM = sDrag.maxM - dm;
+    sView.minH = sDrag.minH + dh; sView.maxH = sDrag.maxH + dh;
+    sView.custom = true;
+    drawScatter();
+  });
+  window.addEventListener("mouseup", () => { sDrag = null; });
+  document.getElementById("btnZoomReset").addEventListener("click", () => { sView.custom = false; drawScatter(); });
+
+  function findNearestPoint(mx, my) {
+    let best = null, bestD = 18 * 18;
+    for (const p of points) {
+      const dx = p.px - mx, dy = p.py - my;
+      const d = dx * dx + dy * dy;
+      if (d < bestD) { bestD = d; best = p; }
+    }
+    return best;
+  }
+
+  scatterCvs.addEventListener("mousemove", ev => {
+    const r = scatterCvs.getBoundingClientRect();
+    const mx = (ev.clientX - r.left) * (scatterCvs.width / r.width);
+    const my = (ev.clientY - r.top) * (scatterCvs.height / r.height);
+    const p = findNearestPoint(mx, my);
+    if (p) {
+      tooltip.style.display = "block";
+      tooltip.style.left = (ev.clientX + 12) + "px";
+      tooltip.style.top = (ev.clientY - 28) + "px";
+      tooltip.textContent = `${p.hits} bounces · ${p.mirrors} mirrors · dist ${p.dist428} from 428 · col ${p.col}`;
+    } else {
+      tooltip.style.display = "none";
+    }
+  });
+  scatterCvs.addEventListener("mouseleave", () => { tooltip.style.display = "none"; });
+  scatterCvs.addEventListener("click", ev => {
+    if (sDragged) return;
+    const r = scatterCvs.getBoundingClientRect();
+    const p = findNearestPoint((ev.clientX - r.left) * (scatterCvs.width / r.width), (ev.clientY - r.top) * (scatterCvs.height / r.height));
+    if (p) setBoard(ev.shiftKey ? "B" : "A", p);
+  });
+  scatterCvs.addEventListener("contextmenu", ev => {
+    ev.preventDefault();
+    const r = scatterCvs.getBoundingClientRect();
+    const p = findNearestPoint((ev.clientX - r.left) * (scatterCvs.width / r.width), (ev.clientY - r.top) * (scatterCvs.height / r.height));
+    if (p) setBoard("B", p);
+  });
+
+  function renderMini(ctx, W, sim, curStep, accent) {
+    ctx.clearRect(0, 0, W, W);
+    if (!sim) return;
+    const n = sim.n, pad = 22, gs = W - pad * 2, cell = gs / n;
+    const curIdx = Math.max(0, Math.min(sim.steps.length - 1, Math.floor(curStep)));
+    const grid = sim.init.slice();
+    for (let i = 1; i <= curIdx; i++) {
+      const st = sim.steps[i];
+      if (st.hit) grid[st.cellIdx] = st.afterVal;
+    }
+
+    // Highlight diff cells in gold
+    for (const idx of diffCells) {
+      const r = Math.floor(idx / n), c = idx % n;
+      ctx.fillStyle = "rgba(251, 191, 36, 0.16)";
+      ctx.fillRect(pad + c * cell + 1, pad + r * cell + 1, cell - 2, cell - 2);
+      ctx.strokeStyle = "rgba(251, 191, 36, 0.7)";
+      ctx.lineWidth = 1.4;
+      ctx.strokeRect(pad + c * cell + 1.5, pad + r * cell + 1.5, cell - 3, cell - 3);
+    }
+
+    // Grid
+    ctx.strokeStyle = "#182133"; ctx.lineWidth = 1;
+    for (let i = 0; i <= n; i++) {
+      const p = pad + i * cell;
+      ctx.beginPath(); ctx.moveTo(p, pad); ctx.lineTo(p, pad + gs); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(pad, p); ctx.lineTo(pad + gs, p); ctx.stroke();
+    }
+
+    // Entry arrow
+    const ex = pad + (sim.col + 0.5) * cell;
+    ctx.fillStyle = accent;
+    ctx.beginPath(); ctx.moveTo(ex, pad - 3); ctx.lineTo(ex - 4, pad - 12); ctx.lineTo(ex + 4, pad - 12); ctx.closePath(); ctx.fill();
+
+    // Mirrors
+    for (let r = 0; r < n; r++) {
+      for (let c = 0; c < n; c++) {
+        const v = grid[r * n + c];
+        const cx = pad + (c + 0.5) * cell, cy = pad + (r + 0.5) * cell;
+        if (v === 0) { ctx.fillStyle = "#1e293b"; ctx.beginPath(); ctx.arc(cx, cy, 1.5, 0, Math.PI * 2); ctx.fill(); continue; }
+        const half = cell * 0.30;
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate(v === 1 ? Math.PI / 4 : -Math.PI / 4);
+        ctx.strokeStyle = "#cbd5e1"; ctx.lineWidth = 2.6; ctx.lineCap = "round";
+        ctx.beginPath(); ctx.moveTo(-half, 0); ctx.lineTo(half, 0); ctx.stroke();
+        ctx.restore();
+      }
+    }
+
+    // Beam trail
+    const trail = 36;
+    const s0 = Math.max(0, curIdx - trail);
+    const ptOf = st => [pad + (st.c + 0.5) * cell, pad + (st.r + 0.5) * cell];
+    for (let i = s0 + 1; i <= curIdx; i++) {
+      const [x1, y1] = ptOf(sim.steps[i - 1]);
+      const [x2, y2] = ptOf(sim.steps[i]);
+      const frac = (i - s0) / Math.max(1, curIdx - s0);
+      ctx.strokeStyle = accent;
+      ctx.globalAlpha = 0.1 + 0.9 * frac * frac;
+      ctx.lineWidth = 1.4 + 1.8 * frac;
+      ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    const [hx, hy] = ptOf(sim.steps[curIdx]);
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath(); ctx.arc(hx, hy, 3.5, 0, Math.PI * 2); ctx.fill();
+  }
+
+  // Build ring-ordered cell list (Outer Ring -> Middle Ring -> Inner Core!)
+  function ringOrderedCells(n, sim) {
+    const used = new Set(sim.flips.map(f => f.cellIdx));
+    const arr = Array.from(used);
+    arr.sort((a, b) => {
+      const ra = Math.floor(a / n), ca = a % n;
+      const rb = Math.floor(b / n), cb = b % n;
+      const da = Math.min(ra, ca, n - 1 - ra, n - 1 - ca);
+      const db = Math.min(rb, cb, n - 1 - rb, n - 1 - cb);
+      return da !== db ? da - db : a - b;
+    });
+    return arr;
+  }
+
+  function drawRhythm() {
+    const W = rhyCvs.width, H = rhyCvs.height;
+    rCtx.clearRect(0, 0, W, H);
+    const sim = rhythmTarget === "A" ? simA : simB;
+    if (!sim || !sim.flips.length) return;
+
+    const padL = 62, padR = 16, padT = 14, padB = 24;
+    const pw = W - padL - padR, ph = H - padT - padB;
+    const cells = ringOrderedCells(sim.n, sim);
+    const rowOf = new Map(cells.map((c, i) => [c, i]));
+    const rowH = Math.max(2, ph / Math.max(1, cells.length));
+    const totalB = Math.max(1, sim.totalHits);
+
+    // Subtle ring separator bands
+    let prevDepth = -1;
+    rCtx.font = "10px Inter, sans-serif";
+    cells.forEach((cellIdx, rowIdx) => {
+      const r = Math.floor(cellIdx / sim.n), c = cellIdx % sim.n;
+      const depth = Math.min(r, c, sim.n - 1 - r, sim.n - 1 - c);
+      if (depth !== prevDepth) {
+        const y = padT + rowIdx * rowH;
+        rCtx.strokeStyle = "#1e293b";
+        rCtx.beginPath(); rCtx.moveTo(padL, y); rCtx.lineTo(W - padR, y); rCtx.stroke();
+        rCtx.fillStyle = "#94a3b8";
+        rCtx.fillText(`Ring ${depth}`, 8, y + 10);
+        prevDepth = depth;
+      }
+    });
+
+    // Draw every mirror flip tick
+    const tickW = Math.max(2.2, pw / totalB);
+    for (const fl of sim.flips) {
+      const row = rowOf.get(fl.cellIdx);
+      const x = padL + ((fl.bounceIdx - 1) / totalB) * pw;
+      const y = padT + row * rowH;
+      rCtx.fillStyle = fl.afterVal === 2 ? "#22d3ee" : "#fbbf24";
+      rCtx.fillRect(x, y, tickW, Math.max(1.8, rowH - 0.8));
+    }
+
+    // Split point marker
+    if (splitStep > 0 && splitStep < sim.steps.length) {
+      const sb = sim.steps[Math.max(0, splitStep - 1)].hits;
+      const sx = padL + (sb / totalB) * pw;
+      rCtx.strokeStyle = "rgba(251, 113, 133, 0.85)";
+      rCtx.setLineDash([4, 4]);
+      rCtx.lineWidth = 1.5;
+      rCtx.beginPath(); rCtx.moveTo(sx, padT); rCtx.lineTo(sx, H - padB); rCtx.stroke();
+      rCtx.setLineDash([]);
+    }
+
+    // Live playhead
+    const curIdx = Math.max(0, Math.min(sim.steps.length - 1, Math.floor(stepPos)));
+    const curB = sim.steps[curIdx].hits;
+    const px = padL + (curB / totalB) * pw;
+    rCtx.strokeStyle = "#ffffff";
+    rCtx.lineWidth = 1.6;
+    rCtx.beginPath(); rCtx.moveTo(px, padT); rCtx.lineTo(px, H - padB); rCtx.stroke();
+
+    // Axis ticks
+    rCtx.fillStyle = "#64748b";
+    rCtx.font = "10px Inter, sans-serif";
+    for (let b = 0; b <= totalB; b += 50) {
+      const x = padL + (b / totalB) * pw;
+      rCtx.fillText(String(b), x - 6, H - 7);
+    }
+  }
+
+  rhyCvs.addEventListener("click", ev => {
+    const sim = rhythmTarget === "A" ? simA : simB;
+    if (!sim) return;
+    const r = rhyCvs.getBoundingClientRect();
+    const x = (ev.clientX - r.left) * (rhyCvs.width / r.width);
+    const padL = 62, padR = 16;
+    const frac = Math.max(0, Math.min(1, (x - padL) / (rhyCvs.width - padL - padR)));
+    const targetBounce = Math.round(frac * sim.totalHits);
+    const found = sim.steps.findIndex(s => s.hits >= targetBounce);
+    if (found >= 0) stepPos = found;
+  });
+
+  function pickBy(pred) {
+    return points.find(pred) || points[0];
+  }
+
+  async function loadData() {
+    const resp = await fetch("/api/landscape", { cache: "no-store" });
+    const data = await resp.json();
+    N = data.n || 7;
+    points = data.points || [];
+    if (!boardA && points.length) {
+      const p428 = points[0];
+      const p377 = pickBy(p => p.dist428 > 14 && p.bucket === 3);
+      setBoard("A", p428);
+      setBoard("B", p377);
+    } else {
+      drawScatter();
+    }
+  }
+
+  document.getElementById("pre1").addEventListener("click", () => {
+    setBoard("A", points[0]);
+    setBoard("B", pickBy(p => p.hits < points[0].hits && p.dist428 <= 14 && p.dist428 > 0));
+  });
+  document.getElementById("pre2").addEventListener("click", () => {
+    setBoard("A", points[0]);
+    setBoard("B", pickBy(p => p.dist428 > 14 && p.bucket === 3));
+  });
+  document.getElementById("pre3").addEventListener("click", () => {
+    setBoard("A", points[0]);
+    setBoard("B", pickBy(p => p.dist428 > 14 && p.bucket === 0));
+  });
+  document.getElementById("pre4").addEventListener("click", () => {
+    setBoard("A", pickBy(p => p.dist428 > 14 && p.bucket === 3));
+    setBoard("B", pickBy(p => p.dist428 > 14 && (p.bucket === 1 || p.bucket === 2)));
+  });
+
+  document.getElementById("btnPlay").addEventListener("click", () => {
+    playing = !playing;
+    document.getElementById("btnPlay").textContent = playing ? "Pause" : "Play";
+  });
+  document.getElementById("btnRestart").addEventListener("click", () => { stepPos = 0; playing = true; document.getElementById("btnPlay").textContent = "Pause"; });
+  document.getElementById("btnSplit").addEventListener("click", () => {
+    if (splitStep > 0) { stepPos = Math.max(0, splitStep - 2); playing = false; document.getElementById("btnPlay").textContent = "Play"; }
+  });
+  document.getElementById("btnBack").addEventListener("click", () => { playing = false; document.getElementById("btnPlay").textContent = "Play"; stepPos = Math.max(0, Math.floor(stepPos) - 1); });
+  document.getElementById("btnFwd").addEventListener("click", () => { playing = false; document.getElementById("btnPlay").textContent = "Play"; stepPos = Math.floor(stepPos) + 1; });
+  document.getElementById("spdRange").addEventListener("input", e => { speed = Number(e.target.value); document.getElementById("spdOut").textContent = speed; });
+  document.getElementById("btnReloadMap").addEventListener("click", loadData);
+
+  document.getElementById("rhyA").addEventListener("click", () => {
+    rhythmTarget = "A";
+    document.getElementById("rhyA").classList.add("active");
+    document.getElementById("rhyB").classList.remove("active");
+  });
+  document.getElementById("rhyB").addEventListener("click", () => {
+    rhythmTarget = "B";
+    document.getElementById("rhyB").classList.add("active");
+    document.getElementById("rhyA").classList.remove("active");
+  });
+
+  function frame(now) {
+    const dt = Math.min(0.05, (now - lastT) / 1000);
+    lastT = now;
+    if (simA && simB) {
+      const maxLen = Math.max(simA.steps.length, simB.steps.length);
+      if (playing) {
+        stepPos += dt * speed;
+        if (stepPos >= maxLen - 1) stepPos = 0;
+      }
+      renderMini(ctxA, cvsA.width, simA, stepPos, "#22d3ee");
+      renderMini(ctxB, cvsB.width, simB, stepPos, "#f472b6");
+      const iA = Math.min(simA.steps.length - 1, Math.floor(stepPos));
+      const iB = Math.min(simB.steps.length - 1, Math.floor(stepPos));
+      document.getElementById("cntA").textContent = `${simA.steps[iA].hits} / ${simA.totalHits}`;
+      document.getElementById("cntB").textContent = `${simB.steps[iB].hits} / ${simB.totalHits}`;
+      drawRhythm();
+    }
+    requestAnimationFrame(frame);
+  }
+
+  loadData();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

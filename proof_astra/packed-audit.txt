@@ -1,0 +1,8 @@
+emptyCenter=false PASS n=3 score=18 paths=701 boardEntryPairs=59049 frames=6199 weightedFrames=177147 + exits minSlack(full/lazy)=0/0
+emptyCenter=true PASS n=3 score=16 paths=323 boardEntryPairs=19683 frames=2761 weightedFrames=59049 + exits minSlack(full/lazy)=0/0
+emptyCenter=false PASS n=4 score=49 paths=99384 boardEntryPairs=172186884 frames=2046156 weightedFrames=688747536 + exits minSlack(full/lazy)=0/0
+emptyCenter=false PASS n=5 score=120 paths=1 boardEntryPairs=1 frames=131 weightedFrames=131 + exits minSlack(full/lazy)=2/2
+emptyCenter=true PASS n=5 score=23 paths=1 boardEntryPairs=1 frames=30 weightedFrames=30 + exits minSlack(full/lazy)=8/81
+emptyCenter=false PASS n=6 score=233 paths=1 boardEntryPairs=1 frames=259 weightedFrames=259 + exits minSlack(full/lazy)=13/13
+emptyCenter=false PASS n=7 score=472 paths=1 boardEntryPairs=1 frames=543 weightedFrames=543 + exits minSlack(full/lazy)=7/7
+emptyCenter=true PASS n=7 score=40 paths=1 boardEntryPairs=1 frames=47 weightedFrames=47 + exits minSlack(full/lazy)=33/33

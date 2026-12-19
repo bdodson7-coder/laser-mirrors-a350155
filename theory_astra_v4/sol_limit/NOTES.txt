@@ -1,0 +1,181 @@
+A350155: base 2 obstruction for fixed finite window charges
+
+Result
+------
+For every fixed finite collection of finite templates, a fixed-table window
+proof with summable geometric anchor weights b^(-r-c) cannot establish a
+strictly positive aggregate crossing charge at b=2. This holds for arbitrary
+real-valued local crossing features, including full local state, directed
+ports and direction. It also holds for 1<b<2. The templates and tables may
+depend on b. The argument provides no strict gap above 2.
+
+Precise model
+-------------
+For each of finitely many finite cell sets P, put a fixed table on all
+its translates. A translate at (r,c) charges crossings with at least one
+endpoint in that translate. The charge can depend arbitrarily on the local
+observation from the window, including separate horizontal and vertical
+charges. The ordinary visit graph has finitely many states, and a visit
+through this window is an edge whose weight is the sum of all charge
+contributions for the visit, including entry and exit. The full-window
+graph has no strictly positive closed walk. Ordinary physical visits
+project to walks of this graph, with board entry/exit creating at most two
+exceptional visits per window. All local data are finite and every visit
+charge is bounded, as in the V3 visit graph. Local finite-memory
+augmentations can be included if these conditions remain valid.
+
+For every physical interior crossing, let s be the sum of the coordinates
+of its geometric upper or left endpoint. Assume its aggregate charge over
+templates and translates is at least delta*b^(-s), with delta>0 independent
+of board and crossing. For the padded-board proof it suffices to require
+this when all contributing windows are full. At other crossings the
+argument only needs bounded contributions on the two straight tails.
+These hypotheses allow simultaneous larger templates, all joint pattern
+interactions supported in each template, and affine combinations of features
+within each table. The standard clipped-window analysis is also covered.
+
+Why the sum of local charges is uniformly bounded
+-------------------------------------------------
+In a full window remove every closed subwalk between repeated states. A
+removed subwalk had nonpositive weight. The remaining path has fewer edges
+than there are states, so it gives a fixed upper bound on the original
+walk. At most two endpoint visits cause only a bounded extra charge, and
+can split the ordinary graph walk into at most three walks. Take a common
+upper bound C for all local paths for each template.
+
+For simplicity choose template coordinates nonnegative, with maximum
+coordinate L-1 across all templates. Pad a board with a blank border of
+width L. Its path is the original path translated by (L,L) and extended
+by an initial and final straight tail through the padding. A clipped
+window lies wholly in the blank border. It sees only the two straight tails.
+The extension does not change mirror states in the original board or create
+any new mirror visits. Thus the clipped charge has a uniform bound too,
+even for a disconnected template. One straight tail intersects a fixed
+finite template in at most |P| cells. Only boundedly many window translates
+touch the tails since each tail has length L. Their weighted combined charge
+has bounded absolute value as well, allowing us to ignore aggregate
+positivity on those crossings. Every original crossing lies in the fully
+covered region.
+
+All nonempty translated windows have anchors r,c >= -(L-1). Summing
+their weighted bounds is at most
+  sum_P C_P (sum_{r=1-L}^infinity b^(-r))^2,
+independent of board size. All these arguments use a finite number of
+templates. In particular, it is enough to assume nonpositive cycles
+only for the full templates, even when the table on clips has unknown
+cycles.
+
+The nested-ring witness
+-----------------------
+Use the Kamenetsky–Butin 2022 rings from ../../family_opus/FAMILY.md,
+section 2, starting with the 3x3 seed
+    BBB
+    S.B
+    BBS
+where B and S denote backslash and slash. An m+2 square contains the m
+square in its center. The added top row has B at columns 0,1,m,m+1.
+The added bottom row has B at 0,1 and S at m,m+1. All other new cells
+are empty.
+
+A core has states before and after its main pass M. M starts in the
+before state, enters top-left heading down and leaves bottom-right heading
+down. Two resets from the after state restore the before state: B from
+bottom-left up to top-right up, and C from top-right down to bottom-left
+down. The seed has this interface by direct simulation. The ring's M
+runs the core pass word M B M C M B M. The ring's B and C run just
+the corresponding core B or C. The ring itself has the same interface,
+including exact reset of its own eight mirrors. The event sequences in
+the cited ring lemma can be checked on four consecutive labeled corners
+of each extreme row, since the skipped cells are empty and do not alter
+the next event for m>=2. verify.py replays this interface and the
+resulting exact crossing multiplicities on concrete boards.
+
+Place k rings around the seed and run M once. By induction, there are
+exactly 4^j calls of M on the inset-j square for 0<=j<=k. Each such
+call crosses downward over e_j=((j-1,j),(j,j)) for j>=1. The reset calls
+do not enter that seam downward. The depth of e_j is 2j-1; the seams
+are distinct. Before padding the sum of geometric weights over all
+internal crossings is at least
+  sum_{j=1}^k 4^j b^(-(2j-1)) = b sum_{j=1}^k (4/b^2)^j.
+Padding multiplies these weights by b^(-2L). At b=2 the unpadded
+right-hand side is 2k; below 2 it diverges geometrically. This contradicts
+the uniform upper bound on charges. The same argument works if a combined
+rotated proof majorizes a positive multiple of a sum of geometric crossing
+weights over all orientations. One of those rotations places the
+designated entry corner at top-left.
+
+Quantitative conditioning above 2
+---------------------------------
+For b>2 the same witness gives the lower bound 4b/(b^2-4) by taking
+k to infinity. Let M(b) be an upper cap on the fully weighted local
+total, with allowance for the absolute value of the bounded tail charges.
+Then
+  M(b)/delta >= b^(-2L) 4b/(b^2-4).
+For fixed templates and bounded table coefficients, the full-window
+ordinary cap and the finite padding allowance above can be taken
+uniformly bounded near b=2. A family of tables normalized to delta=1
+must therefore have some coefficients diverge as b approaches 2.
+Conversely, uniformly bounded coefficients force delta=O(b-2).
+
+Finite circulation formulation
+------------------------------
+There is also an exact pseudotrajectory obstruction in the form of
+rational circulation marginals at b=2. Fix any finite collection of
+windows and a finite list of crossing observations from their states.
+For each padded witness trajectory take the finite vector of counts
+of ordinary visits per full-window edge, weighted by 2^(-r-c), and
+the vector of counts per global crossing observation and direction,
+weighted by 2^(-s). Normalize both by the total geometric mass of
+crossings where every relevant window is full. This denominator tends to
+infinity by the seam argument. One can take the global observation
+to record every sampled cell required by the finite collection of
+templates, with offsets measured relative to the crossing.
+
+Each normalized window visit count is bounded: an ordinary visit can
+be charged to its incoming crossing, and at any crossing only finitely
+many placements are possible, each with ratio 2^(s-r-c) bounded in
+terms of the templates. Omitted endpoint or tail terms are O(1)
+before normalization. At each state the weighted flow imbalance is
+bounded by twice the sum of the anchor weights, since a full local
+history is a walk. After division this imbalance tends to zero.
+Take a convergent subsequence of the finite vector. Its limit gives
+nonnegative circulations for each template and a probability distribution
+on crossing observations.
+
+For each template, placement, direction and observed pattern, the
+marginal occurrence count in the circulation equals 2^(s-r-c)
+times the corresponding marginal of the global crossing distribution.
+The equality holds in the finite trajectory up to tail and endpoint
+contributions with bounded weight. For each ordinary seam crossing
+the relevant entry or exit event appears once per window placement.
+For internal crossings it appears inside one visit. The factor is
+constant at the specified placement. This includes arbitrary joint
+features of the local crossing observation, not just the single-cell
+marginals used in V3.
+
+The limit argument proves feasibility of a finite rational linear system
+(nonnegative visit flow, normalized crossing distribution, flow balance,
+and the placement marginal equations). A feasible system of this form
+has a rational solution, and each circulation decomposes into a finite
+nonnegative sum of directed cycles. Thus exact rational obstruction
+certificates exist for every such collection. This statement is an
+existence proof, rather than a computed list of cycles for the 14-cell
+template. If concrete cycles are needed, form the linear system and
+extract a rational feasible point. The theorem above needs neither the
+system nor compactness.
+
+Scope limits
+------------
+* No claim of impossibility at any b>2. In particular this does not
+  settle whether a sequence of growing windows can approach 2.
+* No restriction on a bound C*2^n proved by a different argument,
+  including a method with a weaker nonuniform crossing lower bound that
+  does not dominate the geometric depth weights. The method's summable
+  upper cap and positive geometric crossing lower bound are the two
+  incompatible properties.
+* No contradiction with V3, whose primary base exceeds 2 and whose
+  auxiliary base-2 correction has no positive untruncated aggregate
+  on its own. A positive combined lower bound of order 2^(-n) across
+  all depths could coexist with these nested-ring paths.
+* A different choice of weights or additional constraints tying visit
+  order across windows may yield other upper bounds.

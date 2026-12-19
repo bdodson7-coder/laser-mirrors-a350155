@@ -1,0 +1,514 @@
+[s7_dive8] Hollow tables built in 7.0s; mode=dive W16=8 cap=12M inc=472
+[s7_dive8] root entry col 0: U=902
+[s7_dive8] root entry col 1: U=901
+[s7_dive8] root entry col 2: U=899
+[s7_dive8] root entry col 3: U=897
+[s7_dive8] t=0s new best leaf 1 (entry col 0)
+V      
+/......
+.......
+.......
+.......
+.......
+.......
+.......
+[s7_dive8] t=0s new best leaf 2 (entry col 0)
+V      
+\/.....
+.......
+.......
+.......
+.......
+.......
+.......
+[s7_dive8] t=0s new best leaf 35 (entry col 0)
+V      
+\\.....
+.......
+.\\./\.
+..\\\\.
+..\\//.
+...\/..
+.......
+[s7_dive8] t=0s new best leaf 37 (entry col 0)
+V      
+\\.....
+.......
+.\\./\.
+..\\\\/
+..\\///
+...\/..
+.......
+[s7_dive8] t=0s new best leaf 71 (entry col 0)
+V      
+\\.....
+.../\..
+.\\//\\
+.\\\\\.
+.\\\///
+...\/..
+.......
+[s7_dive8] t=0s new best leaf 73 (entry col 0)
+V      
+\\.....
+.../\..
+.\\//\\
+/\\\\\.
+/\\\///
+...\/..
+.......
+[s7_dive8] t=0s new best leaf 85 (entry col 0)
+V      
+\\.....
+.../\..
+\\\//\\
+/\\\\\.
+\\\\///
+...\/..
+.......
+[s7_dive8] t=0s new best leaf 88 (entry col 0)
+V      
+\\/....
+.../\..
+/\\//\\
+/\\\\\.
+\\\\///
+...\/..
+.......
+[s7_dive8] t=0s new best leaf 89 (entry col 0)
+V      
+\\\....
+..//\..
+/\\//\\
+/\\\\\.
+\\\\///
+...\/..
+.......
+[s7_dive8] t=0s new best leaf 95 (entry col 0)
+V      
+\\\....
+/.//\..
+/\\//\\
+/\\\\\.
+\\\\///
+...\/..
+.......
+[s7_dive8] t=0s new best leaf 103 (entry col 0)
+V      
+\\\....
+\.//\..
+/\\//\\
+/\\\\\.
+\\\\///
+/..\/..
+.......
+[s7_dive8] t=0s new best leaf 111 (entry col 0)
+V      
+\\\....
+\.//\..
+/\\//\\
+/\\\\\.
+\\\\///
+\/.\/..
+.......
+[s7_dive8] t=0s new best leaf 133 (entry col 0)
+V      
+\\\....
+\.//\..
+/\\//\\
+/\\\\\.
+\\\\///
+\..\/..
+.......
+[s7_dive8] t=0s new best leaf 143 (entry col 0)
+V      
+\\\....
+\.//\..
+/\\//\\
+/\\\\\.
+\\\\///
+\.\\/..
+..\/\/.
+[s7_dive8] t=0s new best leaf 167 (entry col 0)
+V      
+\\\/.\.
+/.//\..
+/\\//\\
+./\\\\.
+\\\\///
+../\/.\
+.\/\/..
+[s7_dive8] t=0s new best leaf 171 (entry col 0)
+V      
+\\\/.\.
+/.//\..
+/\\//\\
+./\\\\.
+\\\\///
+../\/./
+.\/\/..
+[s7_dive8] t=0s new best leaf 175 (entry col 0)
+V      
+\\\/.\.
+/.//\..
+/\\//\\
+./\\\\.
+\\\\///
+../\///
+.\/\/\/
+[s7_dive8] t=0s new best leaf 179 (entry col 0)
+V      
+\\\./\.
+..\/\..
+/\\//\\
+./\\\\.
+\\\\///
+../\/\/
+.\//.//
+[s7_dive8] t=0s new best leaf 186 (entry col 0)
+V      
+\\/\\..
+..//\.\
+/\\//\\
+./\\\\.
+\\\\///
+../\/..
+.\/\\/.
+[s7_dive8] t=0s new best leaf 192 (entry col 0)
+V      
+\\.....
+.../\.\
+/\\//\\
+\.\\\\.
+/\\\///
+\\\\/.\
+\\\/.//
+[s7_dive8] t=0s new best leaf 208 (entry col 0)
+V      
+\\.....
+/.\/\.\
+/\\//\\
+\.\\\\.
+/\\\///
+\\\\/.\
+\\\/.//
+[s7_dive8] t=0s new best leaf 219 (entry col 0)
+V      
+\\\....
+/.//\.\
+/\\//\\
+\.\\\\.
+/\\\///
+\\\\/.\
+\\\/.//
+[s7_dive8] t=0s new best leaf 242 (entry col 0)
+V      
+\\/\.\.
+/.//\.\
+/\\//\\
+\.\\\\.
+/\\\///
+\\\\/.\
+\\\/.//
+[s7_dive8] t=0s new best leaf 250 (entry col 0)
+V      
+\\./\\.
+/.\//.\
+/\\//\\
+\.\\\\.
+/\\\///
+\\\\/.\
+\\\/.//
+[s7_dive8] t=0s new best leaf 251 (entry col 0)
+V      
+\\\/\\\
+/.\//./
+\\\//\\
+\.\\\\.
+/\\\///
+\./\/./
+\/./...
+[s7_dive8] t=0s new best leaf 264 (entry col 0)
+V      
+\\./\\\
+..///.\
+/\\/\/\
+./\\\\.
+\\\\///
+../\/.\
+\\/\.//
+[s7_dive8] t=0s new best leaf 270 (entry col 0)
+V      
+\\./\\\
+\.\//.\
+/\\/\/\
+./\\\\.
+\\\\///
+../\/.\
+\\/\.//
+[s7_dive8] t=0s new best leaf 276 (entry col 0)
+V      
+\\\//\\
+/.\//..
+\\\\/\\
+.\\/\/.
+\\\\/\/
+\.////.
+\\\\//.
+[s7_dive8] t=0s new best leaf 282 (entry col 0)
+V      
+\\/.\\.
+/.//\.\
+\\\/\\/
+/\\/\/.
+.\\\///
+\\\\/./
+\\./\/.
+[s7_dive8] t=0s new best leaf 296 (entry col 0)
+V      
+\\/\.\\
+/./.\\/
+/\\/\/\
+\.\\/\/
+//\///\
+\.\///\
+\\\.///
+[s7_dive8] t=0s new best leaf 313 (entry col 0)
+V      
+\\\//\\
+\.\//.\
+/\\\/\\
+./\\\\.
+//\/\\\
+\.\\/./
+\/\.///
+[s7_dive8] t=15s new best leaf 314 (entry col 0)
+V      
+\\/\..\
+/.\\/.\
+\\\\/\\
+\\\/\/.
+.\\\///
+/./\/\\
+\\\//./
+[s7_dive8] t=18s new best leaf 322 (entry col 0)
+V      
+\\/\/\\
+/.//.//
+/\\//\\
+\/\\/\.
+/\\\///
+\.//./.
+\\/\//.
+[s7_dive8] cull #1 keepKey>6384 kept=5964514 droppedTotal=6035486 droppedMaxF=793
+[s7_dive8] t=30s pops=1955840 exp=21528355 childEvals=64585065 (2.15M/s) leaves=24998441 cuts=2825030 heap=9197757 heapMaxF=856 heapMinF=473 topKeyF=816 dropped=6035486 droppedMaxF=793 bestLeaf=322
+[s7_dive8] t=31s new best leaf 332 (entry col 0)
+V      
+\\/\\/\
+/./\\.\
+///////
+\/\\//\
+\\\/\//
+\./\\./
+.\\./\/
+[s7_dive8] cull #2 keepKey>6480 kept=5953724 droppedTotal=12081762 droppedMaxF=807
+[s7_dive8] cull #3 keepKey>6528 kept=5797201 droppedTotal=18284561 droppedMaxF=814
+[s7_dive8] t=60s pops=4061184 exp=43735357 childEvals=131206071 (2.19M/s) leaves=51411811 cuts=5808803 heap=11965543 heapMaxF=844 heapMinF=473 topKeyF=796 dropped=18284561 droppedMaxF=814 bestLeaf=332
+[s7_dive8] cull #4 keepKey>6552 kept=5794053 droppedTotal=24490508 droppedMaxF=819
+[s7_dive8] cull #5 keepKey>6560 kept=5953811 droppedTotal=30536697 droppedMaxF=819
+[s7_dive8] cull #6 keepKey>6568 kept=5990643 droppedTotal=36546054 droppedMaxF=819
+[s7_dive8] t=90s pops=6132736 exp=65186866 childEvals=195560598 (2.17M/s) leaves=77141888 cuts=8740090 heap=7945704 heapMaxF=840 heapMinF=473 topKeyF=788 dropped=36546054 droppedMaxF=819 bestLeaf=332
+[s7_dive8] cull #7 keepKey>6576 kept=5837290 droppedTotal=42708764 droppedMaxF=819
+[s7_dive8] cull #8 keepKey>6560 kept=5987816 droppedTotal=48720948 droppedMaxF=819
+[s7_dive8] t=119s new best leaf 342 (entry col 0)
+V      
+\\.\\\.
+.\\\\\\
+/\\\/\\
+\////./
+.\\/\//
+\./////
+\\\/.//
+[s7_dive8] t=120s pops=8215552 exp=86452524 childEvals=259357572 (2.16M/s) leaves=102757714 cuts=11681429 heap=9744961 heapMaxF=834 heapMinF=473 topKeyF=769 dropped=48720948 droppedMaxF=819 bestLeaf=342
+[s7_dive8] cull #9 keepKey>6576 kept=5947107 droppedTotal=54773841 droppedMaxF=819
+[s7_dive8] cull #10 keepKey>6552 kept=5998939 droppedTotal=60774902 droppedMaxF=819
+[s7_dive8] t=150s pops=10271744 exp=107253468 childEvals=321760404 (2.14M/s) leaves=127918528 cuts=14583229 heap=11230281 heapMaxF=833 heapMinF=473 topKeyF=744 dropped=60774902 droppedMaxF=819 bestLeaf=342
+[s7_dive8] cull #11 keepKey>6560 kept=5956434 droppedTotal=66818468 droppedMaxF=819
+[s7_dive8] cull #12 keepKey>6536 kept=5980947 droppedTotal=72837521 droppedMaxF=819
+[s7_dive8] t=180s pops=12240896 exp=127055828 childEvals=381167484 (2.12M/s) leaves=151925804 cuts=17353743 heap=11994592 heapMaxF=831 heapMinF=473 topKeyF=753 dropped=72837521 droppedMaxF=819 bestLeaf=342
+[s7_dive8] cull #13 keepKey>6528 kept=5991863 droppedTotal=78845658 droppedMaxF=819
+[s7_dive8] cull #14 keepKey>6520 kept=5999206 droppedTotal=84846452 droppedMaxF=819
+[s7_dive8] cull #15 keepKey>6520 kept=5980489 droppedTotal=90865963 droppedMaxF=819
+[s7_dive8] t=210s pops=14166016 exp=146335813 childEvals=439007439 (2.09M/s) leaves=175341023 cuts=20048288 heap=6416356 heapMaxF=829 heapMinF=473 topKeyF=715 dropped=90865963 droppedMaxF=819 bestLeaf=342
+[s7_dive8] t=218s new best leaf 346 (entry col 1)
+ V     
+.\\.\.\
+//\\\\\
+\.\\/.\
+//\\///
+\\/\//\
+\.///./
+\\\/\\/
+[s7_dive8] cull #16 keepKey>6504 kept=5997888 droppedTotal=96868075 droppedMaxF=819
+[s7_dive8] cull #17 keepKey>6504 kept=5991673 droppedTotal=102876402 droppedMaxF=819
+[s7_dive8] t=240s pops=16348160 exp=168102194 childEvals=504306582 (2.10M/s) leaves=201785554 cuts=23105914 heap=8436522 heapMaxF=828 heapMinF=473 topKeyF=768 dropped=102876402 droppedMaxF=819 bestLeaf=346
+[s7_dive8] cull #18 keepKey>6496 kept=5972169 droppedTotal=108904233 droppedMaxF=819
+[s7_dive8] cull #19 keepKey>6480 kept=5978637 droppedTotal=114925596 droppedMaxF=819
+[s7_dive8] t=270s pops=18611200 exp=190604634 childEvals=571813902 (2.12M/s) leaves=229195471 cuts=26269630 heap=10818575 heapMaxF=825 heapMinF=473 topKeyF=754 dropped=114925596 droppedMaxF=819 bestLeaf=346
+[s7_dive8] cull #20 keepKey>6472 kept=5989111 droppedTotal=120936485 droppedMaxF=819
+[s7_dive8] cull #21 keepKey>6472 kept=5972358 droppedTotal=126964127 droppedMaxF=819
+[s7_dive8] cull #22 keepKey>6464 kept=5969985 droppedTotal=132994142 droppedMaxF=819
+[s7_dive8] t=300s pops=20862976 exp=212945210 childEvals=638835630 (2.13M/s) leaves=256381558 cuts=29411005 heap=7103719 heapMaxF=821 heapMinF=473 topKeyF=752 dropped=132994142 droppedMaxF=819 bestLeaf=346
+[s7_dive8] cull #23 keepKey>6456 kept=5982875 droppedTotal=139011267 droppedMaxF=819
+[s7_dive8] cull #24 keepKey>6448 kept=5992871 droppedTotal=145018396 droppedMaxF=819
+[s7_dive8] t=330s pops=23136256 exp=235326411 childEvals=705979233 (2.14M/s) leaves=283738149 cuts=32583748 heap=9312533 heapMaxF=820 heapMinF=473 topKeyF=739 dropped=145018396 droppedMaxF=819 bestLeaf=346
+[s7_dive8] cull #25 keepKey>6440 kept=5986746 droppedTotal=151031650 droppedMaxF=819
+[s7_dive8] cull #26 keepKey>6440 kept=5990057 droppedTotal=157041593 droppedMaxF=819
+[s7_dive8] t=360s pops=25396224 exp=257657768 childEvals=772973304 (2.15M/s) leaves=310920167 cuts=35772921 heap=11580859 heapMaxF=818 heapMinF=473 topKeyF=726 dropped=157041593 droppedMaxF=819 bestLeaf=346
+[s7_dive8] cull #27 keepKey>6432 kept=5968639 droppedTotal=163072954 droppedMaxF=819
+[s7_dive8] cull #28 keepKey>6416 kept=5981216 droppedTotal=169091738 droppedMaxF=819
+[s7_dive8] cull #29 keepKey>6408 kept=5973641 droppedTotal=175118097 droppedMaxF=819
+[s7_dive8] t=390s pops=27742208 exp=280882542 childEvals=842647626 (2.16M/s) leaves=339120600 cuts=39082324 heap=8444067 heapMaxF=816 heapMinF=473 topKeyF=775 dropped=175118097 droppedMaxF=819 bestLeaf=346
+[s7_dive8] cull #30 keepKey>6392 kept=5985348 droppedTotal=181132749 droppedMaxF=819
+[s7_dive8] cull #31 keepKey>6384 kept=5987205 droppedTotal=187145544 droppedMaxF=819
+[s7_dive8] t=420s pops=30065664 exp=303726814 childEvals=911180442 (2.17M/s) leaves=366973388 cuts=42360234 heap=10974466 heapMaxF=812 heapMinF=473 topKeyF=763 dropped=187145544 droppedMaxF=819 bestLeaf=346
+[s7_dive8] cull #32 keepKey>6376 kept=5998458 droppedTotal=193147086 droppedMaxF=819
+[s7_dive8] t=424s new best leaf 354 (entry col 0)
+V      
+\\/\.\\
+/\\\\\\
+//\\\\.
+\.\//\\
+\\\//\.
+\.\/\//
+\/\\.//
+[s7_dive8] cull #33 keepKey>6376 kept=5982932 droppedTotal=199164154 droppedMaxF=819
+[s7_dive8] cull #34 keepKey>6368 kept=5989257 droppedTotal=205174897 droppedMaxF=819
+[s7_dive8] t=450s pops=32753664 exp=330134512 childEvals=990403536 (2.20M/s) leaves=399113032 cuts=46133686 heap=9847413 heapMaxF=812 heapMinF=473 topKeyF=770 dropped=205174897 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #35 keepKey>6368 kept=5972258 droppedTotal=211202639 droppedMaxF=819
+[s7_dive8] cull #36 keepKey>6344 kept=5990601 droppedTotal=217212038 droppedMaxF=819
+[s7_dive8] cull #37 keepKey>6336 kept=5993720 droppedTotal=223218318 droppedMaxF=819
+[s7_dive8] t=480s pops=35491840 exp=356816902 childEvals=1070450706 (2.23M/s) leaves=431684570 cuts=49976767 heap=8754153 heapMaxF=806 heapMinF=473 topKeyF=704 dropped=223218318 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #38 keepKey>6328 kept=5993430 droppedTotal=229224888 droppedMaxF=819
+[s7_dive8] cull #39 keepKey>6320 kept=5983121 droppedTotal=235241767 droppedMaxF=819
+[s7_dive8] cull #40 keepKey>6312 kept=5975144 droppedTotal=241266623 droppedMaxF=819
+[s7_dive8] t=510s pops=38303744 exp=383945287 childEvals=1151835861 (2.26M/s) leaves=464939546 cuts=53916459 heap=7767950 heapMaxF=803 heapMinF=473 topKeyF=734 dropped=241266623 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #41 keepKey>6296 kept=5983572 droppedTotal=247283051 droppedMaxF=819
+[s7_dive8] cull #42 keepKey>6288 kept=5985964 droppedTotal=253297087 droppedMaxF=819
+[s7_dive8] cull #43 keepKey>6280 kept=5972757 droppedTotal=259324330 droppedMaxF=819
+[s7_dive8] t=540s pops=41076736 exp=410520678 childEvals=1231562034 (2.28M/s) leaves=497537293 cuts=57776076 heap=6403661 heapMaxF=800 heapMinF=473 topKeyF=753 dropped=259324330 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #44 keepKey>6264 kept=5983664 droppedTotal=265340666 droppedMaxF=819
+[s7_dive8] cull #45 keepKey>6256 kept=5972522 droppedTotal=271368144 droppedMaxF=819
+[s7_dive8] t=570s pops=43888640 exp=437225881 childEvals=1311677643 (2.30M/s) leaves=530390926 cuts=61667089 heap=11025607 heapMaxF=796 heapMinF=473 topKeyF=718 dropped=271368144 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #46 keepKey>6240 kept=5968948 droppedTotal=277399196 droppedMaxF=819
+[s7_dive8] cull #47 keepKey>6224 kept=5997018 droppedTotal=283402178 droppedMaxF=819
+[s7_dive8] cull #48 keepKey>6224 kept=5970412 droppedTotal=289431766 droppedMaxF=819
+[s7_dive8] t=600s pops=46701568 exp=463619483 childEvals=1390858449 (2.32M/s) leaves=563009133 cuts=65536576 heap=9261495 heapMaxF=794 heapMinF=473 topKeyF=705 dropped=289431766 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #49 keepKey>6208 kept=5974940 droppedTotal=295456826 droppedMaxF=819
+[s7_dive8] cull #50 keepKey>6200 kept=5974882 droppedTotal=301481944 droppedMaxF=819
+[s7_dive8] cull #51 keepKey>6184 kept=5974771 droppedTotal=307507173 droppedMaxF=819
+[s7_dive8] t=630s pops=49617920 exp=490712508 childEvals=1472137524 (2.34M/s) leaves=596599659 cuts=69533688 heap=7784500 heapMaxF=789 heapMinF=473 topKeyF=691 dropped=307507173 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #52 keepKey>6168 kept=5979931 droppedTotal=313527242 droppedMaxF=819
+[s7_dive8] cull #53 keepKey>6160 kept=5976474 droppedTotal=319550768 droppedMaxF=819
+[s7_dive8] t=660s pops=52451328 exp=516733842 childEvals=1550201526 (2.35M/s) leaves=628990979 cuts=73403512 heap=11522429 heapMaxF=784 heapMinF=473 topKeyF=724 dropped=319550768 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #54 keepKey>6144 kept=5975318 droppedTotal=325575450 droppedMaxF=819
+[s7_dive8] cull #55 keepKey>6128 kept=5985155 droppedTotal=331590295 droppedMaxF=819
+[s7_dive8] cull #56 keepKey>6112 kept=5992529 droppedTotal=337597766 droppedMaxF=819
+[s7_dive8] t=690s pops=55022592 exp=540115362 childEvals=1620346086 (2.35M/s) leaves=658208444 cuts=76896946 heap=7527572 heapMaxF=779 heapMinF=473 topKeyF=716 dropped=337597766 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #57 keepKey>6104 kept=5989525 droppedTotal=343608241 droppedMaxF=819
+[s7_dive8] cull #58 keepKey>6080 kept=5999050 droppedTotal=349609191 droppedMaxF=819
+[s7_dive8] t=720s pops=57525248 exp=562630184 childEvals=1687890552 (2.34M/s) leaves=686457690 cuts=80275931 heap=8917560 heapMaxF=777 heapMinF=473 topKeyF=718 dropped=349609191 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #59 keepKey>6072 kept=5975413 droppedTotal=355633778 droppedMaxF=819
+[s7_dive8] cull #60 keepKey>6048 kept=5995638 droppedTotal=361638140 droppedMaxF=819
+[s7_dive8] t=750s pops=60152832 exp=585991388 childEvals=1757974164 (2.34M/s) leaves=715883444 cuts=83808265 heap=10652931 heapMaxF=771 heapMinF=473 topKeyF=703 dropped=361638140 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #61 keepKey>6040 kept=5999509 droppedTotal=367638631 droppedMaxF=819
+[s7_dive8] cull #62 keepKey>6024 kept=5989338 droppedTotal=373649293 droppedMaxF=819
+[s7_dive8] cull #63 keepKey>6000 kept=5999730 droppedTotal=379649563 droppedMaxF=819
+[s7_dive8] t=780s pops=62836736 exp=609570267 childEvals=1828710801 (2.34M/s) leaves=745730032 cuts=87388727 heap=6372216 heapMaxF=767 heapMinF=473 topKeyF=721 dropped=379649563 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #64 keepKey>5984 kept=5997857 droppedTotal=385651706 droppedMaxF=819
+[s7_dive8] cull #65 keepKey>5968 kept=5984717 droppedTotal=391666989 droppedMaxF=819
+[s7_dive8] t=810s pops=65506304 exp=632734765 childEvals=1898204295 (2.34M/s) leaves=775192178 cuts=90951669 heap=7658698 heapMaxF=762 heapMinF=473 topKeyF=725 dropped=391666989 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #66 keepKey>5952 kept=5966055 droppedTotal=397700934 droppedMaxF=819
+[s7_dive8] cull #67 keepKey>5928 kept=5977460 droppedTotal=403723474 droppedMaxF=819
+[s7_dive8] t=840s pops=68234240 exp=656123609 childEvals=1968370827 (2.34M/s) leaves=805082618 cuts=94578398 heap=8862732 heapMaxF=757 heapMinF=473 topKeyF=709 dropped=403723474 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #68 keepKey>5912 kept=5975224 droppedTotal=409748250 droppedMaxF=819
+[s7_dive8] cull #69 keepKey>5888 kept=5992815 droppedTotal=415755435 droppedMaxF=819
+[s7_dive8] t=870s pops=70985728 exp=679385840 childEvals=2038157520 (2.34M/s) leaves=834953459 cuts=98224011 heap=9838779 heapMaxF=750 heapMinF=473 topKeyF=638 dropped=415755435 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #70 keepKey>5872 kept=5991886 droppedTotal=421763549 droppedMaxF=819
+[s7_dive8] cull #71 keepKey>5856 kept=5967605 droppedTotal=427795944 droppedMaxF=819
+[s7_dive8] t=900s pops=73800704 exp=702808240 childEvals=2108424720 (2.34M/s) leaves=865209350 cuts=101948377 heap=10662813 heapMaxF=746 heapMinF=473 topKeyF=691 dropped=427795944 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #72 keepKey>5824 kept=5996766 droppedTotal=433799178 droppedMaxF=819
+[s7_dive8] cull #73 keepKey>5808 kept=5988495 droppedTotal=439810683 droppedMaxF=819
+[s7_dive8] t=930s pops=76633088 exp=726004002 childEvals=2178012006 (2.34M/s) leaves=895348315 cuts=105701136 heap=11147874 heapMaxF=741 heapMinF=473 topKeyF=677 dropped=439810683 droppedMaxF=819 bestLeaf=354
+[s7_dive8] cull #74 keepKey>5784 kept=5982584 droppedTotal=445828099 droppedMaxF=819
+[s7_dive8] cull #75 keepKey>5760 kept=5981246 droppedTotal=451846853 droppedMaxF=819
+[s7_dive8] t=955s new best leaf 375 (entry col 0)
+V      
+\\\\.\\
+/\\/\\\
+.\///\.
+\///\//
+\//\/\/
+\.\////
+\\\/./.
+[s7_dive8] t=955s new best leaf 376 (entry col 0)
+V      
+\\\\.\\
+/\\/\\\
+.\///\.
+\///\//
+\//\/\/
+\.\////
+\\\/./\
+[s7_dive8] t=955s new best leaf 407 (entry col 0)
+V      
+\\\\.\\
+/\\/\\\
+.\///\.
+\///\//
+\//\/\/
+\.\////
+\\\/.//
+[s7_dive8] t=960s pops=79397888 exp=748173679 childEvals=2244521037 (2.34M/s) leaves=924374059 cuts=109357878 heap=10768572 heapMaxF=735 heapMinF=473 topKeyF=667 dropped=451846853 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #76 keepKey>5736 kept=5971540 droppedTotal=457875313 droppedMaxF=819
+[s7_dive8] cull #77 keepKey>5704 kept=5993724 droppedTotal=463881589 droppedMaxF=819
+[s7_dive8] t=990s pops=82159616 exp=769916277 childEvals=2309748831 (2.33M/s) leaves=953002098 cuts=113007043 heap=9941828 heapMaxF=728 heapMinF=473 topKeyF=663 dropped=463881589 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #78 keepKey>5688 kept=5981077 droppedTotal=469900512 droppedMaxF=819
+[s7_dive8] cull #79 keepKey>5656 kept=5994789 droppedTotal=475905723 droppedMaxF=819
+[s7_dive8] t=1020s pops=84912128 exp=791158429 childEvals=2373475287 (2.33M/s) leaves=981148349 cuts=116653714 heap=8609076 heapMaxF=721 heapMinF=473 topKeyF=641 dropped=475905723 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #80 keepKey>5632 kept=5986430 droppedTotal=481919293 droppedMaxF=819
+[s7_dive8] cull #81 keepKey>5608 kept=5958286 droppedTotal=487961007 droppedMaxF=819
+[s7_dive8] t=1050s pops=87891968 exp=813708960 childEvals=2441126880 (2.32M/s) leaves=1011196283 cuts=120614566 heap=7646068 heapMaxF=716 heapMinF=473 topKeyF=624 dropped=487961007 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #82 keepKey>5576 kept=5960480 droppedTotal=494000527 droppedMaxF=819
+[s7_dive8] cull #83 keepKey>5544 kept=5967574 droppedTotal=500032953 droppedMaxF=819
+[s7_dive8] t=1080s pops=90825728 exp=835455110 childEvals=2506365330 (2.32M/s) leaves=1040358985 cuts=124539292 heap=5978994 heapMaxF=708 heapMinF=473 topKeyF=625 dropped=500032953 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #84 keepKey>5512 kept=5987163 droppedTotal=506045790 droppedMaxF=819
+[s7_dive8] t=1110s pops=93725696 exp=856510086 childEvals=2569530258 (2.31M/s) leaves=1068763833 cuts=128445705 heap=9764848 heapMaxF=703 heapMinF=473 topKeyF=648 dropped=506045790 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #85 keepKey>5480 kept=5998753 droppedTotal=512047037 droppedMaxF=819
+[s7_dive8] cull #86 keepKey>5456 kept=5961797 droppedTotal=518085240 droppedMaxF=819
+[s7_dive8] t=1140s pops=96851968 exp=878709571 childEvals=2636128713 (2.31M/s) leaves=1098918917 cuts=132678664 heap=7736325 heapMaxF=696 heapMinF=473 topKeyF=607 dropped=518085240 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #87 keepKey>5408 kept=5998297 droppedTotal=524086943 droppedMaxF=819
+[s7_dive8] t=1170s pops=100089856 exp=901129549 childEvals=2703388647 (2.31M/s) leaves=1129597618 cuts=137096829 heap=11477712 heapMaxF=687 heapMinF=473 topKeyF=634 dropped=524086943 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #88 keepKey>5376 kept=5998005 droppedTotal=530088938 droppedMaxF=819
+[s7_dive8] cull #89 keepKey>5336 kept=5996585 droppedTotal=536092353 droppedMaxF=819
+[s7_dive8] t=1200s pops=103226368 exp=922288075 childEvals=2766864225 (2.31M/s) leaves=1158757696 cuts=141414873 heap=8311232 heapMaxF=681 heapMinF=473 topKeyF=623 dropped=536092353 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #90 keepKey>5296 kept=5970069 droppedTotal=542122284 droppedMaxF=819
+[s7_dive8] t=1230s pops=106390528 exp=943013498 childEvals=2829040494 (2.30M/s) leaves=1187530953 cuts=145821804 heap=10551959 heapMaxF=671 heapMinF=473 topKeyF=622 dropped=542122284 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #91 keepKey>5248 kept=5949530 droppedTotal=548172754 droppedMaxF=819
+[s7_dive8] cull #92 keepKey>5192 kept=5967488 droppedTotal=554205266 droppedMaxF=819
+[s7_dive8] t=1260s pops=109832192 exp=964824374 childEvals=2894473122 (2.30M/s) leaves=1218051131 cuts=150683435 heap=6708920 heapMaxF=666 heapMinF=473 topKeyF=522 dropped=554205266 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #93 keepKey>5136 kept=5948393 droppedTotal=560256873 droppedMaxF=819
+[s7_dive8] t=1290s pops=113723392 exp=988422439 childEvals=2965267317 (2.30M/s) leaves=1251394413 cuts=156303244 heap=8890352 heapMaxF=653 heapMinF=473 topKeyF=625 dropped=560256873 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #94 keepKey>5064 kept=5969914 droppedTotal=566286959 droppedMaxF=819
+[s7_dive8] t=1320s pops=117777408 exp=1011752006 childEvals=3035256018 (2.30M/s) leaves=1284675873 cuts=162355943 heap=10185241 heapMaxF=641 heapMinF=473 topKeyF=554 dropped=566286959 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #95 keepKey>4984 kept=5957798 droppedTotal=572329161 droppedMaxF=819
+[s7_dive8] t=1350s pops=121839616 exp=1033622645 childEvals=3100867935 (2.30M/s) leaves=1316246822 cuts=168674117 heap=9995194 heapMaxF=631 heapMinF=473 topKeyF=553 dropped=572329161 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #96 keepKey>4872 kept=5972566 droppedTotal=578356595 droppedMaxF=819
+[s7_dive8] t=1380s pops=126440448 exp=1056403418 childEvals=3169210254 (2.30M/s) leaves=1349506606 cuts=176209352 heap=8734287 heapMaxF=616 heapMinF=473 topKeyF=580 dropped=578356595 droppedMaxF=819 bestLeaf=407
+[s7_dive8] t=1410s pops=131332096 exp=1078123323 childEvals=3234369969 (2.29M/s) leaves=1381601475 cuts=184697044 heap=11591536 heapMaxF=599 heapMinF=473 topKeyF=544 dropped=578356595 droppedMaxF=819 bestLeaf=407
+[s7_dive8] cull #97 keepKey>4664 kept=5983265 droppedTotal=584373330 droppedMaxF=819
+[s7_dive8] t=1440s pops=136906752 exp=1099720006 childEvals=3299160018 (2.29M/s) leaves=1413858046 cuts=194960763 heap=6247877 heapMaxF=576 heapMinF=473 topKeyF=532 dropped=584373330 droppedMaxF=819 bestLeaf=407
+[s7_dive8] t=1470s pops=143735808 exp=1122643201 childEvals=3367929603 (2.29M/s) leaves=1447946292 cuts=208501546 heap=4465238 heapMaxF=551 heapMinF=473 topKeyF=510 dropped=584373330 droppedMaxF=819 bestLeaf=407
+[s7_dive8] t=1495s pops=150849557 exp=1143243692 childEvals=3429731076 (2.29M/s) leaves=1477132798 cuts=224981260 heap=0 heapMaxF=0 heapMinF=-1 topKeyF=-1 dropped=584373330 droppedMaxF=819 bestLeaf=407
+[s7_dive8] DONE heapEmpty=true (empty heap with zero drops would be a proof that nothing beats 472)
+[s7_dive8] top leaf histogram score:count  407:1 376:1 375:1 374:1 354:1 351:1 349:1 346:1 344:1 343:2 342:2 341:1 340:1 339:1 338:4 337:3 336:1 335:1 334:2 333:4 332:6 331:3 330:1 329:5 328:8 

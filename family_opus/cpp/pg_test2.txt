@@ -1,0 +1,1040 @@
+DESIGN mid=R1B0  M0T0''=4M0T0+1R1B0+2R1T-1+60  R1B0''=0M0T0+0R1B0+1R1T-1+12  R1T-1''=0M0T0+1R1B0+0R1T-1+12
+\\\.../\\
+.\\???...
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+...???\\.
+\\/...\//
+DESIGN mid=R1B0  M0T0''=4M0T0+1R1B0+2R1T-1+64  R1B0''=0M0T0+0R1B0+1R1T-1+8  R1T-1''=0M0T0+1R1B0+0R1T-1+8
+\\/...\\\
+.\..../..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+../....\.
+\\/...\//
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+36  R1B0''=0M0T0+0R1B0+1R1T-1+12  R1T-1''=0M0T0+1R1B0+0R1T-1+12
+\\......\
+\\\...\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\.../\\
+\......\/
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+36  R1B0''=0M0T0+0R1B0+1R1T-1+12  R1T-1''=0M0T0+1R1B0+0R1T-1+12
+\.\\....\
+\..\..\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\..\..\
+\....\/./
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+36  R1B0''=0M0T0+0R1B0+1R1T-1+12  R1T-1''=0M0T0+1R1B0+0R1T-1+12
+\.\.\...\
+\...\.\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\.\...\
+\...\././
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+60  R1B0''=0M0T0+0R1B0+1R1T-1+20  R1T-1''=0M0T0+1R1B0+0R1T-1+20
+\\./\...\
+\\\/\.\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\.\//\\
+\...\/.\/
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+36  R1B0''=0M0T0+0R1B0+1R1T-1+12  R1T-1''=0M0T0+1R1B0+0R1T-1+12
+\.\..\..\
+\....\\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\\....\
+\..\.././
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+60  R1B0''=0M0T0+0R1B0+1R1T-1+20  R1T-1''=0M0T0+1R1B0+0R1T-1+20
+\\./.\..\
+\\\/.\\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\\.//\\
+\..\./.\/
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+60  R1B0''=0M0T0+0R1B0+1R1T-1+20  R1T-1''=0M0T0+1R1B0+0R1T-1+20
+\\../\..\
+\\\./\\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\\/./\\
+\..\/..\/
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+60  R1B0''=0M0T0+0R1B0+1R1T-1+20  R1T-1''=0M0T0+1R1B0+0R1T-1+20
+\.\\/\..\
+\..\/\\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\\/\..\
+\..\/\/./
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+40  R1B0''=0M0T0+0R1B0+1R1T-1+8  R1T-1''=0M0T0+1R1B0+0R1T-1+8
+\\......\
+/.\...\//
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/\.../.\
+\......\/
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+64  R1B0''=0M0T0+0R1B0+1R1T-1+16  R1T-1''=0M0T0+1R1B0+0R1T-1+16
+\\../\..\
+/.\./\\//
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/\\/./.\
+\..\/..\/
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+64  R1B0''=0M0T0+0R1B0+1R1T-1+16  R1T-1''=0M0T0+1R1B0+0R1T-1+16
+\\./.\..\
+/.\/.\\//
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/\\.//.\
+\..\./.\/
+DESIGN mid=R1B0  M0T0''=4M0T0+3R1B0+0R1T-1+64  R1B0''=0M0T0+0R1B0+1R1T-1+16  R1T-1''=0M0T0+1R1B0+0R1T-1+16
+\\./\...\
+/.\/\.\//
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/\.\//.\
+\...\/.\/
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+48  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\..\../\\
+\///..../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/..../\/\
+\\/..\../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+48  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\.\\../\\
+\/./..../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/...././\
+\\/..\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+48  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\...\./\\
+\//./.../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.../.\/\
+\\/.\.../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+64  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\..\\./\\
+\//\/.../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/...//\/\
+\\/.\/../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+48  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\.\.\./\\
+\/../.../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.../../\
+\\/.\././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+64  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\.\/\./\\
+\/.//.../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.../\./\
+\\/.\\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+48  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\....\/\\
+\//../../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../..\/\
+\\/\..../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+64  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\...\\/\\
+\//.\/../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/..//.\/\
+\\/\/.../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+64  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\..\.\/\\
+\//\./../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.././\/\
+\\/\./../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+80  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\..\/\/\\
+\//\//../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../\/\/\
+\\/\\/../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+48  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\.\..\/\\
+\/.../../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../.../\
+\\/\.././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+64  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\.\./\/\\
+\/..//../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../\../\
+\\/\\././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+64  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\.\/.\/\\
+\/././../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../.\./\
+\\/\.\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+80  R1B0''=0M0T0+1R1B0+0R1T-1+16  R1T-1''=0M0T0+0R1B0+1R1T-1+16
+\.\/\\/\\
+\/./\/../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/..//\./\
+\\/\/\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+2R1B0+1R1T-1+20  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\.\...\.\
+.?.???.?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?.???.?.
+\.\..././
+DESIGN mid=R1T-1  M0T0''=4M0T0+2R1B0+1R1T-1+28  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\.\...\.\
+/......./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+\.......\
+\.\..././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+60  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\/..\\.\
+/..../.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\....\
+\.\/..\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+60  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\/.\.\.\
+/.../..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..\...\
+\.\./.\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\/.\\\.\
+/.../\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\...\
+\.\//.\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\/./\\.\
+/...//.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\\...\
+\.\/\.\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+60  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\/\..\.\
+/../...\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/...\..\
+\.\../\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\/\\.\.\
+/../\..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/../\..\
+\.\.//\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\/\.\\.\
+/../.\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./.\..\
+\.\/./\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+92  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\/\/\\.\
+/..//\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\\..\
+\.\/\/\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\//.\\.\
+/.././.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\.\..\
+\.\/.\\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+92  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\//\\\.\
+/../\/.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\/\..\
+\.\//\\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\//\.\.\
+/..//..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..\\..\
+\.\./\\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+92  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\//\\\.\
+/..//\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\\..\
+\.\//\\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+44  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\....\.\
+/.\....\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..../.\
+\.\....//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+60  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\.../\.\
+/.\..\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./../.\
+\.\\...//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+60  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\../.\.\
+/.\.\..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.././.\
+\.\.\..//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\../\\.\
+/.\.\\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.//./.\
+\.\/\..//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\..\/\.\
+/.\.\/.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\/./.\
+\.\\/..//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\..\/\.\
+/.\.\\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.//./.\
+\.\\/..//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+60  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\./..\.\
+/.\\...\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/...//.\
+\.\..\.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\./\.\.\
+/.\\\..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..///.\
+\.\./\.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\./.\\.\
+/.\\.\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/././/.\
+\.\/.\.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+92  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\.//\\.\
+/.\\/\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\//.\
+\.\/\\.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\.\./\.\
+/.\\./.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\.//.\
+\.\\././/
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\.\./\.\
+/.\\.\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/././/.\
+\.\\././/
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\.\/.\.\
+/.\\/..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..\//.\
+\.\.\/.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+92  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\.\//\.\
+/.\\/\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\//.\
+\.\\\/.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+76  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\.\/.\.\
+/.\\\..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..///.\
+\.\.\/.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+92  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\.\/\\.\
+/.\\\\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.////.\
+\.\/\/.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+2R1B0+1R1T-1+44  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\.\...\.\
+//.....\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.....\\
+\.\..././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+56  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\/\....\
+/../../\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//../..\
+\....\\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+56  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\.\....\
+/.\/../\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//..//.\
+\....\.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+56  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\/.\...\
+/..././\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//./...\
+\...\.\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+72  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\//\...\
+/..//./\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//./\..\
+\...\\\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+56  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\..\...\
+/.\././\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//././.\
+\...\..//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+72  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\.\\...\
+/.\\/./\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//.///.\
+\...\/.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+56  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\/..\..\
+/....//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///....\
+\..\..\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+72  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\/./\..\
+/...///\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///\...\
+\..\\.\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+72  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\//.\..\
+/.././/\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///.\..\
+\..\.\\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+88  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\//\\..\
+/../\//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\////\..\
+\..\/\\//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+56  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\...\..\
+/.\..//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///../.\
+\..\...//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+72  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\..\\..\
+/.\.\//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\////./.\
+\..\/..//
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+72  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\.\.\..\
+/.\\.//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///.//.\
+\..\././/
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+88  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\.\/\..\
+/.\\///\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///\//.\
+\..\\/.//
+DESIGN mid=R1T-1  M0T0''=4M0T0+2R1B0+1R1T-1+20  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+.???????.
+\.\...\.\
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+\.\..././
+.???????.
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+52  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\....\.\\
+\//../\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\..\/\
+\\./..../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\...\\.\\
+\//.\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\/.\/\
+\\.//.../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+52  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\...\..\\
+\//./.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.\.\/\
+\\../.../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\...\/.\\
+\//.//\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\\.\/\
+\\.\/.../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\..\.\.\\
+\//\./\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\./\/\
+\\././../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\..\\..\\
+\//\/.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.\/\/\
+\\..//../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+84  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\..\\/.\\
+\//\//\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\\/\/\
+\\.\//../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+84  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\..\/\.\\
+\//\//\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\\/\/\
+\\./\/../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+52  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\..\...\\
+\///..\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\..\\/\
+\\.../../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\..\/..\\
+\////.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.\\\/\
+\\..\/../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\..\./.\\
+\///./\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\.\\/\
+\\.\./../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+84  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\..\\/.\\
+\///\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\/\\/\
+\\.\//../
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+36  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\....\\
+\/....\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\..../\
+\\...././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+52  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\../.\\
+\/...\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/.../\
+\\.\.././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\.//.\\
+\/../\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/\../\
+\\.\\././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\./\.\\
+\/../\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/\../\
+\\./\././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+52  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\./..\\
+\/..\.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\./../\
+\\..\././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\.//.\\
+\/..\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\/../\
+\\.\\././
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\/./.\\
+\/./.\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/.\./\
+\\.\.\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\/.\.\\
+\/./.\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/.\./\
+\\./.\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\//..\\
+\/./\.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\./\./\
+\\..\\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+84  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\///.\\
+\/./\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\/\./\
+\\.\\\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\/\..\\
+\/./\.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\./\./\
+\\../\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+84  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\/\/.\\
+\/./\\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\//\./\
+\\.\/\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+52  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\/...\\
+\/.\..\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.././\
+\\...\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\//..\\
+\/.\/.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.\/./\
+\\..\\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+68  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\/./.\\
+\/.\./\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\././\
+\\.\.\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+84  R1B0''=0M0T0+1R1B0+0R1T-1+12  R1T-1''=0M0T0+0R1B0+1R1T-1+12
+\.\/\/.\\
+\/.\\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\//./\
+\\.\/\/./
+DESIGN mid=R1T-1  M0T0''=4M0T0+0R1B0+3R1T-1+72  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\.\.../\\
+//....\\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\\\....\\
+\\\..././
+DESIGN mid=R1T-1  M0T0''=16M0T0+10R1B0+5R1T-1+112  R1B0''=0M0T0+1R1B0+0R1T-1+8  R1T-1''=0M0T0+0R1B0+1R1T-1+8
+\\.....\\
+.\\...\\.
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+.\\...//.
+\\.....//

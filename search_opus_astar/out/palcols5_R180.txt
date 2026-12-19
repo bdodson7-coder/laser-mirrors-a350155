@@ -1,0 +1,28 @@
+PalCols n=5 class=R180 EXHAUSTIVE leaves=31956 ms=23
+col=0 best=108 leaves=15664
+score=108 resim=108 OK col=0
+V    
+\\\\\
+\\/\.
+//.\\
+.\///
+\\///
+
+col=1 best=98 leaves=11304
+score=98 resim=98 OK col=1
+ V   
+/./\\
+/\\\\
+/\.\\
+\\/\/
+\/\./
+
+col=2 best=84 leaves=4988
+score=84 resim=84 OK col=2
+  V  
+///.\
+///\\
+\\.//
+\////
+\.///
+

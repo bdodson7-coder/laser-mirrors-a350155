@@ -1,0 +1,2 @@
+﻿=== 2026-12-18T00:04:03 START -DminF=190 -Dsplit=9 NsFast2 7 UD 2 2 43200 0,1,2,3 381 out/ud_k2.txt 226
+tasks=22622 split=9 minF=190 start=226 genLeaves=6944 genBest=0

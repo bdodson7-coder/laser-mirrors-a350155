@@ -1,0 +1,5 @@
+B120  free 1-ring: DONE t=1 m=5 nodes=1582786 best=282 time=0.0s
+B233  free 1-ring: DONE t=1 m=6 nodes=11456357 best=476 time=0.3s
+B472  free 1-ring: DONE t=1 m=7 nodes=76920870 best=784 time=2.5s
+B428  free 1-ring: DONE t=1 m=7 nodes=185433975 best=1768 time=5.7s
+B810  free 1-ring: DONE t=1 m=8 nodes=1362953485 best=3302 time=42.3s

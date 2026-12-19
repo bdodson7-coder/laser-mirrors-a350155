@@ -1,0 +1,10 @@
+six identities True sum nodes True
+summit720 identities True sum nodes True
+jobs six 4989 summit 7974
+six-proof 233 board: ['\\\\/.\\\\', '/\\\\/\\.', '/.\\//\\', '\\.\\\\//', '\\\\/\\/.', '\\\\\\.//'] -> (233, 259, (0, -1), 'left')
+six-replay board: ['\\\\/.\\\\', '/\\\\/\\.', '/.\\//\\', '\\.\\\\//', '\\\\/\\/.', '\\\\\\.//'] -> (233, 259, (0, -1), 'left') same as log: True
+OEIS 7x7 428 board -> (428, 585, (7, 6), 'bottom')
+OEIS 8x8 810 board -> (810, 1125, (8, 7), 'bottom')
+n=2: exhaustive max by top-entry column: [6, 6]
+n=3: exhaustive max by top-entry column: [18, 14, 18]
+n=4: exhaustive max by top-entry column: [49, 49, 49, 49]

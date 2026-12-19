@@ -1,0 +1,330 @@
+[2026/12/17 21:25:19.837, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:25:19.841, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:25:19.857, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:25:19.857, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:25:19.858, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:25:19.858, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:25:19.862, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:25:19.862, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:25:19.863, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:25:19.863, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:25:19.863, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:25:19.865, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:25:19.868, javac.exe (PID: 31424, TID: 4920), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:25:19.875, javac.exe (PID: 31424, TID: 4920), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\javac.exe, "C:\Program Files\Java\jdk-17\bin\javac.exe" Link.java LinkAudit.java Frontier.java Gale.java HollowAudit.java) succeeded; PID=30640
+[2026/12/17 21:25:21.265, javac.exe (PID: 31424, TID: 4920), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=30640 terminated. Exit code=0
+[2026/12/17 21:25:21.285, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:25:21.289, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:25:21.302, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:25:21.303, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:25:21.303, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:25:21.303, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:25:21.307, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:25:21.307, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:25:21.307, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:25:21.308, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:25:21.308, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:25:21.309, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:25:21.312, java.exe (PID: 17984, TID: 26368), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:25:21.320, java.exe (PID: 17984, TID: 26368), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\java.exe, "C:\Program Files\Java\jdk-17\bin\java.exe" LinkAudit) succeeded; PID=28460
+[2026/12/17 21:25:40.427, java.exe (PID: 17984, TID: 26368), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=28460 terminated. Exit code=0
+[2026/12/17 21:25:40.469, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:25:40.472, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:25:40.485, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:25:40.485, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:25:40.485, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:25:40.486, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:25:40.489, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:25:40.489, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:25:40.489, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:25:40.490, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:25:40.490, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:25:40.492, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:25:40.495, java.exe (PID: 14780, TID: 20552), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:25:40.502, java.exe (PID: 14780, TID: 20552), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\java.exe, "C:\Program Files\Java\jdk-17\bin\java.exe" -Dcheck=true Link 5 0,0) succeeded; PID=340
+[2026/12/17 21:25:40.798, java.exe (PID: 14780, TID: 20552), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=340 terminated. Exit code=0
+[2026/12/17 21:26:01.007, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:26:01.010, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:26:01.022, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:26:01.022, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:01.022, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:01.023, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:26:01.025, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:26:01.026, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:26:01.026, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:01.026, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:01.026, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:26:01.028, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:26:01.031, javac.exe (PID: 19868, TID: 20208), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:26:01.037, javac.exe (PID: 19868, TID: 20208), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\javac.exe, "C:\Program Files\Java\jdk-17\bin\javac.exe" LinkSummit.java Link.java LinkAudit.java Frontier.java Gale.java HollowAudit.java) succeeded; PID=16180
+[2026/12/17 21:26:02.049, javac.exe (PID: 19868, TID: 20208), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=16180 terminated. Exit code=1
+[2026/12/17 21:26:16.747, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:26:16.750, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:26:16.764, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:26:16.764, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:16.765, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:16.765, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:26:16.769, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:26:16.769, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:26:16.770, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:16.770, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:16.770, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:26:16.772, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:26:16.776, javac.exe (PID: 27664, TID: 31468), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:26:16.784, javac.exe (PID: 27664, TID: 31468), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\javac.exe, "C:\Program Files\Java\jdk-17\bin\javac.exe" LinkSummit.java Link.java LinkAudit.java Frontier.java Gale.java HollowAudit.java) succeeded; PID=16004
+[2026/12/17 21:26:18.098, javac.exe (PID: 27664, TID: 31468), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=16004 terminated. Exit code=0
+[2026/12/17 21:26:18.121, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:26:18.126, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:26:18.141, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:26:18.141, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:18.142, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:18.142, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:26:18.146, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:26:18.147, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:26:18.147, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:18.147, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:18.147, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:26:18.149, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:26:18.154, java.exe (PID: 16424, TID: 19884), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:26:18.163, java.exe (PID: 16424, TID: 19884), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\java.exe, "C:\Program Files\Java\jdk-17\bin\java.exe" LinkAudit) succeeded; PID=29228
+[2026/12/17 21:26:37.785, java.exe (PID: 16424, TID: 19884), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=29228 terminated. Exit code=0
+[2026/12/17 21:26:37.837, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:26:37.840, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:26:37.857, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:26:37.858, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:37.858, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:37.859, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:26:37.863, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:26:37.864, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:26:37.864, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:37.865, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:37.865, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:26:37.867, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:26:37.871, java.exe (PID: 27228, TID: 14180), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:26:37.879, java.exe (PID: 27228, TID: 14180), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\java.exe, "C:\Program Files\Java\jdk-17\bin\java.exe" -Dcheck=true Link 5 0,0) succeeded; PID=21064
+[2026/12/17 21:26:38.195, java.exe (PID: 27228, TID: 14180), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=21064 terminated. Exit code=0
+[2026/12/17 21:26:38.226, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:26:38.233, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:26:38.252, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:26:38.252, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:38.252, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:38.253, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:26:38.256, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:26:38.257, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:26:38.257, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:38.257, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:38.258, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:26:38.259, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:26:38.263, java.exe (PID: 26548, TID: 17588), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:26:38.273, java.exe (PID: 26548, TID: 17588), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\java.exe, "C:\Program Files\Java\jdk-17\bin\java.exe" Link 5 0,0 0,0 0,0 0,0 0,0) succeeded; PID=25496
+[2026/12/17 21:26:38.748, java.exe (PID: 26548, TID: 17588), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=25496 terminated. Exit code=0
+[2026/12/17 21:26:38.765, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:26:38.770, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:26:38.785, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:26:38.785, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:38.786, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:38.786, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:26:38.789, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:26:38.790, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:26:38.790, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:38.790, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:38.791, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:26:38.793, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:26:38.797, java.exe (PID: 22512, TID: 30096), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:26:38.805, java.exe (PID: 22512, TID: 30096), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\java.exe, "C:\Program Files\Java\jdk-17\bin\java.exe" Link 7 5,472) succeeded; PID=22300
+[2026/12/17 21:26:58.038, java.exe (PID: 22512, TID: 30096), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=22300 terminated. Exit code=0
+[2026/12/17 21:26:58.069, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:26:58.077, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:26:58.089, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:26:58.089, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:58.090, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:26:58.090, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:26:58.093, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:26:58.093, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:26:58.093, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:58.094, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:26:58.094, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:26:58.096, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:26:58.099, java.exe (PID: 5572, TID: 3916), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:26:58.123, java.exe (PID: 5572, TID: 3916), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\java.exe, "C:\Program Files\Java\jdk-17\bin\java.exe" Frontier 7 12000 12 link) succeeded; PID=6436
+[2026/12/17 21:27:20.117, java.exe (PID: 5572, TID: 3916), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=6436 terminated. Exit code=0
+[2026/12/17 21:27:20.154, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:502 (JavaEnvironment::detect)]
+	TRACE: Entering JavaEnvironment::detect
+[2026/12/17 21:27:20.160, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=1.8.0_351; arch=32; productCode={26A24AE4-039D-4CA4-87B4-2F32180351F0}; type=0
+[2026/12/17 21:27:20.179, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={84539E3B-68B6-54F1-9CA3-EA920673C714}; type=1
+[2026/12/17 21:27:20.179, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:27:20.180, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {84539E3B-68B6-54F1-9CA3-EA920673C714} Java installation
+[2026/12/17 21:27:20.180, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({84539E3B-68B6-54F1-9CA3-EA920673C714})
+[2026/12/17 21:27:20.183, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(16.0.2+7|16.0.2+7|JDK|64bit|C:\Program Files\Java\jdk-16.0.2|{84539E3B-68B6-54F1-9CA3-EA920673C714}|-10|)
+[2026/12/17 21:27:20.184, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:519 (JavaEnvironment::detect)]
+	TRACE: Installed Java detected: version=; arch=64; productCode={F1FB15A1-E909-592A-BC35-C68EA29D4785}; type=1
+[2026/12/17 21:27:20.184, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:135 (`anonymous-namespace'::detectHomeDir)]
+	TRACE: Find home dir of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:27:20.184, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:302 (`anonymous-namespace'::detectFullVersion)]
+	TRACE: Detect full version of {F1FB15A1-E909-592A-BC35-C68EA29D4785} Java installation
+[2026/12/17 21:27:20.184, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:213 (`anonymous-namespace'::detectFullVersionFromMsi)]
+	TRACE: detectFullVersionFromMsi({F1FB15A1-E909-592A-BC35-C68EA29D4785})
+[2026/12/17 21:27:20.186, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:481 (`anonymous-namespace'::getInstalledJava)]
+	TRACE: InstalledJava(17.0.10+11|17.0.10+11|JDK|64bit|C:\Program Files\Java\jdk-17|{F1FB15A1-E909-592A-BC35-C68EA29D4785}|-10|)
+[2026/12/17 21:27:20.189, java.exe (PID: 30580, TID: 29004), JavaEnvironment.cpp:0 (JavaEnvironment::detect)]
+	TRACE: Exiting JavaEnvironment::detect (entered at JavaEnvironment.cpp:502)
+[2026/12/17 21:27:20.196, java.exe (PID: 30580, TID: 29004), Executor.cpp:706 (Executor2::startProcess)]
+	TRACE: CreateProcess(C:\Program Files\Java\jdk-17\bin\java.exe, "C:\Program Files\Java\jdk-17\bin\java.exe" LinkSummit 719 2) succeeded; PID=25704
+[2026/12/17 21:28:50.221, java.exe (PID: 30580, TID: 29004), Executor.cpp:667 (Executor2::execAndWait)]
+	TRACE: Process with PID=25704 terminated. Exit code=0

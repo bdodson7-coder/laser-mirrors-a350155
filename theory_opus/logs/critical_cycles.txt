@@ -1,0 +1,28 @@
+$ python critical_cycles.py
+cycle A: start ['/\\', '\\/'], entries [('R', 0), ('B', 1), ('R', 1)]
+    inputs {('T', 1): 1}   outputs {('R', 0): 2, ('B', 1): 1, ('R', 1): 2}
+cycle B: start ['/\\', '\\/'], entries [('B', 0), ('R', 1), ('B', 1)]
+    inputs {('L', 1): 1}   outputs {('B', 0): 2, ('R', 1): 1, ('B', 1): 2}
+cycle C: start ['\\.', '\\/'], entries [('B', 1), ('B', 1), ('B', 1), ('B', 1), ('B', 1), ('B', 1), ('B', 1), ('B', 1)]
+    inputs {('L', 0): 1}   outputs {('B', 1): 8, ('R', 1): 4, ('B', 0): 2, ('R', 0): 1}
+cycle D: start ['\\\\', './'], entries [('R', 1), ('R', 1), ('R', 1), ('R', 1), ('R', 1), ('R', 1), ('R', 1), ('R', 1)]
+    inputs {('T', 0): 1}   outputs {('R', 1): 8, ('B', 1): 4, ('R', 0): 2, ('B', 0): 1}
+cycle matrix M2 = [[3, 12], [2, 3]] (row = input position of the cycle, entries = outputs by position)
+
+Optimality of 3+2sqrt6 for 2x2 blocks (any weights u0,u1,v0,v1 > 0):
+  if gamma certifies, then (A)+(B):  2 s0 + 3 s1 <= gamma s1,  (C)+(D): 3 s0 + 12 s1 <= gamma s0,
+  with s0 = u0+v0, s1 = u1+v1.  Multiply: (gamma-3)^2 s0 s1 >= 24 s0 s1  =>  gamma >= 3 + 2 sqrt6.
+  ratios at weights (sqrt6,1): 7.898979485566356 7.898979485566357  3+2sqrt6 = 7.898979485566356
+3x3 cycle (input position 0): start ['\\//', '/.\\', '///'], 34 visits: inputs by position [1, 0, 0], outputs by position [3, 18, 46]
+3x3 transpose cycle (input position 0): start ['\\//', '/./', '/\\/'], 34 visits: inputs by position [1, 0, 0], outputs by position [3, 18, 46]
+3x3 cycle (input position 1): start ['/\\\\', '\\.\\', '///'], 15 visits: inputs by position [0, 1, 0], outputs by position [2, 9, 18]
+3x3 transpose cycle (input position 1): start ['/\\/', '\\./', '\\\\/'], 15 visits: inputs by position [0, 1, 0], outputs by position [2, 9, 18]
+3x3 cycle (input position 2): start ['..\\', '..\\', '../'], 4 visits: inputs by position [0, 0, 1], outputs by position [2, 2, 3]
+3x3 transpose cycle (input position 2): start ['...', '...', '\\\\/'], 4 visits: inputs by position [0, 0, 1], outputs by position [2, 2, 3]
+cycle matrix M3 = [[3, 18, 46], [2, 9, 18], [2, 2, 3]]
+char poly: x^3 + (-15) x^2 + (-101) x + (131);  rho(M3) = np.float64(19.772928752057226);  rho^(1/3) = np.float64(2.704105722063219)
+largest root in (19.7729287, 19.7729289) (sign change of the exact polynomial)
+=> every 3x3 certificate has gamma >= rho(M3) > 19.7729287, so the 3x3 base is >= 2.704106;
+   the verified certificate has gamma = 19.773, base 2.704109.
+
+[exit code 0, 0.2 s]

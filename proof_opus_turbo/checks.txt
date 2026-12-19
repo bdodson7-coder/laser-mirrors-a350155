@@ -1,0 +1,59 @@
+# turbo.exe soundness checks, 2026-12-17T22:19:57-05:00. Java references: proof_astra logs (bolt5.txt, hollow775.txt, bolt775.txt, matched.txt) and Java Bolt/Hollow re-run from a scratch build of proof_astra sources.
+$ turbo run 3 bolt 0 0 0 check
+tables n=3 hollow=0 setup=0.0000 direct=2 largestScore=19 full=9
+n=3 mode=bolt check=1 initial=0 done=true best=18 nodes=128 cuts=14 leaves=72 tests=56 sec=0.000029 Mnodes/s=4.491 cpuSec=0.000 Mnodes/cpu-s=inf
+identity=PASS
+$ turbo run 3 hollow 0 0 0 check
+tables n=3 hollow=1 setup=0.0002 direct=2 largestScore=19 full=9 hollowDirect=2 hollowLargest=14
+n=3 mode=hollow check=1 initial=0 done=true best=18 nodes=92 cuts=13 leaves=49 tests=43 sec=0.000014 Mnodes/s=6.667 cpuSec=0.000 Mnodes/cpu-s=inf
+identity=PASS
+$ turbo run 4 bolt 0 0 0 check
+tables n=4 hollow=0 setup=0.0000 direct=6 largestScore=22 full=81
+n=4 mode=bolt check=1 initial=0 done=true best=49 nodes=7700 cuts=1064 leaves=4070 tests=3630 sec=0.000532 Mnodes/s=14.468 cpuSec=0.000 Mnodes/cpu-s=inf
+identity=PASS
+$ turbo run 4 hollow 0 0 0 check
+tables n=4 hollow=0 setup=0.0000 direct=6 largestScore=22 full=81
+n=4 mode=hollow check=1 initial=0 done=true best=49 nodes=7700 cuts=1064 leaves=4070 tests=3630 sec=0.000432 Mnodes/s=17.808 cpuSec=0.000 Mnodes/cpu-s=inf
+identity=PASS
+$ turbo run 5 bolt 0 0 0 check
+tables n=5 hollow=0 setup=0.0005 direct=12 largestScore=92 full=729
+n=5 mode=bolt check=1 initial=0 done=true best=120 nodes=535692 cuts=115925 leaves=241204 tests=294488 sec=0.064565 Mnodes/s=8.297 cpuSec=0.062 Mnodes/cpu-s=8.571
+identity=PASS
+$ turbo run 5 hollow 0 0 0 check
+tables n=5 hollow=1 setup=0.0008 direct=12 largestScore=92 full=729 hollowDirect=12 hollowLargest=80
+n=5 mode=hollow check=1 initial=0 done=true best=120 nodes=404625 cuts=83429 leaves=186322 tests=218303 sec=0.045311 Mnodes/s=8.930 cpuSec=0.047 Mnodes/cpu-s=8.632
+identity=PASS
+$ turbo run 5 bolt 120 0
+n=5 mode=bolt check=0 initial=120 done=true best=120 nodes=461034 cuts=108592 leaves=198765 tests=262269 sec=0.020095 Mnodes/s=22.942 cpuSec=0.016 Mnodes/cpu-s=29.506
+target=120 proved=true
+identity=PASS
+$ turbo run 5 hollow 120 0
+n=5 mode=hollow check=0 initial=120 done=true best=120 nodes=329967 cuts=76096 leaves=143883 tests=186084 sec=0.013249 Mnodes/s=24.905 cpuSec=0.016 Mnodes/cpu-s=21.118
+target=120 proved=true
+identity=PASS
+$ turbo run 6 bolt 233 0
+n=6 mode=bolt check=0 initial=233 done=true best=233 nodes=5734084167 cuts=1241719537 leaves=2581003242 tests=3153080925 sec=231.650575 Mnodes/s=24.753 cpuSec=228.672 Mnodes/cpu-s=25.076
+target=233 proved=true
+identity=PASS
+$ turbo run 7 hollow 775 0 0
+tables n=7 hollow=1 setup=1.7420 direct=36 largestScore=468 full=531441 hollowDirect=36 hollowLargest=413
+n=7 mode=hollow check=0 initial=775 done=true best=775 nodes=169685323 cuts=71370631 leaves=41752919 tests=127932404 sec=8.510378 Mnodes/s=19.939 cpuSec=8.500 Mnodes/cpu-s=19.963
+target=775 proved=true
+identity=PASS
+$ turbo run 7 bolt 775 0 0
+tables n=7 hollow=0 setup=1.6005 direct=36 largestScore=468 full=531441
+n=7 mode=bolt check=0 initial=775 done=true best=775 nodes=240596593 cuts=101315363 leaves=59082367 tests=181514226 sec=12.631112 Mnodes/s=19.048 cpuSec=12.578 Mnodes/cpu-s=19.128
+target=775 proved=true
+identity=PASS
+$ turbo run 7 hollow 472 0 49840128
+tables n=7 hollow=1 setup=1.6923 direct=36 largestScore=468 full=531441 hollowDirect=36 hollowLargest=413
+n=7 mode=hollow check=0 initial=472 done=false best=472 nodes=49840128 cuts=12332692 leaves=20894040 tests=28946087 sec=2.825546 Mnodes/s=17.639 cpuSec=2.828 Mnodes/cpu-s=17.623
+target=472 proved=false
+$ turbo run 7 bolt 472 0 62570496
+tables n=7 hollow=0 setup=1.5775 direct=36 largestScore=468 full=531441
+n=7 mode=bolt check=0 initial=472 done=false best=472 nodes=62570496 cuts=15638264 leaves=26075379 tests=36495116 sec=3.594931 Mnodes/s=17.405 cpuSec=3.594 Mnodes/cpu-s=17.411
+target=472 proved=false
+$ turbo run 7 hollow 472 0 270958592
+tables n=7 hollow=1 setup=1.7334 direct=36 largestScore=468 full=531441 hollowDirect=36 hollowLargest=413
+n=7 mode=hollow check=0 initial=472 done=false best=472 nodes=270958592 cuts=69535079 leaves=111103964 tests=159854627 sec=15.776964 Mnodes/s=17.174 cpuSec=15.734 Mnodes/cpu-s=17.221
+target=472 proved=false

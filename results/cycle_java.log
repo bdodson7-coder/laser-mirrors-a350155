@@ -1,0 +1,19 @@
+baseline boards=28273 families=27908 high=472 asym=380 asymC6=377 asymMixed=374
+evals=59108352 retained=408 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=119067648 retained=455 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=178505728 retained=481 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=237197312 retained=501 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=297236480 retained=519 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=357126144 retained=531 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=415850496 retained=551 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=472360960 retained=556 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=530938880 retained=564 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=588220416 retained=574 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=646253568 retained=578 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=704714752 retained=586 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=763654144 retained=593 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=822175744 retained=602 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+evals=881492992 retained=605 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+seconds=240.001 workers=4 seed=6472
+evals=930893568 retained=611 best=472 asym=380 asymC6=377 mixed=374 new=374 newC6=374 newMixed=351 newOuter=351 newLongest=112
+verified pool additions=611

@@ -1,0 +1,31 @@
+# n=7 init=472 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=1.48s tablesMiB=1664
+t=    10.1s nodes=4.5069e+09 rate=  447.69M/s active=131072 queue=186823 budget=625 best=472 launches=69 splits=12
+t=    20.2s nodes=9.4258e+09 rate=  467.74M/s active=131072 queue=185513 budget=621 best=472 launches=136 splits=12
+t=    30.2s nodes=1.4468e+10 rate=  478.52M/s active=131072 queue=184504 budget=625 best=472 launches=203 splits=12
+t=    40.3s nodes=1.9341e+10 rate=  479.75M/s active=131072 queue=183820 budget=624 best=472 launches=270 splits=12
+t=    50.4s nodes=2.4286e+10 rate=  481.91M/s active=131072 queue=183138 budget=620 best=472 launches=337 splits=12
+t=    60.5s nodes=2.9280e+10 rate=  484.17M/s active=131072 queue=182461 budget=617 best=472 launches=404 splits=12
+t=    70.6s nodes=3.4216e+10 rate=  484.98M/s active=131072 queue=181861 budget=614 best=472 launches=471 splits=12
+t=    80.7s nodes=3.8989e+10 rate=  483.40M/s active=131072 queue=181361 budget=528 best=472 launches=538 splits=12
+t=    90.7s nodes=4.3583e+10 rate=  480.33M/s active=131072 queue=180957 budget=515 best=472 launches=605 splits=12
+t=   100.8s nodes=4.8234e+10 rate=  478.41M/s active=131072 queue=180486 budget=517 best=472 launches=672 splits=12
+t=   110.9s nodes=5.3042e+10 rate=  478.41M/s active=131072 queue=180022 budget=617 best=472 launches=739 splits=12
+t=   121.0s nodes=5.7883e+10 rate=  478.57M/s active=131072 queue=179601 budget=613 best=472 launches=806 splits=12
+t=   131.1s nodes=6.2487e+10 rate=  476.80M/s active=131072 queue=179240 budget=519 best=472 launches=873 splits=12
+t=   141.1s nodes=6.7061e+10 rate=  475.16M/s active=131072 queue=178898 budget=523 best=472 launches=940 splits=12
+t=   151.2s nodes=7.1630e+10 rate=  473.73M/s active=131072 queue=178580 budget=530 best=472 launches=1007 splits=12
+t=   161.3s nodes=7.6164e+10 rate=  472.24M/s active=131072 queue=178231 budget=526 best=472 launches=1074 splits=12
+t=   171.4s nodes=8.0730e+10 rate=  471.12M/s active=131072 queue=177909 budget=526 best=472 launches=1141 splits=12
+t=   181.4s nodes=8.5295e+10 rate=  470.11M/s active=131072 queue=177608 budget=522 best=472 launches=1208 splits=12
+t=   191.5s nodes=8.9864e+10 rate=  469.24M/s active=131072 queue=177318 budget=525 best=472 launches=1275 splits=12
+t=   201.6s nodes=9.4436e+10 rate=  468.46M/s active=131072 queue=177015 budget=523 best=472 launches=1342 splits=12
+t=   211.7s nodes=9.8970e+10 rate=  467.58M/s active=131072 queue=176722 budget=513 best=472 launches=1409 splits=12
+t=   221.7s nodes=1.0356e+11 rate=  467.04M/s active=131072 queue=176436 budget=530 best=472 launches=1476 splits=12
+t=   231.8s nodes=1.0814e+11 rate=  466.47M/s active=131072 queue=176113 budget=520 best=472 launches=1543 splits=12
+t=   241.9s nodes=1.1273e+11 rate=  466.01M/s active=131072 queue=175829 budget=525 best=472 launches=1610 splits=12
+t=   252.0s nodes=1.1730e+11 rate=  465.52M/s active=131072 queue=175528 budget=522 best=472 launches=1677 splits=12
+t=   262.1s nodes=1.2186e+11 rate=  465.03M/s active=131072 queue=175276 budget=524 best=472 launches=1744 splits=12
+t=   272.1s nodes=1.2643e+11 rate=  464.58M/s active=131072 queue=175033 budget=522 best=472 launches=1811 splits=12
+t=   282.2s nodes=1.3098e+11 rate=  464.11M/s active=131072 queue=174758 budget=507 best=472 launches=1878 splits=12
+t=   292.3s nodes=1.3555e+11 rate=  463.76M/s active=131072 queue=174521 budget=525 best=472 launches=1945 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 139102240928, "cuts": 40499238049, "leaves": 52234025267, "wall": 301.31655070000124, "rate_M": 461.64819225776245, "identity": null, "launches": 1997, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2244, "regs": 40}

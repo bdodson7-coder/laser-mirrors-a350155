@@ -1,0 +1,11 @@
+n=7 target=720 workers=2 check=false
+setup=2.2376 jobs=7974 direct=36 largestScore=468
+sec=2.261 job=0/7974
+sec=59.689 job=2000/7974
+sec=103.179 job=4000/7974
+sec=140.758 job=6000/7974
+col=0 nodes=1304431693 cuts=503147042 leaves=366474087 jobs=1245 identity=PASS
+col=1 nodes=1131203911 cuts=441695943 leaves=312439998 jobs=1884 identity=PASS
+col=2 nodes=1022693842 cuts=400685904 leaves=281109991 jobs=2331 identity=PASS
+col=3 nodes=947374084 cuts=374169194 leaves=257413529 jobs=2514 identity=PASS
+done=true proved=true upper=720 nodes=4405703530 jobs=7974 wallIncludingSetup=175.541072

@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MirrorGPT — Live Laser Learning Visualizer</title>
+<style>
+  :root {
+    --bg: #080a0f;
+    --panel: #10141e;
+    --border: #1e2638;
+    --text: #e6edf7;
+    --muted: #8492a6;
+    --cyan: #22d3ee;
+    --gold: #fbbf24;
+    --magenta: #f472b6;
+    --green: #34d399;
+    --red: #fb7185;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(circle at 20% 0%, #111827 0%, var(--bg) 60%);
+    color: var(--text);
+    font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    padding: 18px 22px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .title-block h1 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .title-block p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(52, 211, 153, 0.12);
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .live-pill.idle {
+    background: rgba(132, 146, 166, 0.12);
+    border-color: rgba(132, 146, 166, 0.3);
+    color: var(--muted);
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentColor;
+    animation: pulse 1.4s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.35; transform: scale(0.8); }
+  }
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  .card .label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+  }
+  .card .value {
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 4px;
+    font-variant-numeric: tabular-nums;
+  }
+  .card .sub {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .main-grid {
+    display: grid;
+    grid-template-columns: minmax(440px, 560px) 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  @media (max-width: 1050px) {
+    .main-grid { grid-template-columns: 1fr; }
+    .stats-row { grid-template-columns: repeat(2, 1fr); }
+  }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .tabs {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .tab {
+    background: #151b28;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 7px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .tab:hover { color: var(--text); border-color: #334155; }
+  .tab.active {
+    background: rgba(34, 211, 238, 0.14);
+    border-color: var(--cyan);
+    color: var(--cyan);
+  }
+  .canvas-wrap {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    background: #06080d;
+    border: 1px solid #1a2234;
+    border-radius: 12px;
+    padding: 12px;
+  }
+  canvas#boardCanvas {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 1 / 1;
+    cursor: pointer;
+    display: block;
+  }
+  .hud-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .bounce-readout {
+    font-size: 22px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+  .bounce-readout span.target {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+    margin-left: 6px;
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+  button.ctrl {
+    background: #182032;
+    border: 1px solid #29354d;
+    color: var(--text);
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button.ctrl:hover { background: #222d45; }
+  button.ctrl.primary {
+    background: rgba(34, 211, 238, 0.18);
+    border-color: var(--cyan);
+    color: var(--cyan);
+  }
+  button.ctrl.reverse {
+    background: rgba(244, 114, 182, 0.15);
+    border-color: var(--magenta);
+    color: var(--magenta);
+  }
+  .slider-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+  .slider-group input[type="range"] {
+    accent-color: var(--cyan);
+    width: 120px;
+  }
+  .chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .chart-header h2 { font-size: 15px; font-weight: 700; }
+  .legend {
+    display: flex;
+    gap: 14px;
+    font-size: 11px;
+    color: var(--muted);
+    flex-wrap: wrap;
+  }
+  .legend-item { display: inline-flex; align-items: center; gap: 5px; }
+  .swatch { width: 10px; height: 3px; border-radius: 2px; display: inline-block; }
+  canvas#chartCanvas {
+    width: 100%;
+    height: 310px;
+    display: block;
+    background: #06080d;
+    border: 1px solid #1a2234;
+    border-radius: 10px;
+  }
+  .log-table-wrap {
+    margin-top: 14px;
+    max-height: 220px;
+    overflow-y: auto;
+    border: 1px solid #1a2234;
+    border-radius: 10px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+  th, td {
+    padding: 7px 10px;
+    text-align: right;
+    border-bottom: 1px solid #151c2b;
+  }
+  th {
+    position: sticky;
+    top: 0;
+    background: #121826;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+  }
+  td:first-child, th:first-child { text-align: left; }
+  .flash-banner {
+    position: absolute;
+    top: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(251, 191, 36, 0.95);
+    color: #090b10;
+    font-weight: 800;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s;
+    box-shadow: 0 0 24px rgba(251, 191, 36, 0.6);
+  }
+  .flash-banner.show { opacity: 1; }
+  .hint {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="title-block">
+    <h1>MirrorGPT — Live Laser Learning</h1>
+    <p>OEIS A350155 · Watching a 2.7M-parameter Transformer learn flipping-mirror physics on RTX 3060 Ti</p>
+  </div>
+  <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+    <a href="/gallery" style="background:rgba(34,211,238,0.14);border:1px solid var(--cyan);color:var(--cyan);text-decoration:none;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;">Top Boards Gallery →</a>
+    <a href="/lab" style="background:rgba(251,191,36,0.14);border:1px solid var(--gold);color:var(--gold);text-decoration:none;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;">Observations Lab →</a>
+    <div id="livePill" class="live-pill idle">
+      <span class="dot"></span>
+      <span id="liveText">Connecting...</span>
+    </div>
+  </div>
+</header>
+
+<div class="stats-row">
+  <div class="card">
+    <div class="label" id="lblAiBest">AI Best (8×8)</div>
+    <div class="value" id="statAiBest" style="color: var(--gold)">—</div>
+    <div class="sub" id="statAiSub">Waiting for data...</div>
+  </div>
+  <div class="card">
+    <div class="label">Raw NN Best (0 Search)</div>
+    <div class="value" id="statRawBest" style="color: var(--cyan)">—</div>
+    <div class="sub" id="statRawSub">Latest gen raw dream</div>
+  </div>
+  <div class="card">
+    <div class="label" id="lblPlain">Plain Search Baseline</div>
+    <div class="value" id="statPlain" style="color: var(--magenta)">—</div>
+    <div class="sub" id="subPlain">No-AI benchmark</div>
+  </div>
+  <div class="card">
+    <div class="label" id="lblPub">2022 OEIS Record</div>
+    <div class="value" id="statPub" style="color: var(--green)">—</div>
+    <div class="sub">Kamenetsky &amp; Butin pattern</div>
+  </div>
+</div>
+
+<div class="main-grid">
+  <div class="panel">
+    <div class="tabs">
+      <button class="tab active" data-mode="global_best">AI Best (Live)</button>
+      <button class="tab" id="tabSparse" data-mode="best_sparse">Best Sparse</button>
+      <button class="tab" data-mode="latest_raw_best">Latest Raw NN (0 Search)</button>
+      <button class="tab" id="tabPlain" data-mode="plain_best">Plain Search</button>
+      <button class="tab" id="tabPub" data-mode="published">2022 Record</button>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="boardCanvas" width="520" height="520"></canvas>
+      <div id="flashBanner" class="flash-banner">NEW AI RECORD!</div>
+    </div>
+
+    <div class="hud-bar">
+      <div class="bounce-readout">
+        <span id="bounceCur" style="color: var(--cyan)">0</span>
+        <span class="target">/ <span id="bounceTotal">0</span> bounces</span>
+      </div>
+      <div id="boardTag" style="font-size:12px; color: var(--muted);">—</div>
+    </div>
+
+    <div class="controls">
+      <button id="btnPlay" class="ctrl primary">Pause</button>
+      <button id="btnRestart" class="ctrl">Restart</button>
+      <button id="btnReverse" class="ctrl reverse">Reverse Beam</button>
+      <button id="btnStepBack" class="ctrl">-1</button>
+      <button id="btnStepFwd" class="ctrl">+1</button>
+    </div>
+
+    <div class="slider-group">
+      <label>Speed: <strong id="speedVal">22</strong>/s</label>
+      <input id="speedSlider" type="range" min="1" max="80" value="22" />
+      <label>Trail: <strong id="trailVal">48</strong></label>
+      <input id="trailSlider" type="range" min="6" max="200" value="48" />
+    </div>
+    <div class="hint">Tip: Click any cell on the grid to flip a mirror manually (. → \ → /) and test what happens to the laser!</div>
+  </div>
+
+  <div class="panel">
+    <div class="chart-header">
+      <h2>Live Learning Curve</h2>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+        <button id="zAll" class="ctrl primary" style="padding:3px 8px;font-size:11px;">All</button>
+        <button id="z50" class="ctrl" style="padding:3px 8px;font-size:11px;">Last 50</button>
+        <button id="z20" class="ctrl" style="padding:3px 8px;font-size:11px;">Last 20</button>
+        <button id="zYHigh" class="ctrl" style="padding:3px 8px;font-size:11px;">Y: 250–500</button>
+        <button id="zReset" class="ctrl" style="padding:3px 8px;font-size:11px;">Reset</button>
+      </div>
+    </div>
+    <div class="legend" style="margin-bottom:8px;">
+      <span class="legend-item"><span class="swatch" style="background:var(--gold)"></span>AI Best</span>
+      <span class="legend-item"><span class="swatch" style="background:var(--cyan)"></span>Raw NN Max (0 search)</span>
+      <span class="legend-item"><span class="swatch" style="background:#a78bfa"></span>Raw Top-10</span>
+      <span class="legend-item"><span class="swatch" style="background:#64748b"></span>Boost Mean</span>
+      <span style="margin-left:auto;color:#64748b;">Scroll to zoom · Drag to pan</span>
+    </div>
+    <div id="nicheBar" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:11px;color:var(--muted);"></div>
+    <canvas id="chartCanvas" width="760" height="310"></canvas>
+
+    <div class="log-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Step</th>
+            <th>Loss</th>
+            <th>Raw Mean</th>
+            <th>Raw Top10</th>
+            <th>Raw Max</th>
+            <th>Boost Max</th>
+            <th>AI Best</th>
+          </tr>
+        </thead>
+        <tbody id="histBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const boardCanvas = document.getElementById("boardCanvas");
+  const bctx = boardCanvas.getContext("2d");
+  const chartCanvas = document.getElementById("chartCanvas");
+  const cctx = chartCanvas.getContext("2d");
+
+  let appState = null;
+  let activeMode = "global_best";
+  let currentBoardKey = "";
+  let currentN = 7;
+  let currentCol = 0;
+  let initialGrid = []; // array of 0 (.), 1 (\), 2 (/)
+  let trace = [];       // [{r, c, dr, dc, hit, cellIdx, beforeVal, afterVal}, ...]
+  let stepPos = 0;      // float index into trace
+  let playing = true;
+  let reversing = false;
+  let speed = 22;
+  let trailLen = 48;
+  let lastFrameTime = performance.now();
+  let lastKnownAiBest = 0;
+
+  // Simulate full laser path and record every cell step & mirror flip
+  function simulate(n, col, gridArr) {
+    const g = gridArr.slice();
+    const steps = [];
+    let r = -1, c = col, dr = 1, dc = 0, hits = 0;
+    steps.push({ r, c, dr, dc, hit: false, hits: 0, cellIdx: -1 });
+    r = 0;
+    while (r >= 0 && r < n && c >= 0 && c < n) {
+      const idx = r * n + c;
+      const v = g[idx];
+      let hit = false;
+      let beforeVal = v, afterVal = v;
+      if (v === 1) { // '\'
+        [dr, dc] = [dc, dr];
+        g[idx] = 2;
+        afterVal = 2;
+        hit = true;
+        hits++;
+      } else if (v === 2) { // '/'
+        [dr, dc] = [-dc, -dr];
+        g[idx] = 1;
+        afterVal = 1;
+        hit = true;
+        hits++;
+      }
+      steps.push({ r, c, dr, dc, hit, hits, cellIdx: idx, beforeVal, afterVal });
+      r += dr;
+      c += dc;
+    }
+    steps.push({ r, c, dr, dc, hit: false, hits, cellIdx: -1 });
+    return { steps, totalHits: hits };
+  }
+
+  function loadBoard(n, col, boardStr, label, autoRestart = true) {
+    currentN = n;
+    currentCol = col;
+    initialGrid = Array.from(boardStr, ch => ch === "\\" ? 1 : (ch === "/" ? 2 : 0));
+    const res = simulate(n, col, initialGrid);
+    trace = res.steps;
+    document.getElementById("bounceTotal").textContent = res.totalHits;
+    document.getElementById("boardTag").textContent = label;
+    if (autoRestart) {
+      stepPos = 0;
+      reversing = false;
+      playing = true;
+      document.getElementById("btnPlay").textContent = "Pause";
+    }
+  }
+
+  function flashRecord(msg) {
+    const el = document.getElementById("flashBanner");
+    el.textContent = msg;
+    el.classList.add("show");
+    setTimeout(() => el.classList.remove("show"), 3200);
+  }
+
+  function beamColor(progress, totalHits) {
+    if (totalHits > 428 && progress > 0.85) return "#fef08a";
+    const hue = (190 + progress * 155) % 360; // cyan -> blue -> magenta -> gold
+    return `hsl(${hue}, 95%, 62%)`;
+  }
+
+  function drawBoard() {
+    const W = boardCanvas.width;
+    const H = boardCanvas.height;
+    bctx.clearRect(0, 0, W, H);
+    if (!trace.length) return;
+
+    const n = currentN;
+    const pad = 44;
+    const gridSize = W - pad * 2;
+    const cell = gridSize / n;
+
+    // Reconstruct mirror state at integer step curIdx
+    const curIdx = Math.max(0, Math.min(trace.length - 1, Math.floor(stepPos)));
+    const grid = initialGrid.slice();
+    const lastHitAt = new Int32Array(n * n).fill(-9999);
+    for (let i = 1; i <= curIdx; i++) {
+      const st = trace[i];
+      if (st.hit) {
+        grid[st.cellIdx] = st.afterVal;
+        lastHitAt[st.cellIdx] = i;
+      }
+    }
+
+    // Draw subtle grid
+    bctx.strokeStyle = "#182133";
+    bctx.lineWidth = 1;
+    for (let i = 0; i <= n; i++) {
+      const p = pad + i * cell;
+      bctx.beginPath(); bctx.moveTo(p, pad); bctx.lineTo(p, pad + gridSize); bctx.stroke();
+      bctx.beginPath(); bctx.moveTo(pad, p); bctx.lineTo(pad + gridSize, p); bctx.stroke();
+    }
+
+    // Entry arrow at top
+    const ex = pad + (currentCol + 0.5) * cell;
+    bctx.fillStyle = "#22d3ee";
+    bctx.beginPath();
+    bctx.moveTo(ex, pad - 6);
+    bctx.lineTo(ex - 7, pad - 20);
+    bctx.lineTo(ex + 7, pad - 20);
+    bctx.closePath();
+    bctx.fill();
+
+    // Draw mirrors
+    for (let r = 0; r < n; r++) {
+      for (let c = 0; c < n; c++) {
+        const idx = r * n + c;
+        const v = grid[idx];
+        const cx = pad + (c + 0.5) * cell;
+        const cy = pad + (r + 0.5) * cell;
+        if (v === 0) {
+          bctx.fillStyle = "#1d273b";
+          bctx.beginPath();
+          bctx.arc(cx, cy, 2.2, 0, Math.PI * 2);
+          bctx.fill();
+          continue;
+        }
+        const age = curIdx - lastHitAt[idx];
+        const glow = Math.max(0, 1 - age / 8);
+        const half = cell * 0.31;
+        bctx.save();
+        bctx.translate(cx, cy);
+        const angle = (v === 1) ? Math.PI / 4 : -Math.PI / 4;
+        bctx.rotate(angle);
+        if (glow > 0.05) {
+          bctx.shadowColor = "#22d3ee";
+          bctx.shadowBlur = 14 * glow;
+          bctx.strokeStyle = `rgba(125, 249, 255, ${0.55 + 0.45 * glow})`;
+        } else {
+          bctx.strokeStyle = "#8aa0c2";
+        }
+        bctx.lineWidth = 4.2;
+        bctx.lineCap = "round";
+        bctx.beginPath();
+        bctx.moveTo(-half, 0);
+        bctx.lineTo(half, 0);
+        bctx.stroke();
+        bctx.restore();
+      }
+    }
+
+    // Draw fading neon laser trail
+    const startIdx = Math.max(0, curIdx - trailLen);
+    const totalHits = trace[trace.length - 1].hits || 1;
+
+    function centerOf(st) {
+      return [pad + (st.c + 0.5) * cell, pad + (st.r + 0.5) * cell];
+    }
+
+    for (let i = startIdx + 1; i <= curIdx; i++) {
+      const a = trace[i - 1];
+      const b = trace[i];
+      const [x1, y1] = centerOf(a);
+      const [x2, y2] = centerOf(b);
+      const frac = (i - startIdx) / Math.max(1, curIdx - startIdx);
+      const col = beamColor(b.hits / totalHits, totalHits);
+      bctx.save();
+      bctx.strokeStyle = col;
+      bctx.globalAlpha = 0.08 + 0.92 * Math.pow(frac, 1.6);
+      bctx.lineWidth = 1.6 + 2.6 * frac;
+      bctx.shadowColor = col;
+      bctx.shadowBlur = 10 * frac;
+      bctx.lineCap = "round";
+      bctx.beginPath();
+      bctx.moveTo(x1, y1);
+      bctx.lineTo(x2, y2);
+      bctx.stroke();
+      bctx.restore();
+    }
+
+    // Interpolated laser head
+    const nextIdx = Math.min(trace.length - 1, curIdx + 1);
+    const fracStep = stepPos - curIdx;
+    const [hx1, hy1] = centerOf(trace[curIdx]);
+    const [hx2, hy2] = centerOf(trace[nextIdx]);
+    const hx = hx1 + (hx2 - hx1) * fracStep;
+    const hy = hy1 + (hy2 - hy1) * fracStep;
+
+    bctx.save();
+    bctx.fillStyle = "#ffffff";
+    bctx.shadowColor = reversing ? "#f472b6" : "#22d3ee";
+    bctx.shadowBlur = 18;
+    bctx.beginPath();
+    bctx.arc(hx, hy, 5.2, 0, Math.PI * 2);
+    bctx.fill();
+    bctx.restore();
+
+    const curHits = trace[curIdx].hits;
+    const curEl = document.getElementById("bounceCur");
+    curEl.textContent = curHits;
+    curEl.style.color = curHits > 428 ? "#fbbf24" : (curHits > 342 ? "#34d399" : "#22d3ee");
+  }
+
+  // Chart zoom/pan state
+  let chartZoom = { xMin: 0, xMax: 1, yMin: null, yMax: null, lastN: 0 };
+  let chartDrag = null;
+  let lastHistCache = [], lastPlainHits = 0, lastPubHits = 0;
+
+  function drawChart(history, plainHits, pubHits) {
+    lastHistCache = history || [];
+    lastPlainHits = plainHits;
+    lastPubHits = pubHits;
+    const W = chartCanvas.width;
+    const H = chartCanvas.height;
+    cctx.clearRect(0, 0, W, H);
+    if (!history || !history.length) {
+      cctx.fillStyle = "#64748b";
+      cctx.font = "13px Inter, sans-serif";
+      cctx.fillText("Waiting for training generations...", 24, 40);
+      return;
+    }
+
+    // Slice visible window based on lastN or xMin..xMax fraction
+    let vis = history;
+    if (chartZoom.lastN > 0 && history.length > chartZoom.lastN) {
+      vis = history.slice(-chartZoom.lastN);
+    } else if (chartZoom.xMin > 0 || chartZoom.xMax < 1) {
+      const i0 = Math.max(0, Math.floor(chartZoom.xMin * (history.length - 1)));
+      const i1 = Math.min(history.length - 1, Math.ceil(chartZoom.xMax * (history.length - 1)));
+      vis = history.slice(i0, Math.max(i0 + 2, i1 + 1));
+    }
+
+    const padL = 48, padR = 20, padT = 20, padB = 30;
+    const pw = W - padL - padR;
+    const ph = H - padT - padB;
+    const maxData = Math.max(pubHits || 428, plainHits || 0, ...vis.map(h => h.global_best));
+    const autoYMax = Math.ceil((maxData * 1.08) / 50) * 50;
+    const yMin = chartZoom.yMin !== null ? chartZoom.yMin : 0;
+    const yMax = chartZoom.yMax !== null ? chartZoom.yMax : autoYMax;
+
+    const xOf = i => padL + (vis.length === 1 ? pw / 2 : (i / (vis.length - 1)) * pw);
+    const yOf = v => padT + ph - ((v - yMin) / Math.max(1, yMax - yMin)) * ph;
+
+    // Grid lines
+    const ySpan = yMax - yMin;
+    const yStep = ySpan > 600 ? 100 : (ySpan > 220 ? 50 : 25);
+    cctx.strokeStyle = "#141b29";
+    cctx.lineWidth = 1;
+    cctx.fillStyle = "#64748b";
+    cctx.font = "11px Inter, sans-serif";
+    for (let v = Math.ceil(yMin / yStep) * yStep; v <= yMax; v += yStep) {
+      const y = yOf(v);
+      cctx.beginPath(); cctx.moveTo(padL, y); cctx.lineTo(W - padR, y); cctx.stroke();
+      cctx.fillText(String(v), 8, y + 4);
+    }
+
+    cctx.save();
+    cctx.beginPath();
+    cctx.rect(padL, padT, pw, ph);
+    cctx.clip();
+
+    function refLine(val, color, text) {
+      if (!val || val < yMin || val > yMax) return;
+      const y = yOf(val);
+      cctx.save();
+      cctx.setLineDash([6, 5]);
+      cctx.strokeStyle = color;
+      cctx.lineWidth = 1.4;
+      cctx.beginPath(); cctx.moveTo(padL, y); cctx.lineTo(W - padR, y); cctx.stroke();
+      cctx.fillStyle = color;
+      cctx.font = "bold 11px Inter, sans-serif";
+      cctx.fillText(text, padL + 8, y - 5);
+      cctx.restore();
+    }
+    if (plainHits) refLine(plainHits, "rgba(244, 114, 182, 0.75)", `Plain Search (${plainHits})`);
+    if (pubHits) refLine(pubHits, "rgba(52, 211, 153, 0.85)", `2022 OEIS Record (${pubHits})`);
+
+    function plotSeries(key, color, width) {
+      cctx.save();
+      cctx.strokeStyle = color;
+      cctx.lineWidth = width;
+      cctx.beginPath();
+      vis.forEach((h, i) => {
+        const x = xOf(i), y = yOf(h[key]);
+        if (i === 0) cctx.moveTo(x, y); else cctx.lineTo(x, y);
+      });
+      cctx.stroke();
+      cctx.restore();
+    }
+
+    plotSeries("boost_mean", "#64748b", 1.5);
+    plotSeries("raw_top10", "#a78bfa", 1.8);
+    plotSeries("raw_max", "#22d3ee", 2.0);
+    plotSeries("global_best", "#fbbf24", 2.8);
+    cctx.restore();
+
+    // X-axis label
+    cctx.fillStyle = "#64748b";
+    cctx.font = "11px Inter, sans-serif";
+    cctx.fillText(`Step ${vis[0].step}`, padL, H - 8);
+    cctx.fillText(`Step ${vis[vis.length - 1].step}`, W - padR - 58, H - 8);
+  }
+
+  // Zoom & Pan controls for Learning Curve
+  chartCanvas.addEventListener("wheel", ev => {
+    ev.preventDefault();
+    chartZoom.lastN = 0;
+    const rect = chartCanvas.getBoundingClientRect();
+    const fx = Math.max(0, Math.min(1, (ev.clientX - rect.left) / rect.width));
+    const span = chartZoom.xMax - chartZoom.xMin;
+    const factor = ev.deltaY > 0 ? 1.25 : 0.78;
+    const newSpan = Math.max(0.05, Math.min(1.0, span * factor));
+    const center = chartZoom.xMin + fx * span;
+    let nx0 = center - fx * newSpan;
+    let nx1 = nx0 + newSpan;
+    if (nx0 < 0) { nx1 -= nx0; nx0 = 0; }
+    if (nx1 > 1) { nx0 -= (nx1 - 1); nx1 = 1; }
+    chartZoom.xMin = Math.max(0, nx0);
+    chartZoom.xMax = Math.min(1, nx1);
+    drawChart(lastHistCache, lastPlainHits, lastPubHits);
+  }, { passive: false });
+
+  chartCanvas.addEventListener("mousedown", ev => {
+    chartDrag = { x: ev.clientX, xMin: chartZoom.xMin, xMax: chartZoom.xMax };
+  });
+  window.addEventListener("mousemove", ev => {
+    if (!chartDrag) return;
+    const rect = chartCanvas.getBoundingClientRect();
+    const dx = (ev.clientX - chartDrag.x) / rect.width;
+    const span = chartDrag.xMax - chartDrag.xMin;
+    if (span >= 0.999) return;
+    chartZoom.lastN = 0;
+    let nx0 = chartDrag.xMin - dx * span;
+    nx0 = Math.max(0, Math.min(1 - span, nx0));
+    chartZoom.xMin = nx0;
+    chartZoom.xMax = nx0 + span;
+    drawChart(lastHistCache, lastPlainHits, lastPubHits);
+  });
+  window.addEventListener("mouseup", () => { chartDrag = null; });
+
+  document.getElementById("zAll").addEventListener("click", () => { chartZoom = { xMin: 0, xMax: 1, yMin: null, yMax: null, lastN: 0 }; drawChart(lastHistCache, lastPlainHits, lastPubHits); });
+  document.getElementById("z50").addEventListener("click", () => { chartZoom.lastN = 50; chartZoom.xMin = 0; chartZoom.xMax = 1; drawChart(lastHistCache, lastPlainHits, lastPubHits); });
+  document.getElementById("z20").addEventListener("click", () => { chartZoom.lastN = 20; chartZoom.xMin = 0; chartZoom.xMax = 1; drawChart(lastHistCache, lastPlainHits, lastPubHits); });
+  document.getElementById("zYHigh").addEventListener("click", () => {
+    if (chartZoom.yMin === 250) { chartZoom.yMin = null; chartZoom.yMax = null; }
+    else { chartZoom.yMin = 250; chartZoom.yMax = 500; }
+    drawChart(lastHistCache, lastPlainHits, lastPubHits);
+  });
+  document.getElementById("zReset").addEventListener("click", () => { chartZoom = { xMin: 0, xMax: 1, yMin: null, yMax: null, lastN: 0 }; drawChart(lastHistCache, lastPlainHits, lastPubHits); });
+
+  function updateTable(history) {
+    const tbody = document.getElementById("histBody");
+    const rows = history.slice(-25).reverse();
+    tbody.innerHTML = rows.map(h => `
+      <tr>
+        <td>#${h.step}</td>
+        <td>${Number(h.loss).toFixed(4)}</td>
+        <td>${h.raw_mean}</td>
+        <td>${h.raw_top10}</td>
+        <td style="color:var(--cyan);font-weight:600">${h.raw_max}</td>
+        <td>${h.boost_max}</td>
+        <td style="color:var(--gold);font-weight:700">${h.global_best}</td>
+      </tr>
+    `).join("");
+  }
+
+  function selectBoardFromState(force = false) {
+    if (!appState || !appState.boards) return;
+    const b = appState.boards[activeMode] || appState.boards.global_best || appState.boards.published;
+    if (!b || !b.board) return;
+    const key = `${activeMode}:${b.hits}:${b.col}:${b.board}`;
+    if (force || key !== currentBoardKey) {
+      currentBoardKey = key;
+      const labels = {
+        global_best: `AI Best · Gen #${b.gen ?? "?"} · col ${b.col}`,
+        best_sparse: `Best Sparse Corridor (${b.mirrors ?? "?"} mirrors) · col ${b.col}`,
+        latest_raw_best: `Latest Raw NN (0 Search) · Gen #${b.gen ?? "?"} · col ${b.col}`,
+        plain_best: `1-Hr Plain Search (70.35B evals) · col ${b.col}`,
+        published: `2022 OEIS Record (Repeating Pattern) · col ${b.col}`,
+      };
+      loadBoard(appState.n || 7, b.col, b.board, labels[activeMode] || activeMode, true);
+    }
+  }
+
+  async function pollState() {
+    try {
+      const resp = await fetch("/api/state", { cache: "no-store" });
+      const data = await resp.json();
+      appState = data;
+
+      const pill = document.getElementById("livePill");
+      const liveText = document.getElementById("liveText");
+      if (data.status === "running") {
+        pill.classList.remove("idle");
+        liveText.textContent = `LIVE · Gen ${data.gen}/${data.total_gens} · Pool ${(data.pool_size || 0).toLocaleString()}`;
+      } else {
+        pill.classList.add("idle");
+        liveText.textContent = data.status === "done" ? `Finished · Gen ${data.gen}` : "Waiting for training...";
+      }
+
+      const n = data.n || 7;
+      const pubHits = data.boards?.published?.hits || 0;
+      const plainHits = data.boards?.plain_best?.hits || 0;
+      document.getElementById("lblAiBest").textContent = `AI Best (${n}×${n})`;
+      document.getElementById("statPub").textContent = pubHits || "—";
+      document.getElementById("statPlain").textContent = plainHits || "—";
+      document.getElementById("tabPub").textContent = pubHits ? `2022 Record (${pubHits})` : "2022 Record";
+      document.getElementById("tabPlain").textContent = plainHits ? `Plain Search (${plainHits})` : "Plain Search";
+      if (data.boards?.plain_best?.evals) {
+        document.getElementById("subPlain").textContent = `${(data.boards.plain_best.evals / 1e9).toFixed(2)}B evals`;
+      }
+
+      const gb = data.boards?.global_best;
+      if (gb) {
+        document.getElementById("statAiBest").textContent = gb.hits;
+        document.getElementById("statAiSub").textContent = `Gen #${gb.gen ?? "?"} · ${(data.cum_evals || 0).toLocaleString()} evals`;
+        if (lastKnownAiBest > 0 && gb.hits > lastKnownAiBest) {
+          flashRecord(pubHits && gb.hits > pubHits ? `WORLD RECORD BROKEN: ${gb.hits}!` : `NEW AI RECORD: ${gb.hits}!`);
+        }
+        lastKnownAiBest = gb.hits;
+      }
+
+      const rawB = data.boards?.latest_raw_best;
+      if (rawB) {
+        document.getElementById("statRawBest").textContent = rawB.hits;
+        document.getElementById("statRawSub").textContent = `Gen #${rawB.gen ?? "?"} · zero search`;
+      } else if (data.history && data.history.length) {
+        const last = data.history[data.history.length - 1];
+        document.getElementById("statRawBest").textContent = last.raw_max;
+        document.getElementById("statRawSub").textContent = `Step #${last.step} · zero search`;
+      }
+
+      if (data.bucket_bests && data.bucket_bests.length === 4) {
+        const c0 = Math.floor(n * n * 0.56);
+        const c1 = Math.floor(n * n * 0.70);
+        const c2 = Math.floor(n * n * 0.82);
+        const names = [`Sparse ≤${c0}`, `Med-Sparse ${c0+1}–${c1}`, `Med-Dense ${c1+1}–${c2}`, `Dense ${c2+1}+`];
+        document.getElementById("tabSparse").textContent = `Best Sparse (≤${c0})`;
+        document.getElementById("nicheBar").innerHTML = data.bucket_bests.map((v, i) =>
+          `<span style="background:#151b28;border:1px solid #243047;border-radius:6px;padding:3px 8px;">${names[i]}: <strong style="color:var(--text)">${v}</strong></span>`
+        ).join("");
+      }
+
+      drawChart(data.history || [], plainHits, pubHits);
+      updateTable(data.history || []);
+      selectBoardFromState(false);
+    } catch (e) {
+      // ignore transient poll error
+    }
+  }
+
+  // Interactive click on board cell to edit mirrors manually!
+  boardCanvas.addEventListener("click", (ev) => {
+    const rect = boardCanvas.getBoundingClientRect();
+    const x = (ev.clientX - rect.left) * (boardCanvas.width / rect.width);
+    const y = (ev.clientY - rect.top) * (boardCanvas.height / rect.height);
+    const pad = 44;
+    const cell = (boardCanvas.width - pad * 2) / currentN;
+    const c = Math.floor((x - pad) / cell);
+    const r = Math.floor((y - pad) / cell);
+    if (r >= 0 && r < currentN && c >= 0 && c < currentN) {
+      const idx = r * currentN + c;
+      initialGrid[idx] = (initialGrid[idx] + 1) % 3;
+      const str = initialGrid.map(v => v === 1 ? "\\" : (v === 2 ? "/" : ".")).join("");
+      loadBoard(currentN, currentCol, str, `Manual Edit · col ${currentCol}`, true);
+    }
+  });
+
+  document.querySelectorAll(".tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeMode = btn.dataset.mode;
+      selectBoardFromState(true);
+    });
+  });
+
+  document.getElementById("btnPlay").addEventListener("click", () => {
+    playing = !playing;
+    document.getElementById("btnPlay").textContent = playing ? "Pause" : "Play";
+  });
+  document.getElementById("btnRestart").addEventListener("click", () => {
+    stepPos = 0; reversing = false; playing = true;
+    document.getElementById("btnPlay").textContent = "Pause";
+  });
+  document.getElementById("btnReverse").addEventListener("click", () => {
+    reversing = !reversing;
+    playing = true;
+    if (reversing && stepPos < 1) stepPos = trace.length - 1;
+    document.getElementById("btnPlay").textContent = "Pause";
+  });
+  document.getElementById("btnStepFwd").addEventListener("click", () => {
+    playing = false; document.getElementById("btnPlay").textContent = "Play";
+    stepPos = Math.min(trace.length - 1, Math.floor(stepPos) + 1);
+  });
+  document.getElementById("btnStepBack").addEventListener("click", () => {
+    playing = false; document.getElementById("btnPlay").textContent = "Play";
+    stepPos = Math.max(0, Math.floor(stepPos) - 1);
+  });
+  document.getElementById("speedSlider").addEventListener("input", e => {
+    speed = Number(e.target.value);
+    document.getElementById("speedVal").textContent = speed;
+  });
+  document.getElementById("trailSlider").addEventListener("input", e => {
+    trailLen = Number(e.target.value);
+    document.getElementById("trailVal").textContent = trailLen;
+  });
+
+  function loop(now) {
+    const dt = Math.min(0.05, (now - lastFrameTime) / 1000);
+    lastFrameTime = now;
+    if (playing && trace.length > 1) {
+      if (!reversing) {
+        stepPos += dt * speed;
+        if (stepPos >= trace.length - 1) stepPos = 0; // loop smoothly
+      } else {
+        stepPos -= dt * speed;
+        if (stepPos <= 0) { stepPos = 0; reversing = false; }
+      }
+    }
+    drawBoard();
+    requestAnimationFrame(loop);
+  }
+
+  pollState();
+  setInterval(pollState, 2000);
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

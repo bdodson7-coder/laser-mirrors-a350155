@@ -1,0 +1,17 @@
+$ python final_constants.py
+2x2 exact (gamma = 3+2sqrt6):
+   alpha = 2.81052 (alpha^2 = 7.899023 >= gamma = 7.898980)
+   a(n) <= 4 + 2*ceil(n/2)^2 + 7.036 * gamma^ceil(n/2)
+   a(n) <= 22.0 * 2.81052^n   for all n >= 1
+2x2 gamma = 8:
+   alpha = 2.82843 (alpha^2 = 8.000016 >= gamma = 8.000000)
+   a(n) <= 4 + 2*ceil(n/2)^2 + 6.963 * gamma^ceil(n/2)
+   a(n) <= 21.9 * 2.82843^n   for all n >= 1
+3x3 gamma = 19773/1000:
+   alpha = 2.70411 (alpha^3 = 19.773023 >= gamma = 19.773000)
+   a(n) <= 13 + 8*ceil(n/3)^2 + 21.537 * gamma^ceil(n/3)
+   a(n) <= 165.3 * 2.70411^n   for all n >= 1
+Theorem A: a(n) <= (5*3^n - 2n^2 - 4n - 7)/2 < 2.5 * 3^n
+bases:  cells 3,  2x2 sqrt(3+2sqrt6) = 2.810512317277111 ,  3x3 19.773^(1/3) = 2.7041089699674754
+
+[exit code 0, 1.7 s]

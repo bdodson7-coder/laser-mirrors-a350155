@@ -1,0 +1,8 @@
+DESIGN mid=C  M''= 4M + 2B + 1C + 20   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\...\\
+.ooooo.
+.ooooo.
+.ooooo.
+.ooooo.
+.ooooo.
+\\...//

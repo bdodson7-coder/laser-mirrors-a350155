@@ -1,0 +1,25 @@
+# table n7_313_422/any_H.bin sha256=80f2961eb2d1818e628406b8349b53b6d99aa7c69ffc5b035e2295cef448e8ae MATCH
+# table n7_313_422/any_P.bin sha256=8284fe30a380d1ab06822dd0a7cb69890ce5bcfe37af17ff612c270ccdb9eaaa MATCH
+# table n7_313_422/free_H.bin sha256=a1c9b1549c1446fb0b3577eca5e12ba48eea56ebb6cedd2a9a3337299dcf305f MATCH
+# table n7_313_422/free_P.bin sha256=5861509051ed8fe9f9655476d4fac0b866c87da1c31b5332fec0f2579d6f0cbe MATCH
+# table n7_313_422/geo.txt sha256=6588eef477fcca1372848ec9d60c3e22d35b0a8d944a4e1284ff617e925bfc70 MATCH
+# v2 n=7 init=472 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=2.80s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128}
+# tables=./\proof_opus_gpu_v2\tables\n7_313_422 prices P=3,1,3 H=4,2,2 kernel=kernel_v3.cu
+t=    10.1s nodes=2.2242e+10 rate= 2200.68M/s active=29184 queue=9352 budget=13721 best=472 launches=74 splits=10
+t=    20.2s nodes=4.4938e+10 rate= 2226.15M/s active=29184 queue=8953 budget=13923 best=472 launches=141 splits=10
+t=    30.3s nodes=6.7575e+10 rate= 2232.51M/s active=29184 queue=8601 budget=13729 best=472 launches=208 splits=10
+t=    40.3s nodes=9.0279e+10 rate= 2237.71M/s active=29184 queue=8360 budget=14163 best=472 launches=275 splits=10
+t=    50.4s nodes=1.1299e+11 rate= 2240.86M/s active=29184 queue=8118 budget=14211 best=472 launches=342 splits=10
+t=    60.5s nodes=1.3549e+11 rate= 2239.27M/s active=29184 queue=7923 budget=14185 best=472 launches=409 splits=10
+t=    70.6s nodes=1.5793e+11 rate= 2237.43M/s active=29184 queue=7727 budget=14304 best=472 launches=476 splits=10
+t=    80.7s nodes=1.8041e+11 rate= 2236.53M/s active=29184 queue=7506 budget=14277 best=472 launches=543 splits=10
+t=    90.8s nodes=2.0300e+11 rate= 2236.81M/s active=29184 queue=7260 budget=14265 best=472 launches=610 splits=10
+t=   100.8s nodes=2.2540e+11 rate= 2235.27M/s active=29184 queue=7056 budget=13945 best=472 launches=677 splits=10
+t=   110.9s nodes=2.4783e+11 rate= 2234.33M/s active=29184 queue=6891 budget=14111 best=472 launches=744 splits=10
+t=   121.0s nodes=2.7022e+11 rate= 2233.23M/s active=29184 queue=6707 budget=14080 best=472 launches=811 splits=10
+t=   131.1s nodes=2.9262e+11 rate= 2232.43M/s active=29184 queue=6537 budget=14301 best=472 launches=878 splits=10
+t=   141.2s nodes=3.1520e+11 rate= 2232.92M/s active=29184 queue=6374 budget=14119 best=472 launches=945 splits=10
+t=   151.2s nodes=3.3771e+11 rate= 2232.95M/s active=29184 queue=6201 budget=14088 best=472 launches=1012 splits=10
+t=   161.3s nodes=3.6006e+11 rate= 2231.92M/s active=29184 queue=6047 budget=14193 best=472 launches=1079 splits=10
+t=   171.4s nodes=3.8231e+11 rate= 2230.49M/s active=29184 queue=5897 budget=13910 best=472 launches=1146 splits=10
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 401813766678, "cuts": 115104101332, "leaves": 152771380627, "symskips": 7, "roots": [0, 1, 2, 3], "wall": 180.1338831999965, "rate_M": 2230.6395639729803, "identity": null, "launches": 1204, "splits": 10, "threads": 29184, "hollow": true, "peakMiB": 1717, "regs": 80, "setup": 2.8}

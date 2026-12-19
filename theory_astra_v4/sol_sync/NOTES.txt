@@ -1,0 +1,45 @@
+2-cell crossing snapshots on the 14-cell clipped window
+
+No improved certificate was obtained. The richer floating-point model at
+2.3125 had reached 4,000 of 8,448 transpose-reduced masks and was still
+finding violated cycles when stopped. The latest recorded objective was
+2,136,190.047 at resumed iteration 15, with 129 cuts returned in that
+sweep. l15.npy holds the most recent completed periodic save, which may
+precede those log lines. This is neither a feasible candidate nor an
+obstruction. No verifier or witness replay was run.
+
+Mode 15 keeps the existing endpoint pairs and mirror-pair third-site
+features and adds 14 crossing-aligned patterns. Eight are adjacent
+two-site snapshots and six are singletons. A snapshot may contribute on
+perimeter crossings as well as internal crossings whenever all its sites
+fit. Normalize all values by direction, sampling after departure and
+before arrival. The tilted sum cancels each feature group separately.
+An exact lower bound adds the minimum residual for each group after
+rounding. Local window histories still use the original clipped graph.
+On an ordinary entrance sample the pre-entry grid with the inward
+direction, and on an ordinary exit sample the post-departure grid with
+the outward direction. An off-board endpoint has no port charge.
+
+Resume from this folder, on one thread at Windows Idle priority.
+Set TEMP and TMP to this folder. The DLL is built from rich.cpp, with a
+620 MB feature-graph cache ceiling and ephemeral graphs for later masks.
+The existing DLL can be used directly if its ABI is supported.
+
+    [System.Diagnostics.Process]::GetCurrentProcess().ProcessorAffinity=255
+    $env:TEMP=(Get-Location).Path
+    $env:TMP=$env:TEMP
+    $env:Path='C:\msys64\ucrt64\bin;'+$env:Path
+    python -B -u search.py l 15 2.3125 2.3126
+
+If the search emits a candidate, the planned exact workflow is:
+
+    python -B make_verifier.py
+    python -B integerize.py l15_2.3125.json
+    python -B make_verifier.py certificate.json
+
+Copy standalone.py alone into a clean writable child folder under
+sol_sync and run it there using python -B standalone.py --fast. This
+checks every clip and then replays sizes 1 through 14 in four rotations.
+The generated verifier and rounding code are unverified until that run
+passes. The original theorem remains the only verified bound here.
+

@@ -1,0 +1,8 @@
+n=5 check=false setup=0.0070 direct=12 largestScore=92
+n=5 gate=0 stride=1 initial=0 done=true best=120 nodes=535692 cuts=115925 leaves=241204 tests=294488 sec=0.053930 Mnodes/s=9.933
+n=5 gate=0 stride=1 initial=0 done=true best=120 nodes=535692 cuts=115925 leaves=241204 tests=294488 sec=0.031793 Mnodes/s=16.849
+n=5 gate=0 stride=1 initial=0 done=true best=120 nodes=535692 cuts=115925 leaves=241204 tests=294488 sec=0.031904 Mnodes/s=16.791
+n=5 gate=0 stride=1 initial=0 done=true best=120 nodes=535692 cuts=115925 leaves=241204 tests=294488 sec=0.030275 Mnodes/s=17.694
+n=5 gate=0 stride=1 initial=0 done=true best=120 nodes=535692 cuts=115925 leaves=241204 tests=294488 sec=0.031547 Mnodes/s=16.981
+n=5 gate=0 stride=1 initial=120 done=true best=120 nodes=461034 cuts=108592 leaves=198765 tests=262269 sec=0.025218 Mnodes/s=18.282
+target=120 proved=true

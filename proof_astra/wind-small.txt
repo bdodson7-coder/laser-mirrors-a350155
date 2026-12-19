@@ -1,0 +1,16 @@
+emptyFirst=false
+n=3 h=1 w=2 setup=0.0137 full=9 largestScore=19
+entry=0 coarse=22 precise=23 reflected=22
+entry=1 coarse=20 precise=20 reflected=20
+n=3 gate=0 stride=1 initial=0 done=true best=18 nodes=128 cuts=14 leaves=72 tests=56 sec=0.000262 Mnodes/s=0.488
+emptyFirst=false
+n=4 h=2 w=2 setup=0.0150 full=81 largestScore=22
+entry=0 coarse=70 precise=70 reflected=70
+entry=1 coarse=68 precise=68 reflected=68
+n=4 gate=0 stride=1 initial=0 done=true best=49 nodes=7715 cuts=1059 leaves=4085 tests=3630 sec=0.025786 Mnodes/s=0.299
+emptyFirst=true
+n=5 h=2 w=3 setup=0.0390 full=729 largestScore=92
+entry=0 coarse=156 precise=157 reflected=156
+entry=1 coarse=154 precise=154 reflected=154
+entry=2 coarse=152 precise=152 reflected=152
+n=5 gate=0 stride=1 initial=0 done=true best=120 nodes=2189559 cuts=372933 leaves=1086774 tests=1102785 sec=0.310819 Mnodes/s=7.044

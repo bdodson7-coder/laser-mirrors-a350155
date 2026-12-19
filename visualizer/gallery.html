@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Top Boards Viewer — MirrorGPT</title>
+<style>
+  :root {
+    --bg: #080a0f;
+    --panel: #10141e;
+    --border: #1e2638;
+    --text: #e6edf7;
+    --muted: #8492a6;
+    --cyan: #22d3ee;
+    --gold: #fbbf24;
+    --magenta: #f472b6;
+    --green: #34d399;
+    --red: #fb7185;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(circle at 20% 0%, #111827 0%, var(--bg) 60%);
+    color: var(--text);
+    font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    padding: 18px 22px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  header h1 { font-size: 20px; font-weight: 700; }
+  header p { font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .nav-btn {
+    background: rgba(34, 211, 238, 0.14);
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    text-decoration: none;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 14px;
+  }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; }
+  .fbtn {
+    background: #151b28;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .fbtn.active {
+    background: rgba(34, 211, 238, 0.16);
+    border-color: var(--cyan);
+    color: var(--cyan);
+  }
+  .toggles {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+    flex-wrap: wrap;
+  }
+  .toggles label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .bcard {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px;
+    cursor: pointer;
+    transition: border-color 0.15s, transform 0.15s;
+  }
+  .bcard:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .bcard-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+  }
+  .bcard-score {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--gold);
+    font-variant-numeric: tabular-nums;
+  }
+  .bcard-meta {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-left: 6px;
+  }
+  .badge.b0 { background: rgba(52, 211, 153, 0.15); color: var(--green); }
+  .badge.b1 { background: rgba(34, 211, 238, 0.15); color: var(--cyan); }
+  .badge.b2 { background: rgba(167, 139, 250, 0.18); color: #a78bfa; }
+  .badge.b3 { background: rgba(244, 114, 182, 0.15); color: var(--magenta); }
+  .bcard canvas {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #06080d;
+    border: 1px solid #182133;
+    border-radius: 10px;
+    display: block;
+  }
+  .bcard-foot {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 7px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  /* Modal zoom view */
+  .modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 6, 10, 0.86);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 50;
+  }
+  .modal.open { display: flex; }
+  .modal-box {
+    background: var(--panel);
+    border: 1px solid #2b3854;
+    border-radius: 16px;
+    padding: 18px;
+    max-width: 620px;
+    width: 100%;
+  }
+  .modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .modal-box canvas {
+    width: 100%;
+    max-width: 520px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    display: block;
+    background: #06080d;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+  }
+  .ctrl {
+    background: #182032;
+    border: 1px solid #29354d;
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .ctrl:hover { background: #222d45; }
+  .modal-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Top Boards Viewer — What the AI's Best Boards Are Doing</h1>
+    <p>Live gallery of top diverse boards from the pool · Toggle Heatmap to see which mirrors do all the work &amp; where the laser escapes</p>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <a class="nav-btn" href="/">← Back to Live Training</a>
+    <a class="nav-btn" href="/lab" style="background:rgba(251,191,36,0.14);border-color:var(--gold);color:var(--gold);">Observations Lab →</a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="filters">
+    <button class="fbtn active" data-bucket="all">All Top Diverse</button>
+    <button class="fbtn" data-bucket="0">Sparse (&le;27)</button>
+    <button class="fbtn" data-bucket="1">Med-Sparse (28–34)</button>
+    <button class="fbtn" data-bucket="2">Med-Dense (35–40)</button>
+    <button class="fbtn" data-bucket="3">Dense (41+)</button>
+  </div>
+  <div class="toggles">
+    <label><input id="chkHeatmap" type="checkbox" checked /> Hit Heatmap + Exit Marker</label>
+    <label><input id="chkAnimate" type="checkbox" checked /> Animate Beams</label>
+    <label>Speed <input id="spdSlider" type="range" min="4" max="80" value="30" style="width:90px;accent-color:var(--cyan)" /></label>
+    <button id="btnRefresh" class="ctrl">Refresh Pool</button>
+  </div>
+</div>
+
+<div id="grid" class="grid"></div>
+
+<!-- Zoom Modal -->
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <strong id="mTitle" style="font-size:18px;color:var(--gold)">—</strong>
+        <span id="mSub" style="font-size:12px;color:var(--muted);margin-left:8px;">—</span>
+      </div>
+      <button id="mClose" class="ctrl">Close</button>
+    </div>
+    <canvas id="mCanvas" width="520" height="520"></canvas>
+    <div class="modal-controls">
+      <div style="font-size:16px;font-weight:700;font-variant-numeric:tabular-nums;">
+        <span id="mBounce" style="color:var(--cyan)">0</span>
+        <span style="color:var(--muted);font-size:12px;">/ <span id="mTotal">0</span> bounces</span>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button id="mPlay" class="ctrl">Pause</button>
+        <button id="mRestart" class="ctrl">Restart</button>
+        <button id="mReverse" class="ctrl" style="color:var(--magenta);border-color:var(--magenta)">Reverse Beam</button>
+        <button id="mSlow" class="ctrl">Slow-Mo</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const BUCKET_NAMES = ["Sparse", "Med-Sparse", "Med-Dense", "Dense"];
+  let activeBucket = "all";
+  let showHeatmap = true;
+  let animateBeams = true;
+  let speed = 30;
+  let cards = []; // [{data, canvas, ctx, sim, stepPos}]
+  let lastT = performance.now();
+
+  // Modal state
+  let modalItem = null;
+  let mStep = 0, mPlay = true, mRev = false, mSpeed = 24;
+  const mCanvas = document.getElementById("mCanvas");
+  const mCtx = mCanvas.getContext("2d");
+
+  function simulate(n, col, boardStr) {
+    const init = Array.from(boardStr, ch => ch === "\\" ? 1 : (ch === "/" ? 2 : 0));
+    const g = init.slice();
+    const cellHits = new Int32Array(n * n);
+    const steps = [{ r: -1, c: col, hit: false, hits: 0, cellIdx: -1 }];
+    let r = 0, c = col, dr = 1, dc = 0, hits = 0, exitIdx = -1;
+    while (r >= 0 && r < n && c >= 0 && c < n) {
+      const idx = r * n + c;
+      exitIdx = idx;
+      const v = g[idx];
+      let hit = false, afterVal = v;
+      if (v === 1) { [dr, dc] = [dc, dr]; g[idx] = 2; afterVal = 2; hit = true; hits++; cellHits[idx]++; }
+      else if (v === 2) { [dr, dc] = [-dc, -dr]; g[idx] = 1; afterVal = 1; hit = true; hits++; cellHits[idx]++; }
+      steps.push({ r, c, hit, hits, cellIdx: idx, afterVal });
+      r += dr; c += dc;
+    }
+    steps.push({ r, c, hit: false, hits, cellIdx: -1 });
+    let maxCellHit = 1;
+    for (let i = 0; i < cellHits.length; i++) if (cellHits[i] > maxCellHit) maxCellHit = cellHits[i];
+    return { n, col, init, steps, totalHits: hits, cellHits, maxCellHit, exitIdx };
+  }
+
+  function heatColor(ratio) {
+    // 0 -> slate, low -> cyan, mid -> gold, high -> hot orange-red
+    if (ratio <= 0) return "rgba(30, 41, 59, 0.25)";
+    const hue = Math.max(0, 200 - ratio * 195);
+    const alpha = 0.14 + 0.52 * Math.pow(ratio, 0.75);
+    return `hsla(${hue}, 95%, 55%, ${alpha})`;
+  }
+
+  function renderBoard(ctx, W, sim, stepPos, isModal) {
+    ctx.clearRect(0, 0, W, W);
+    const n = sim.n;
+    const pad = isModal ? 42 : 20;
+    const gs = W - pad * 2;
+    const cell = gs / n;
+
+    const curIdx = Math.max(0, Math.min(sim.steps.length - 1, Math.floor(stepPos)));
+    const grid = sim.init.slice();
+    const lastHitAt = new Int32Array(n * n).fill(-9999);
+    for (let i = 1; i <= curIdx; i++) {
+      const st = sim.steps[i];
+      if (st.hit) { grid[st.cellIdx] = st.afterVal; lastHitAt[st.cellIdx] = i; }
+    }
+
+    // Heatmap background per cell
+    if (showHeatmap) {
+      for (let r = 0; r < n; r++) {
+        for (let c = 0; c < n; c++) {
+          const idx = r * n + c;
+          const h = sim.cellHits[idx];
+          if (h > 0) {
+            ctx.fillStyle = heatColor(h / sim.maxCellHit);
+            ctx.fillRect(pad + c * cell + 1, pad + r * cell + 1, cell - 2, cell - 2);
+          }
+        }
+      }
+      // Highlight exit ("leak") cell with red border
+      if (sim.exitIdx >= 0) {
+        const er = Math.floor(sim.exitIdx / n), ec = sim.exitIdx % n;
+        ctx.strokeStyle = "#fb7185";
+        ctx.lineWidth = isModal ? 2.5 : 1.8;
+        ctx.strokeRect(pad + ec * cell + 2, pad + er * cell + 2, cell - 4, cell - 4);
+      }
+    }
+
+    // Grid lines
+    ctx.strokeStyle = "#182133";
+    ctx.lineWidth = 1;
+    for (let i = 0; i <= n; i++) {
+      const p = pad + i * cell;
+      ctx.beginPath(); ctx.moveTo(p, pad); ctx.lineTo(p, pad + gs); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(pad, p); ctx.lineTo(pad + gs, p); ctx.stroke();
+    }
+
+    // Entry arrow
+    const ex = pad + (sim.col + 0.5) * cell;
+    ctx.fillStyle = "#22d3ee";
+    ctx.beginPath();
+    ctx.moveTo(ex, pad - 3);
+    ctx.lineTo(ex - (isModal ? 6 : 4), pad - (isModal ? 16 : 11));
+    ctx.lineTo(ex + (isModal ? 6 : 4), pad - (isModal ? 16 : 11));
+    ctx.closePath();
+    ctx.fill();
+
+    // Mirrors + optional hit count numbers in modal
+    for (let r = 0; r < n; r++) {
+      for (let c = 0; c < n; c++) {
+        const idx = r * n + c;
+        const v = grid[idx];
+        const cx = pad + (c + 0.5) * cell;
+        const cy = pad + (r + 0.5) * cell;
+        if (v === 0) {
+          ctx.fillStyle = "#1e293b";
+          ctx.beginPath(); ctx.arc(cx, cy, isModal ? 2 : 1.4, 0, Math.PI * 2); ctx.fill();
+          continue;
+        }
+        const age = curIdx - lastHitAt[idx];
+        const glow = Math.max(0, 1 - age / 7);
+        const half = cell * 0.30;
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(v === 1 ? Math.PI / 4 : -Math.PI / 4);
+        ctx.strokeStyle = glow > 0.05 ? "#7df9ff" : "#cbd5e1";
+        ctx.lineWidth = isModal ? 3.8 : 2.4;
+        ctx.lineCap = "round";
+        ctx.beginPath(); ctx.moveTo(-half, 0); ctx.lineTo(half, 0); ctx.stroke();
+        ctx.restore();
+
+        if (isModal && showHeatmap && sim.cellHits[idx] > 0) {
+          ctx.fillStyle = "rgba(255,255,255,0.75)";
+          ctx.font = "10px Inter, sans-serif";
+          ctx.fillText(String(sim.cellHits[idx]), pad + c * cell + 4, pad + r * cell + 12);
+        }
+      }
+    }
+
+    // Laser beam trail
+    if (animateBeams || isModal) {
+      const trail = isModal ? 55 : 28;
+      const startIdx = Math.max(0, curIdx - trail);
+      const centerOf = st => [pad + (st.c + 0.5) * cell, pad + (st.r + 0.5) * cell];
+      for (let i = startIdx + 1; i <= curIdx; i++) {
+        const [x1, y1] = centerOf(sim.steps[i - 1]);
+        const [x2, y2] = centerOf(sim.steps[i]);
+        const frac = (i - startIdx) / Math.max(1, curIdx - startIdx);
+        const hue = (190 + (sim.steps[i].hits / Math.max(1, sim.totalHits)) * 150) % 360;
+        ctx.save();
+        ctx.strokeStyle = `hsl(${hue}, 95%, 62%)`;
+        ctx.globalAlpha = 0.1 + 0.9 * frac * frac;
+        ctx.lineWidth = (isModal ? 3.4 : 2.1) * (0.4 + 0.6 * frac);
+        ctx.lineCap = "round";
+        ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+        ctx.restore();
+      }
+      const [hx, hy] = centerOf(sim.steps[curIdx]);
+      ctx.fillStyle = "#ffffff";
+      ctx.beginPath(); ctx.arc(hx, hy, isModal ? 4.5 : 3.0, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
+  async function loadGallery() {
+    const resp = await fetch(`/api/top?bucket=${activeBucket}&limit=24`, { cache: "no-store" });
+    const data = await resp.json();
+    const gridEl = document.getElementById("grid");
+    gridEl.innerHTML = "";
+    cards = [];
+
+    (data.boards || []).forEach((b, idx) => {
+      const sim = simulate(data.n || 7, b.col, b.board);
+      const el = document.createElement("div");
+      el.className = "bcard";
+      el.innerHTML = `
+        <div class="bcard-head">
+          <div>
+            <span class="bcard-score">${b.hits}</span>
+            <span class="badge b${b.bucket}">${BUCKET_NAMES[b.bucket] || "?"}</span>
+          </div>
+          <span class="bcard-meta">#${idx + 1} · ${b.mirrors}/${sim.n * sim.n} mirrors</span>
+        </div>
+        <canvas width="260" height="260"></canvas>
+        <div class="bcard-foot">
+          <span>Entry col ${b.col}</span>
+          <span>Peak cell: ${sim.maxCellHit} hits · Click to zoom</span>
+        </div>
+      `;
+      const cvs = el.querySelector("canvas");
+      const item = { data: b, sim, canvas: cvs, ctx: cvs.getContext("2d"), stepPos: 0 };
+      el.addEventListener("click", () => openModal(item));
+      gridEl.appendChild(el);
+      cards.push(item);
+    });
+  }
+
+  function openModal(item) {
+    modalItem = item;
+    mStep = 0; mPlay = true; mRev = false; mSpeed = 24;
+    document.getElementById("mTitle").textContent = `${item.data.hits} bounces`;
+    document.getElementById("mSub").textContent = `${BUCKET_NAMES[item.data.bucket]} · ${item.data.mirrors}/${item.sim.n*item.sim.n} mirrors · col ${item.data.col}`;
+    document.getElementById("mTotal").textContent = item.sim.totalHits;
+    document.getElementById("mPlay").textContent = "Pause";
+    document.getElementById("modal").classList.add("open");
+  }
+
+  document.getElementById("mClose").addEventListener("click", () => {
+    document.getElementById("modal").classList.remove("open");
+    modalItem = null;
+  });
+  document.getElementById("modal").addEventListener("click", e => {
+    if (e.target.id === "modal") { document.getElementById("modal").classList.remove("open"); modalItem = null; }
+  });
+  document.getElementById("mPlay").addEventListener("click", () => {
+    mPlay = !mPlay; document.getElementById("mPlay").textContent = mPlay ? "Pause" : "Play";
+  });
+  document.getElementById("mRestart").addEventListener("click", () => {
+    mStep = 0; mRev = false; mPlay = true; document.getElementById("mPlay").textContent = "Pause";
+  });
+  document.getElementById("mReverse").addEventListener("click", () => {
+    mRev = !mRev; mPlay = true;
+    if (mRev && mStep < 1) mStep = modalItem.sim.steps.length - 1;
+  });
+  document.getElementById("mSlow").addEventListener("click", () => {
+    mSpeed = (mSpeed === 4) ? 24 : 4;
+    document.getElementById("mSlow").textContent = (mSpeed === 4) ? "Normal Speed" : "Slow-Mo";
+  });
+
+  document.querySelectorAll(".fbtn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".fbtn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeBucket = btn.dataset.bucket;
+      loadGallery();
+    });
+  });
+  document.getElementById("chkHeatmap").addEventListener("change", e => { showHeatmap = e.target.checked; });
+  document.getElementById("chkAnimate").addEventListener("change", e => { animateBeams = e.target.checked; });
+  document.getElementById("spdSlider").addEventListener("input", e => { speed = Number(e.target.value); });
+  document.getElementById("btnRefresh").addEventListener("click", loadGallery);
+
+  function frame(now) {
+    const dt = Math.min(0.05, (now - lastT) / 1000);
+    lastT = now;
+    for (const c of cards) {
+      if (animateBeams) {
+        c.stepPos += dt * speed;
+        if (c.stepPos >= c.sim.steps.length - 1) c.stepPos = 0;
+      }
+      renderBoard(c.ctx, c.canvas.width, c.sim, c.stepPos, false);
+    }
+    if (modalItem) {
+      if (mPlay) {
+        if (!mRev) {
+          mStep += dt * mSpeed;
+          if (mStep >= modalItem.sim.steps.length - 1) mStep = 0;
+        } else {
+          mStep -= dt * mSpeed;
+          if (mStep <= 0) { mStep = 0; mRev = false; }
+        }
+      }
+      renderBoard(mCtx, mCanvas.width, modalItem.sim, mStep, true);
+      const idx = Math.max(0, Math.min(modalItem.sim.steps.length - 1, Math.floor(mStep)));
+      document.getElementById("mBounce").textContent = modalItem.sim.steps[idx].hits;
+    }
+    requestAnimationFrame(frame);
+  }
+
+  loadGallery();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

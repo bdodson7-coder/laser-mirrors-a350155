@@ -1,0 +1,88 @@
+﻿A350155 global beam-potential certificate
+========================================
+
+For every n >= 1, a(n) <= 23.421 * (2.31259761)^n.
+The base is the rational 231259761/100000000. The factor is 23421/1000.
+The standalone checker contains the exact integer window tables and 14
+witnesses. Copy standalone_global.py alone into a writable directory and run
+python -B standalone_global.py --fast, with g++ (C++17) on PATH. The default
+invocation uses standard-library Python for the exhaustive local check.
+
+The window geometry, local visit caps and clipped convex combination follow
+THEOREM_V3.md. Neither integer window table changes. The aggregate primary
+charge gains a telescoping potential of the beam and its current cell.
+The correction table still uses q = 2 and T = n - 2.
+
+Beam potential
+--------------
+
+Let d be the depth r+c of the current cell and let i be the sign (+/-) of
+the incoming cardinal direction. Let x be the actual current code before
+the visit, with 0, 1, 2 denoting empty, backslash and slash. Put
+Phi = B^(-d) H[i,x], where
+
+               empty      backslash       slash
+     +       -8988302     -114358766     87570603
+     -        8986764       63242305         -769
+
+A crossing leaves in sign j, so its destination depth is d+j and the
+reference edge depth is s=d-max(0,-j). Denote by p,q the primary table's
+normalized codes at the geometric first and second endpoints, computed
+after the source visit. Let f exchange codes 1 and 2, while f(0)=0. The
+pre-visit source code x and destination code y are (f(p),q) when j=+1,
+and (q,f(p)) when j=-1. In the latter case p is the destination code
+with the table's exchange, whereas q is the source's code after both
+its physical update and the table's exchange. A slash reverses the
+direction sign and a backslash or empty cell preserves it. Thus i=-j
+if x=2 and i=j otherwise.
+
+Let L(p,q) be the same v3 bound on the tilted charge for fixed pair
+p,q, taking the minima across third codes after summing over placements,
+now evaluated at B=2.31259761. The checker verifies all 18 inequalities
+
+    B^max(0,-j) L(p,q) + B^(-j) H[j,y] - H[i,x] >= delta,
+
+where delta is the exact minimum, exceeding 1537 in integer table units.
+Multiplying by B^(-d) shows that the primary contribution plus the change
+in Phi is at least delta B^(-d). This permits some individual crossing
+charges to be negative. Over all internal crossings the Phi changes
+telescope between the pre-visit states of the first and last visited
+cells. Their difference has absolute value at most the spread of H
+with zero included, because B^(-d) belongs to (0,1].
+
+Mixed charge and summation
+--------------------------
+
+The difference between the mixed charge and the pure primary charge has
+the same lower floors D_z as v3, with z=s-T. This follows because the two
+integer tables, auxiliary ratio and cutoff are unchanged. The correction
+lower bound on each crossing remains B^(-T) q^(-z) D_z.
+
+Under the half-turn the source cell depth becomes 2n-2-d. Convexity gives
+B^(-d)+B^(-(2n-2-d)) >= 2 B^(1-n). The reference edge depth transforms
+as 2n-3-s, yielding the same z pairs as v3. Thus one opposite orientation
+pair contributes, including the token differences, at least
+
+    B^(1-n) [2 delta + B min_{1 <= z <= 7}
+                         (q^(-z) D_z + q^(z-1) D_(1-z))]
+
+per physical crossing. For z>7 the bracketed correction term increases.
+The two opposite pairs cover all four rotations. The total weighted
+window caps are still 4M+X+Y by the original proof, with B changed.
+Adding four times the token spread covers the four endpoint differences.
+Therefore the same final factor formula applies after these two updates.
+The exact rational calculation rounds upward to 23.421 for n>=7, and
+each n<7 gives a smaller factor. The n=1 case is included.
+
+Verification and search
+-----------------------
+
+The clean-directory run checked 98 nonempty clips and 87,421,248 local
+transitions per table, plus all 14 boards in each rotation. The two
+tables have no dependency on output from a numerical solver. Discovery
+used a six-variable linear program and rounding, then exact rational
+verification. On the fixed primary table, expanding to a 486-state
+beam token with the four immediate-neighbor codes gave the same numerical
+threshold near 2.3125976071. A convex mix of the archived same-shape
+charge tables also did not improve the threshold in the six-state test.
+Joint table/token optimization is an unverified numerical experiment. It was stopped on request. Resume from the archived v3 cycle rows with python -B joint.py l 2.310 2.311 2.312 2.3125. No numerical candidate is part of the proof.

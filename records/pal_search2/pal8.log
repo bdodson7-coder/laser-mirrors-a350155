@@ -1,0 +1,89 @@
+[0s] best=6 col=1 midpoint (unvisited shown '.'):
+........
+........
+........
+\/......
+\/......
+........
+........
+........
+
+[0s] best=10 col=2 midpoint (unvisited shown '.'):
+........
+........
+\/......
+\//.....
+\//.....
+\/......
+........
+........
+
+[21s] best=500 col=3 midpoint (unvisited shown '.'):
+\/\//\/\
+/.\.\\./
+\\/\./\\
+/\/.////
+/\/.////
+\\/\./\\
+/.\.\\./
+\/\//\/\
+
+[21s] done 14/2916 leaves=64339948 best=500
+[35s] best=550 col=3 midpoint (unvisited shown '.'):
+\\.//\\/
+/////.\.
+/.//..\\
+\./\\///
+\./\\///
+/.//..\\
+/////.\.
+\\.//\\/
+
+[46s] best=664 col=3 midpoint (unvisited shown '.'):
+\/\/.\/\
+\\.//\./
+/.\\///\
+.//\\/\/
+.//\\/\/
+/.\\///\
+\\.//\./
+\/\/.\/\
+
+[98s] done 28/2916 leaves=886245474 best=664
+[112s] best=688 col=1 midpoint (unvisited shown '.'):
+/\/.../\
+\./\././
+\/\\.///
+/\/\///\
+/\/\///\
+\/\\.///
+\./\././
+/\/.../\
+
+[147s] done 42/2916 leaves=1868485028 best=688
+[204s] done 56/2916 leaves=3282018594 best=688
+[314s] done 70/2916 leaves=4605809070 best=688
+[448s] done 84/2916 leaves=6030217200 best=688
+[537s] done 98/2916 leaves=7446352332 best=688
+[646s] done 112/2916 leaves=9981710952 best=688
+[671s] done 126/2916 leaves=10258077154 best=688
+[745s] done 140/2916 leaves=11563508376 best=688
+[812s] done 154/2916 leaves=12784380506 best=688
+[908s] done 168/2916 leaves=14452490690 best=688
+[988s] done 182/2916 leaves=15642776324 best=688
+[1034s] done 196/2916 leaves=16490697608 best=688
+[1089s] done 210/2916 leaves=17833558418 best=688
+[1138s] done 224/2916 leaves=18701819056 best=688
+[1194s] done 238/2916 leaves=19928327028 best=688
+[1282s] done 252/2916 leaves=21405210146 best=688
+[1427s] done 266/2916 leaves=23200001314 best=688
+[1519s] done 280/2916 leaves=25222847720 best=688
+[1629s] done 294/2916 leaves=28669223050 best=688
+[1724s] done 308/2916 leaves=30076714984 best=688
+[1840s] done 322/2916 leaves=31313243270 best=688
+[1922s] done 336/2916 leaves=32944971910 best=688
+[2027s] done 350/2916 leaves=34493049408 best=688
+[2164s] done 364/2916 leaves=36284930774 best=688
+[2213s] done 378/2916 leaves=37686211572 best=688
+[2262s] done 392/2916 leaves=38330659560 best=688
+[2316s] done 406/2916 leaves=39112494576 best=688

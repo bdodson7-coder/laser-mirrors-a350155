@@ -1,0 +1,15 @@
+n=7 mode=hollow target=710 workers=2 split=8 lanes=0
+tables n=7 hollow=1 setup=2.0974 direct=36 largestScore=468 full=531441 hollowDirect=36 hollowLargest=413
+setup=2.0992 jobs=7974
+sec=25.500 jobs=1000/7974 best=710
+sec=55.043 jobs=2000/7974 best=710
+sec=96.538 jobs=3000/7974 best=710
+sec=99.879 jobs=4000/7974 best=710
+sec=130.447 jobs=5000/7974 best=710
+sec=137.203 jobs=6000/7974 best=710
+sec=151.310 jobs=7000/7974 best=710
+col=0 nodes=1496666518 cuts=568412854 leaves=429364825 jobs=1245 identity=PASS
+col=1 nodes=1292280910 cuts=497561984 leaves=363958623 jobs=1884 identity=PASS
+col=2 nodes=1175934982 cuts=453934362 leaves=330022293 jobs=2331 identity=PASS
+col=3 nodes=1086284968 cuts=423116294 leaves=301073685 jobs=2514 identity=PASS
+done=true proved=true upper=710 nodes=5051167378 jobs=7974 searchSec=165.871 Mnodes/s=30.452 cpuSec=323.219 Mnodes/cpu-s=15.628 wallIncludingSetup=167.971

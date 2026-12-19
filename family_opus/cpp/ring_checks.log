@@ -1,0 +1,59 @@
+## 4.4 free 1-thick ring, every entry port
+K16 -> 5x5: DONE t=1 m=3 nodes=62783 best=96 time=0.0s
+K96 -> 7x7: DONE t=1 m=5 nodes=3262225 best=428 time=0.1s
+B120: DONE t=1 m=5 nodes=1582786 best=282 time=0.0s
+B233: DONE t=1 m=6 nodes=11456357 best=476 time=0.3s
+B472: DONE t=1 m=7 nodes=76920870 best=784 time=2.4s
+B428: DONE t=1 m=7 nodes=185433975 best=1768 time=5.7s
+B810: DONE t=1 m=8 nodes=1362953485 best=3302 time=43.0s
+## 4.5 one-row-one-column frames (core at offset r0 c0 inside N+1)
+B120: DONE N=6 off=(0,0) m=5 nodes=2433 best=158 entry=T0 time=0.0s
+B120: DONE N=6 off=(0,1) m=5 nodes=3171 best=170 entry=T1 time=0.0s
+B120: DONE N=6 off=(1,0) m=5 nodes=3831 best=133 entry=R0 time=0.0s
+B120: DONE N=6 off=(1,1) m=5 nodes=1458 best=123 entry=L1 time=0.0s
+B233: DONE N=7 off=(0,0) m=6 nodes=7795 best=233 entry=T0 time=0.0s
+B233: DONE N=7 off=(0,1) m=6 nodes=8254 best=282 entry=T1 time=0.0s
+B233: DONE N=7 off=(1,0) m=6 nodes=7045 best=236 entry=R1 time=0.0s
+B233: DONE N=7 off=(1,1) m=6 nodes=5311 best=319 entry=T0 time=0.0s
+B472: DONE N=8 off=(0,0) m=7 nodes=13691 best=595 entry=T0 time=0.0s
+B472: DONE N=8 off=(0,1) m=7 nodes=13904 best=555 entry=T1 time=0.0s
+B472: DONE N=8 off=(1,0) m=7 nodes=14237 best=492 entry=T6 time=0.0s
+B472: DONE N=8 off=(1,1) m=7 nodes=12542 best=475 entry=L1 time=0.0s
+B428: DONE N=8 off=(0,0) m=7 nodes=5591 best=501 entry=T0 time=0.0s
+B428: DONE N=8 off=(0,1) m=7 nodes=19466 best=472 entry=T1 time=0.0s
+B428: DONE N=8 off=(1,0) m=7 nodes=16199 best=444 entry=R0 time=0.0s
+B428: DONE N=8 off=(1,1) m=7 nodes=2447 best=431 entry=L1 time=0.0s
+B810: DONE N=9 off=(0,0) m=8 nodes=11973 best=889 entry=T0 time=0.0s
+B810: DONE N=9 off=(0,1) m=8 nodes=34977 best=854 entry=T1 time=0.0s
+B810: DONE N=9 off=(1,0) m=8 nodes=36357 best=826 entry=R0 time=0.0s
+B810: DONE N=9 off=(1,1) m=8 nodes=3549 best=813 entry=L1 time=0.0s
+## 4.6 self-similar parametric rings (entry T0)
+K96 L=1: DONE m=5 L=1 nodes=151525 leaves=101017 best=428 time=0.0s
+K96 L=2: DONE m=5 L=2 nodes=3580141 leaves=2386761 best=1768 time=0.4s
+K16 L=1: DONE m=3 L=1 nodes=3742 leaves=2495 best=96 time=0.0s
+K16 L=2: DONE m=3 L=2 nodes=6209629 leaves=4139753 best=428 time=0.5s
+K16 L=3: DONE m=3 L=3 nodes=27370807 leaves=18247205 best=1768 time=2.9s
+472 inner5 L=1: DONE m=5 L=1 nodes=86062 leaves=57375 best=472 time=0.0s
+472 inner5 L=2: DONE m=5 L=2 nodes=3558811 leaves=2372541 best=305 time=0.4s
+472 inner3 L=1: DONE m=3 L=1 nodes=3229 leaves=2153 best=68 time=0.0s
+472 inner3 L=2: DONE m=3 L=2 nodes=4993498 leaves=3328999 best=213 time=0.4s
+472 inner3 L=3: DONE m=3 L=3 nodes=22879768 leaves=15253179 best=276 time=2.3s
+120 inner3 L=1: DONE m=3 L=1 nodes=4123 leaves=2749 best=120 time=0.0s
+120 inner3 L=2: DONE m=3 L=2 nodes=6085348 leaves=4056899 best=235 time=0.4s
+120 inner3 L=3: DONE m=3 L=3 nodes=25381156 leaves=16920771 best=311 time=2.5s
+120 orientation 1 L=1: DONE m=5 L=1 nodes=68677 leaves=45785 best=282 time=0.0s
+120 orientation 1 L=2: DONE m=5 L=2 nodes=2825551 leaves=1883701 best=386 time=0.3s
+120 orientation 2 L=1: DONE m=5 L=1 nodes=43414 leaves=28943 best=253 time=0.0s
+120 orientation 2 L=2: DONE m=5 L=2 nodes=2858155 leaves=1905437 best=302 time=0.3s
+120 orientation 3 L=1: DONE m=5 L=1 nodes=52897 leaves=35265 best=218 time=0.0s
+120 orientation 3 L=2: DONE m=5 L=2 nodes=3053098 leaves=2035399 best=295 time=0.3s
+120 orientation 4 L=1: DONE m=5 L=1 nodes=79414 leaves=52943 best=281 time=0.0s
+120 orientation 4 L=2: DONE m=5 L=2 nodes=3236548 leaves=2157699 best=336 time=0.3s
+120 orientation 5 L=1: DONE m=5 L=1 nodes=56242 leaves=37495 best=192 time=0.0s
+120 orientation 5 L=2: DONE m=5 L=2 nodes=2996881 leaves=1997921 best=259 time=0.3s
+120 orientation 6 L=1: DONE m=5 L=1 nodes=50545 leaves=33697 best=217 time=0.0s
+120 orientation 6 L=2: DONE m=5 L=2 nodes=3045439 leaves=2030293 best=296 time=0.3s
+120 orientation 7 L=1: DONE m=5 L=1 nodes=43666 leaves=29111 best=252 time=0.0s
+120 orientation 7 L=2: DONE m=5 L=2 nodes=2950306 leaves=1966871 best=285 time=0.3s
+120 orientation 8 L=1: DONE m=5 L=1 nodes=54706 leaves=36471 best=191 time=0.0s
+120 orientation 8 L=2: DONE m=5 L=2 nodes=3026137 leaves=2017425 best=260 time=0.3s

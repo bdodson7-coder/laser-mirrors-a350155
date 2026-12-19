@@ -1,0 +1,34 @@
+PASS n=3 score=18 paths=701 boardEntryPairs=59049 frames=6199 weightedFrames=177147 + exits minSlack(full/lazy)=0/0
+PASS n=4 score=49 paths=99384 boardEntryPairs=172186884 frames=2046156 weightedFrames=688747536 + exits minSlack(full/lazy)=0/0
+PASS n=5 score=120 paths=1 boardEntryPairs=1 frames=131 weightedFrames=131 + exits minSlack(full/lazy)=2/2
+PASS n=6 score=233 paths=1 boardEntryPairs=1 frames=259 weightedFrames=259 + exits minSlack(full/lazy)=14/14
+PASS n=7 score=472 paths=1 boardEntryPairs=1 frames=543 weightedFrames=543 + exits minSlack(full/lazy)=5/5
+PASS n=3 score=18 paths=701 boardEntryPairs=59049 frames=6199 weightedFrames=177147 + exits minSlack(full/lazy)=0/0
+PASS n=4 score=49 paths=99384 boardEntryPairs=172186884 frames=2046156 weightedFrames=688747536 + exits minSlack(full/lazy)=0/0
+PASS n=5 score=120 paths=1 boardEntryPairs=1 frames=131 weightedFrames=131 + exits minSlack(full/lazy)=2/2
+PASS n=6 score=233 paths=1 boardEntryPairs=1 frames=259 weightedFrames=259 + exits minSlack(full/lazy)=13/13
+PASS n=7 score=472 paths=1 boardEntryPairs=1 frames=543 weightedFrames=543 + exits minSlack(full/lazy)=5/5
+emptyCenter=false PASS n=3 score=18 paths=701 boardEntryPairs=59049 frames=6199 weightedFrames=177147 + exits minSlack(full/lazy)=0/0
+emptyCenter=true PASS n=3 score=16 paths=323 boardEntryPairs=19683 frames=2761 weightedFrames=59049 + exits minSlack(full/lazy)=0/0
+emptyCenter=false PASS n=4 score=49 paths=99384 boardEntryPairs=172186884 frames=2046156 weightedFrames=688747536 + exits minSlack(full/lazy)=0/0
+emptyCenter=false PASS n=5 score=120 paths=1 boardEntryPairs=1 frames=131 weightedFrames=131 + exits minSlack(full/lazy)=2/2
+emptyCenter=true PASS n=5 score=23 paths=1 boardEntryPairs=1 frames=30 weightedFrames=30 + exits minSlack(full/lazy)=8/81
+emptyCenter=false PASS n=6 score=233 paths=1 boardEntryPairs=1 frames=259 weightedFrames=259 + exits minSlack(full/lazy)=13/13
+emptyCenter=false PASS n=7 score=472 paths=1 boardEntryPairs=1 frames=543 weightedFrames=543 + exits minSlack(full/lazy)=7/7
+emptyCenter=true PASS n=7 score=40 paths=1 boardEntryPairs=1 frames=47 weightedFrames=47 + exits minSlack(full/lazy)=33/33
+Python n=5 hits=120 frames=131 exit=5j
+Python n=6 hits=233 frames=259 exit=(-1+0j)
+Python n=7 hits=472 frames=543 exit=7j
+All improvements replayed. Best 233 entry 0 steps 259 exit (-1+0j)
+\\/.\\
+/\\/\.
+/.\//\
+\.\\//
+\\/\/.
+\\\.//
+Tree identities and job counts PASS 5928953856 4989
+edits=0 count=1 best=472
+edits=1 count=98 best=472
+edits=2 count=4704 best=255
+edits=3 count=147392 best=241
+edits=4 count=3390016 best=236

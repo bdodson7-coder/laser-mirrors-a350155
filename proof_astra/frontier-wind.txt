@@ -1,0 +1,14 @@
+mode=wind n=7 cutoff=472 K=12000 reps=12 seed=356407
+rep=1 nodes=3.427313e+14
+rep=2 nodes=3.172443e+14
+rep=3 nodes=2.936089e+14
+rep=4 nodes=3.073976e+14
+rep=5 nodes=3.093696e+14
+rep=6 nodes=2.756839e+14
+rep=7 nodes=3.386581e+14
+rep=8 nodes=2.399868e+14
+rep=9 nodes=3.593862e+14
+rep=10 nodes=2.768671e+14
+rep=11 nodes=2.426193e+14
+rep=12 nodes=3.429281e+14
+mean=3.038734e+14 SE=1.135e+13

@@ -1,0 +1,8 @@
+n=7 mode=hollow target=720 workers=2 split=8 lanes=0
+tables n=7 hollow=1 setup=2.0883 direct=36 largestScore=468 full=531441 hollowDirect=36 hollowLargest=413
+setup=2.0899 jobs=7974
+col=0 nodes=912319735 cuts=351454184 leaves=256758973 jobs=1245 identity=PASS
+col=1 nodes=790222162 cuts=308435828 leaves=218378947 jobs=1884 identity=PASS
+col=2 nodes=721883575 cuts=282485939 leaves=198769778 jobs=2331 identity=PASS
+col=3 nodes=664656220 cuts=262300984 leaves=180803163 jobs=2514 identity=PASS
+done=true proved=true upper=720 nodes=3089081692 jobs=7974 searchSec=105.231 Mnodes/s=29.355 cpuSec=205.734 Mnodes/cpu-s=15.015 wallIncludingSetup=107.321

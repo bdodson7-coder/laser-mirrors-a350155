@@ -1,0 +1,28 @@
+PalCols n=5 class=T EXHAUSTIVE leaves=16268 ms=18
+col=0 best=65 leaves=7640
+score=65 resim=65 OK col=0
+V    
+\\\\.
+.\\.\
+\\//\
+..\\/
+..\./
+
+col=1 best=65 leaves=5880
+score=65 resim=65 OK col=1
+ V   
+.\\.\
+/.//\
+\\/\/
+.\\./
+\\//.
+
+col=2 best=49 leaves=2748
+score=49 resim=49 OK col=2
+  V  
+//.\.
+///.\
+\\.\.
+/.\/\
+\\/\/
+

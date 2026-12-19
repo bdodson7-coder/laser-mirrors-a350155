@@ -1,0 +1,10 @@
+$ python make_certificates.py
+cert_k1_g3_1.json {'gamma': '3/1', 'gamma_float': 3.0, 'weights': [1], 'E': 2.0, 'theta': '1/1', 'theta_lp': 1.0, 'H': 0.0}
+cert_k2_g8_1.json {'gamma': '8/1', 'gamma_float': 8.0, 'weights': [5, 2], 'E': 44.0, 'theta': '4/1', 'theta_lp': 4.0, 'H': 2.0}
+cert_k2_g79_10.json {'gamma': '79/10', 'gamma_float': 7.9, 'weights': [49, 20], 'E': 436.0, 'theta': '4/1', 'theta_lp': 4.0, 'H': 2.0}
+exact 2x2 over Q(sqrt6): spread phi = ['4/5', '4/5'] ~ 2.7595917942265427 (0.1s)
+k=3 automaton built: 19683 states, 236196 transitions (0.7s)
+  gamma=791/40 W=[100000, 48065, 17655]: certified, BF iterations 0 (4.2s)
+cert_k3_g791_40.json {'gamma': '791/40', 'gamma_float': 19.775, 'weights': [100000, 48065, 17655], 'E': 5089289.85, 'theta': '13/1', 'theta_lp': 13.0, 'H': 8.0}
+
+[exit code 0, 32.8 s]

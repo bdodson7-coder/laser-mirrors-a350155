@@ -1,0 +1,2 @@
+# n=6 init=233 threads=131072 block=256 hollow=False regs=40 lmem=0 setup=0.36s tablesMiB=10
+{"n": 6, "init": 233, "done": true, "best": 233, "nodes": 5734084167, "cuts": 1241719537, "leaves": 2581003242, "wall": 8.707464400002209, "rate_M": 658.5251347106908, "identity": true, "launches": 64, "splits": 25, "threads": 131072, "hollow": false, "peakMiB": 285, "regs": 40}

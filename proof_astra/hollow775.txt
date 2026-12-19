@@ -1,0 +1,5 @@
+n=7 check=false setup=4.5022 direct=36 largestScore=468
+n=7 gate=0 stride=1 initial=472 done=false best=472 nodes=49840128 cuts=12332692 leaves=20894040 tests=28946087 sec=5.001554 Mnodes/s=9.965
+target=472 proved=false
+n=7 gate=0 stride=1 initial=775 done=true best=775 nodes=169685323 cuts=71370631 leaves=41752919 tests=127932404 sec=15.445074 Mnodes/s=10.986
+target=775 proved=true

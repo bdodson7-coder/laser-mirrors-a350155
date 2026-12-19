@@ -1,0 +1,38 @@
+SUMMARY UD n=4 k=1 roots=0,1 minF=0 tasksDone=23/23 (startIdx=0, last claimed=23) timedOut=false nodes=1645 leaves=3250 Bleaves=2868 ms=37
+best two-sided valid total=46 (incl. palindromic leaves seen), best invalid any-port two-sided=34
+two-sided valid histogram top: 46:1 42:2 41:2 40:1 39:8 38:2 37:8 36:6 35:7 34:15 33:4 32:3 31:15 30:13 29:13 28:32 27:29 26:29 25:21 24:52 23:44 22:52 21:38 20:86 19:78 18:87 17:96 16:115 15:140 14:161
+distinct boards >= 47: 0
+SUMMARY UD n=4 k=2 roots=0,1 minF=0 tasksDone=23/23 (startIdx=0, last claimed=23) timedOut=false nodes=10034 leaves=20034 Bleaves=19652 ms=55
+best two-sided valid total=46 (incl. palindromic leaves seen), best invalid any-port two-sided=36
+two-sided valid histogram top: 46:4 45:3 44:10 43:3 42:15 41:10 40:5 39:19 38:20 37:24 36:27 35:33 34:61 33:57 32:58 31:95 30:89 29:109 28:133 27:122 26:193 25:201 24:286 23:272 22:350 21:321 20:526 19:520 18:652 17:577
+distinct boards >= 47: 0
+total=47
+col=0 hits=47 brokenPairs=3
+V
+\\\\
+\\/.
+/\//
+\.//
+total=49
+col=0 hits=49 brokenPairs=3
+V
+\\\\
+\\/.
+\///
+\\//
+SUMMARY UD n=4 k=3 roots=0,1 minF=0 tasksDone=23/23 (startIdx=0, last claimed=23) timedOut=false nodes=29712 leaves=59390 Bleaves=59008 ms=61
+best two-sided valid total=49 (incl. palindromic leaves seen), best invalid any-port two-sided=37
+two-sided valid histogram top: 49:2 47:1 46:9 45:10 44:15 43:20 42:26 41:34 40:21 39:53 38:66 37:109 36:88 35:110 34:184 33:212 32:226 31:279 30:394 29:491 28:545 27:383 26:631 25:714 24:916 23:877 22:1178 21:1094 20:1602 19:1854
+distinct boards >= 47: 2
+col=0 hits=49 brokenPairs=3
+V
+\\\\
+\\/.
+\///
+\\//
+col=0 hits=47 brokenPairs=3
+V
+\\\\
+\\/.
+/\//
+\.//

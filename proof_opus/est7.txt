@@ -1,0 +1,2 @@
+estimate n=7 inc=472 probes=7224319 plainDecisionNodes=2.224e+16 (+-8.6e+15) prunedDecisionNodes=4.241e+15 (+-2.5e+15) ratio=5.24x  boundCost=4.8 us/test
+  projected B&B time (bound cost only, 1 thread): 2.040e+10 s = 236150.80 days = 646.99 years

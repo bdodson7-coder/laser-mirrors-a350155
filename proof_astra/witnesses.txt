@@ -1,0 +1,6 @@
+LaserSearch.refSim n=5 entry=0 hits=120
+LaserSearch.refSim n=6 entry=0 hits=233
+LaserSearch.refSim n=7 entry=0 hits=472
+Python n=5 hits=120 frames=131 exit=5j
+Python n=6 hits=233 frames=259 exit=(-1+0j)
+Python n=7 hits=472 frames=543 exit=7j

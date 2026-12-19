@@ -1,0 +1,4 @@
+n=7 gate=0 stride=1 initial=472 done=false best=472 nodes=15925248 cuts=4066317 leaves=6550495 tests=9374752 sec=5.002591 Mnodes/s=3.183
+target=472 proved=false
+n=7 gate=0 stride=1 initial=765 done=false best=765 nodes=15187968 cuts=6450904 leaves=3674393 tests=11513574 sec=5.003921 Mnodes/s=3.035
+target=765 proved=false

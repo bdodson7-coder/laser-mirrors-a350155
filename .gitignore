@@ -1,0 +1,46 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Build output
+*.class
+*.exe
+*.obj
+*.o
+
+# Big or regenerable data (bound tables are rebuilt by the table builders; checkpoints are local state)
+*.bin
+*.pt
+*.npy
+tables/
+ckpt/
+checkpoints/
+tmp/
+
+# Live dashboard state (changes constantly)
+results/live_state.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.dll
+
+# Video media: too big for git, kept on the PC
+video/**/*.mp4
+video/**/*.wav
+video/**/*.m4a
+video/**/*.raw
+video/**/*.bed
+video/**/*.mix
+video/out/
+video/build/*.png
+video/build/*.jpg
+video/build/tools/
+video/build/tmp*
+video/voice/clean/**/*.jpg
+video/voice/clean/**/*.png
+video/weftcut/*/Cache/
+video/weftcut/*/Logs/
+video/weftcut/*/Backups/
+video/weftcut/laser-video-backup-before-ben/

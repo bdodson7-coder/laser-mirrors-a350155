@@ -1,0 +1,52 @@
+# n=7 init=472 threads=32768 block=128 hollow=True regs=40 lmem=8 setup=1.32s tablesMiB=1664
+t=    10.1s nodes=4.0506e+09 rate=  401.00M/s active=32768 queue=13810 budget=2024 best=472 launches=70 splits=10
+t=    20.2s nodes=8.1440e+09 rate=  403.54M/s active=32768 queue=13666 budget=2027 best=472 launches=137 splits=10
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 10051298698, "cuts": 3034225246, "leaves": 3666213591, "wall": 25.018240900004457, "rate_M": 401.7588102286684, "identity": null, "launches": 169, "splits": 10, "threads": 32768, "hollow": true, "peakMiB": 1753, "regs": 40}
+# n=7 init=472 threads=131072 block=128 hollow=True regs=40 lmem=8 setup=1.28s tablesMiB=1664
+t=    10.1s nodes=4.4817e+09 rate=  442.03M/s active=131072 queue=187120 budget=606 best=472 launches=67 splits=12
+t=    20.2s nodes=9.1246e+09 rate=  450.75M/s active=131072 queue=185844 budget=503 best=472 launches=134 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11289090944, "cuts": 3471152476, "leaves": 4053299823, "wall": 25.050099100000807, "rate_M": 450.66053028108126, "identity": null, "launches": 166, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 40}
+# n=7 init=472 threads=262144 block=128 hollow=True regs=40 lmem=8 setup=1.38s tablesMiB=1664
+t=    10.0s nodes=4.4332e+09 rate=  441.46M/s active=262144 queue=21424 budget=261 best=472 launches=65 splits=12
+t=    20.1s nodes=9.0150e+09 rate=  448.35M/s active=262144 queue=19351 budget=262 best=472 launches=132 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11353836965, "cuts": 3534371024, "leaves": 4031737763, "wall": 25.068191300000763, "rate_M": 452.9180757049534, "identity": null, "launches": 165, "splits": 12, "threads": 262144, "hollow": true, "peakMiB": 2370, "regs": 40}
+# n=7 init=472 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=1.33s tablesMiB=1664
+t=    10.1s nodes=4.7477e+09 rate=  468.62M/s active=131072 queue=186514 budget=618 best=472 launches=67 splits=12
+t=    20.2s nodes=9.4965e+09 rate=  469.17M/s active=131072 queue=185376 budget=516 best=472 launches=134 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11679854018, "cuts": 3588836868, "leaves": 4196125353, "wall": 25.051819300002535, "rate_M": 466.22777683849966, "identity": null, "launches": 166, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 40}
+# n=7 init=472 threads=131072 block=64 hollow=True regs=50 lmem=0 setup=1.51s tablesMiB=1664
+t=    10.1s nodes=4.0595e+09 rate=  399.97M/s active=131072 queue=189764 budget=469 best=472 launches=66 splits=12
+t=    20.2s nodes=8.1672e+09 rate=  403.79M/s active=131072 queue=188788 budget=470 best=472 launches=133 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 10127625195, "cuts": 3116305512, "leaves": 3633831215, "wall": 25.039793899995857, "rate_M": 404.4612042514326, "identity": null, "launches": 165, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 50}
+# n=7 init=472 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=1.41s tablesMiB=1664
+t=    10.1s nodes=4.5114e+09 rate=  446.44M/s active=131072 queue=186787 budget=523 best=472 launches=67 splits=12
+t=    20.2s nodes=9.1399e+09 rate=  452.78M/s active=131072 queue=185546 budget=530 best=472 launches=134 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11342430966, "cuts": 3487451763, "leaves": 4072561838, "wall": 25.004360500002804, "rate_M": 453.61811856770856, "identity": null, "launches": 166, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 40}
+# n=7 init=472 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=1.72s tablesMiB=1664
+t=    10.1s nodes=4.1276e+09 rate=  409.66M/s active=131072 queue=187266 budget=561 best=472 launches=68 splits=12
+t=    20.2s nodes=8.6140e+09 rate=  427.37M/s active=131072 queue=186055 budget=560 best=472 launches=135 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 10748266217, "cuts": 3308297993, "leaves": 3855604168, "wall": 25.146483500000613, "rate_M": 427.42621317210165, "identity": null, "launches": 168, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 40}
+# n=7 init=472 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=1.37s tablesMiB=1664
+t=    10.1s nodes=4.4876e+09 rate=  446.48M/s active=131072 queue=186899 budget=624 best=472 launches=69 splits=12
+t=    20.1s nodes=9.3580e+09 rate=  464.90M/s active=131072 queue=185664 budget=626 best=472 launches=136 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11766707812, "cuts": 3613967902, "leaves": 4228897779, "wall": 25.118882299997495, "rate_M": 468.4407399767614, "identity": null, "launches": 169, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 40}
+# n=7 init=472 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=1.70s tablesMiB=1664
+t=    10.1s nodes=4.6902e+09 rate=  462.50M/s active=131072 queue=186680 budget=620 best=472 launches=67 splits=12
+t=    20.2s nodes=9.6172e+09 rate=  475.44M/s active=131072 queue=185447 budget=619 best=472 launches=134 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11933509284, "cuts": 3665244450, "leaves": 4288822286, "wall": 25.072415199996613, "rate_M": 475.9616969011271, "identity": null, "launches": 166, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 40}
+# n=7 init=472 threads=65536 block=256 hollow=True regs=59 lmem=0 setup=1.62s tablesMiB=1664
+t=    10.1s nodes=4.4848e+09 rate=  442.21M/s active=65536 queue=56565 budget=1178 best=472 launches=70 splits=11
+t=    20.2s nodes=9.1706e+09 rate=  453.30M/s active=65536 queue=56073 budget=1178 best=472 launches=137 splits=11
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11393049119, "cuts": 3470510058, "leaves": 4124031474, "wall": 25.070272299999488, "rate_M": 454.44457015332193, "identity": null, "launches": 169, "splits": 11, "threads": 65536, "hollow": true, "peakMiB": 1842, "regs": 59}
+# n=7 init=472 threads=131072 block=256 hollow=True regs=59 lmem=0 setup=1.63s tablesMiB=1664
+t=    10.1s nodes=4.3797e+09 rate=  435.76M/s active=131072 queue=185254 budget=589 best=472 launches=68 splits=12
+t=    20.1s nodes=9.0710e+09 rate=  450.39M/s active=131072 queue=183865 budget=589 best=472 launches=135 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11388728174, "cuts": 3505333219, "leaves": 4085546262, "wall": 25.128372299994226, "rate_M": 453.2218815463275, "identity": null, "launches": 168, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 59}
+# n=7 init=472 threads=65536 block=256 hollow=True regs=40 lmem=8 setup=1.66s tablesMiB=1664
+t=    10.1s nodes=4.0654e+09 rate=  404.38M/s active=65536 queue=56309 budget=1100 best=472 launches=70 splits=11
+t=    20.1s nodes=8.4335e+09 rate=  418.72M/s active=65536 queue=55785 budget=1086 best=472 launches=137 splits=11
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 10547149829, "cuts": 3221061422, "leaves": 3809547981, "wall": 25.131759500000044, "rate_M": 419.67415090853393, "identity": null, "launches": 170, "splits": 11, "threads": 65536, "hollow": true, "peakMiB": 1842, "regs": 40}
+# n=7 init=472 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=1.63s tablesMiB=1664
+t=    10.1s nodes=4.6701e+09 rate=  463.49M/s active=131072 queue=186914 budget=624 best=472 launches=69 splits=12
+t=    20.2s nodes=9.6147e+09 rate=  476.74M/s active=131072 queue=185645 budget=621 best=472 launches=136 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 11922869253, "cuts": 3661556381, "leaves": 4285416489, "wall": 25.01155240000662, "rate_M": 476.6944915021286, "identity": null, "launches": 168, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 40}

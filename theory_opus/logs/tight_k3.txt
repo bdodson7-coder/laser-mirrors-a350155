@@ -1,0 +1,6 @@
+$ python tight_k3.py
+rho(M3) = np.float64(19.772928752057226)  Perron vector [1.         0.48064236 0.17655144]
+gamma=19773/1000: certified after 50 BF rounds (0s)
+  E = 311103796.0  theta = 13.0 (LP optimum 13.0)  H = 8.0
+
+[exit code 0, 26.1 s]

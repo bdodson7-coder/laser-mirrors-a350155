@@ -1,0 +1,17 @@
+OEIS n=3: hits=18 visits=19 exit-from top at (-1, 2)
+OEIS n=4: hits=49 visits=50 exit-from left at (1, -1)
+OEIS n=5: hits=120 visits=131 exit-from bottom at (5, 0)
+OEIS n=6: hits=233 visits=259 exit-from left at (0, -1)
+472 board: hits=472 cell-visits=543 exit leaves via bottom, out-of-grid coord (7, 0), dir (1, 0)
+mirrors placed=39, empties=10, mirrors actually hit=39, unhit mirrors=[]
+final board:
+\.\//./
+\\\////
+.//\//.
+/\./.\/
+.//\\\.
+//\\\\\
+\.\/\.\
+parity check (odd hits <=> horizontal exit): True
+time-reversal: hits=472 exits at (-1, 0) dir (-1, 0); restores original board: True
+472 board, top-5 over all 28 entry ports: [(472, 'top', 0), (18, 'top', 5), (10, 'right', 2), (8, 'left', 2), (5, 'right', 4)]

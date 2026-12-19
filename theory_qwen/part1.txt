@@ -1,0 +1,119 @@
+// fast.cpp - C++17 port of the laser search. Compile:
+//   g++ -O3 -std=c++17 -static fast.cpp -o fast.exe
+// Usage:
+//   fast.exe test                       verify hits against known values
+//   fast.exe MODE SEED SECONDS         MODE = gap | any, one thread per run
+#include <algorithm>
+#include <cmath>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <random>
+#include <string>
+#include <vector>
+#include <ctime>
+
+// ---------- port of laser.py ----------
+
+static const int CELLS_R[5] = {0, 0, 0, 1, 2};
+static const int CELLS_C[5] = {0, 1, 2, 0, 0};
+
+// hits_limited(rows, limit): same as hits, but gives up with -1 after limit steps.
+// rows are provided as core (9 chars) + layers (20 chars each).
+static long long hits_limited(const char* core, const char* const* layers, int L, long long limit) {
+    int n = 3 + 2 * L;
+    std::vector<char> g((size_t)n * n, '.');
+    for (int r = 0; r < 3; r++)
+        for (int c = 0; c < 3; c++)
+            g[(size_t)(1 + r) * n + (1 + c)] = core[r * 3 + c];
+    for (int t = 0; t < L; t++) {
+        int i = L - 1 - t;               // L-1-t, layers[0] innermost
+        const char* lay = layers[t];
+        for (int q = 0; q < 4; q++) {
+            for (int j = 0; j < 5; j++) {
+                int r = i + CELLS_R[j];
+                int c = i + CELLS_C[j];
+                if (q & 1) c = n - 1 - c;
+                if (q & 2) r = n - 1 - r;
+                char ch = lay[5 * q + j];
+                if (ch != '.') g[(size_t)r * n + c] = ch;
+            }
+        }
+    }
+    int r = -1, c = 0, dr = 1, dc = 0;
+    long long h = 0;
+    for (long long step = 0; step < limit; step++) {
+        r += dr; c += dc;
+        if (r < 0 || r >= n || c < 0 || c >= n) return h;
+        char m = g[(size_t)r * n + c];
+        if (m == 'B') { int nd = dc; dc = dr; dr = nd; g[(size_t)r * n + c] = 'S'; h++; }
+        else if (m == 'S') { dr = -dr; dc = -dc; g[(size_t)r * n + c] = 'B'; h++; }
+    }
+    return -1;
+}
+
+// build(core, layers): layers[0] is the innermost ring; returns rows as one string.
+static std::string build(const char* core, const char* const* layers, int L) {
+    int n = 3 + 2 * L;
+    std::string g((size_t)n * n, '.');
+    for (int r = 0; r < 3; r++)
+        for (int c = 0; c < 3; c++)
+            g[(size_t)(L + r) * n + (L + c)] = core[r * 3 + c];
+    for (int t = 0; t < L; t++) {
+        int i = L - 1 - t;
+        const char* lay = layers[t];
+        for (int q = 0; q < 4; q++) {
+            for (int j = 0; j < 5; j++) {
+                int r = i + CELLS_R[j];
+                int c = i + CELLS_C[j];
+                if (q & 1) c = n - 1 - c;
+                if (q & 2) r = n - 1 - r;
+                char ch = lay[5 * q + j];
+                if (ch != '.') g[(size_t)r * n + c] = ch;
+            }
+        }
+    }
+    return g;
+}
+
+// hits for m repeats of (p1,p2): layers = [p1,p2] repeated m times.
+static long long hits_m(const char* core, const char* p1, const char* p2, int m, long long limit) {
+    const char* layers[64];
+    for (int i = 0; i < 2 * m; i++) layers[i] = (i % 2 == 0) ? p1 : p2;
+    return hits_limited(core, layers, 2 * m, limit);
+}
+
+// ---------- candidate helpers ----------
+
+static const char ALPHA[3] = {'.', 'B', 'S'};
+
+struct Cand {
+    char core[9];
+    char p1[20];
+    char p2[20];
+};
+
+// goodness per mode; returns -1.0 if a step limit was hit (reject candidate).
+static double goodness(const Cand& c, bool gapMode) {
+    const char* layers4[4] = {c.p1, c.p2, c.p1, c.p2};
+    long long h11 = hits_limited(c.core, layers4, 4, 200000);   // 2 repeats
+    if (h11 < 0) return -1.0;
+    if (!gapMode && h11 < 200) return (double)h11 / 1000.0;
+    const char* layers6[6] = {c.p1, c.p2, c.p1, c.p2, c.p1, c.p2};
+    long long h15 = hits_limited(c.core, layers6, 6, 5000000);  // 3 repeats
+    if (h15 < 0) return -1.0;
+    if (gapMode) return std::log(1.0 + (double)h11) + std::log(1.0 + (double)h15);
+    return 1.0 + (double)h15 / (double)h11;
+}
+
+static void rand_cand(Cand& c, std::mt19937_64& rng, bool gapMode) {
+    std::uniform_int_distribution<int> ch(0, 2);
+    for (int i = 0; i < 9; i++) c.core[i] = ALPHA[ch(rng)];
+    for (int i = 0; i < 20; i++) c.p1[i] = ALPHA[ch(rng)];
+    for (int i = 0; i < 20; i++) c.p2[i] = ALPHA[ch(rng)];
+    if (gapMode) {
+        c.p1[0] = c.p1[5] = c.p1[10] = c.p1[15] = '.';
+        c.p2[0] = c.p2[5] = c.p2[10] = c.p2[15] = '.';
+    }
+}

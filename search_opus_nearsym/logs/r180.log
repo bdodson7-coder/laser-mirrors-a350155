@@ -1,0 +1,462 @@
+﻿=== 2026-12-17T21:42:46 START -DminF=190 -Dsplit=7 NsFast2 7 R180 1 1 20000 0,1 381 out/r180_k1.txt
+tasks=2256 split=7 minF=190 start=0 genLeaves=654 genBest=0
+progress 11/2256 nextIdx=11 t=4s best=0
+progress 22/2256 nextIdx=22 t=9s best=0
+progress 33/2256 nextIdx=33 t=12s best=0
+progress 44/2256 nextIdx=44 t=16s best=0
+progress 55/2256 nextIdx=55 t=19s best=0
+progress 66/2256 nextIdx=66 t=23s best=0
+progress 77/2256 nextIdx=77 t=27s best=0
+progress 88/2256 nextIdx=88 t=30s best=0
+progress 99/2256 nextIdx=99 t=34s best=0
+progress 110/2256 nextIdx=110 t=39s best=0
+progress 121/2256 nextIdx=121 t=43s best=0
+progress 132/2256 nextIdx=132 t=47s best=0
+progress 143/2256 nextIdx=143 t=51s best=0
+progress 154/2256 nextIdx=154 t=56s best=0
+progress 165/2256 nextIdx=165 t=60s best=0
+progress 176/2256 nextIdx=176 t=64s best=0
+progress 187/2256 nextIdx=187 t=68s best=0
+progress 198/2256 nextIdx=198 t=75s best=0
+progress 209/2256 nextIdx=209 t=78s best=0
+progress 220/2256 nextIdx=220 t=82s best=0
+progress 231/2256 nextIdx=231 t=86s best=0
+progress 242/2256 nextIdx=242 t=89s best=0
+progress 253/2256 nextIdx=253 t=91s best=0
+progress 264/2256 nextIdx=264 t=95s best=0
+progress 275/2256 nextIdx=275 t=100s best=0
+progress 286/2256 nextIdx=286 t=104s best=0
+progress 297/2256 nextIdx=297 t=107s best=0
+progress 308/2256 nextIdx=308 t=111s best=0
+progress 319/2256 nextIdx=319 t=116s best=0
+progress 330/2256 nextIdx=330 t=119s best=0
+progress 341/2256 nextIdx=341 t=123s best=0
+progress 352/2256 nextIdx=352 t=128s best=0
+progress 363/2256 nextIdx=363 t=132s best=0
+progress 374/2256 nextIdx=374 t=136s best=0
+progress 385/2256 nextIdx=385 t=141s best=0
+progress 396/2256 nextIdx=396 t=145s best=0
+progress 407/2256 nextIdx=407 t=149s best=0
+progress 418/2256 nextIdx=418 t=153s best=0
+progress 429/2256 nextIdx=429 t=157s best=0
+progress 440/2256 nextIdx=440 t=162s best=0
+progress 451/2256 nextIdx=451 t=166s best=0
+progress 462/2256 nextIdx=462 t=169s best=0
+progress 473/2256 nextIdx=473 t=173s best=0
+progress 484/2256 nextIdx=484 t=176s best=0
+progress 495/2256 nextIdx=495 t=180s best=0
+progress 506/2256 nextIdx=506 t=184s best=0
+progress 517/2256 nextIdx=517 t=186s best=0
+progress 528/2256 nextIdx=528 t=190s best=0
+progress 539/2256 nextIdx=539 t=194s best=0
+progress 550/2256 nextIdx=550 t=199s best=0
+progress 561/2256 nextIdx=561 t=204s best=0
+progress 572/2256 nextIdx=572 t=209s best=0
+progress 583/2256 nextIdx=583 t=213s best=0
+progress 594/2256 nextIdx=594 t=221s best=0
+progress 605/2256 nextIdx=605 t=227s best=0
+progress 616/2256 nextIdx=616 t=231s best=0
+progress 627/2256 nextIdx=627 t=237s best=0
+progress 638/2256 nextIdx=638 t=240s best=0
+progress 649/2256 nextIdx=649 t=245s best=0
+progress 660/2256 nextIdx=660 t=249s best=0
+progress 671/2256 nextIdx=671 t=253s best=0
+progress 682/2256 nextIdx=682 t=257s best=0
+progress 693/2256 nextIdx=693 t=261s best=0
+progress 704/2256 nextIdx=704 t=263s best=0
+progress 715/2256 nextIdx=715 t=268s best=0
+progress 726/2256 nextIdx=726 t=272s best=0
+progress 737/2256 nextIdx=737 t=276s best=0
+progress 748/2256 nextIdx=748 t=282s best=0
+progress 759/2256 nextIdx=759 t=286s best=0
+progress 770/2256 nextIdx=770 t=294s best=0
+progress 781/2256 nextIdx=781 t=297s best=0
+progress 792/2256 nextIdx=792 t=302s best=0
+progress 803/2256 nextIdx=803 t=307s best=0
+progress 814/2256 nextIdx=814 t=311s best=0
+progress 825/2256 nextIdx=825 t=316s best=0
+progress 836/2256 nextIdx=836 t=321s best=0
+progress 847/2256 nextIdx=847 t=325s best=0
+progress 858/2256 nextIdx=858 t=330s best=0
+progress 869/2256 nextIdx=869 t=335s best=0
+progress 880/2256 nextIdx=880 t=338s best=0
+progress 891/2256 nextIdx=891 t=343s best=0
+progress 902/2256 nextIdx=902 t=348s best=0
+progress 913/2256 nextIdx=913 t=352s best=0
+progress 924/2256 nextIdx=924 t=355s best=0
+progress 935/2256 nextIdx=935 t=359s best=0
+progress 946/2256 nextIdx=946 t=364s best=0
+progress 957/2256 nextIdx=957 t=367s best=0
+progress 968/2256 nextIdx=968 t=370s best=0
+progress 979/2256 nextIdx=979 t=377s best=0
+progress 990/2256 nextIdx=990 t=382s best=0
+progress 1001/2256 nextIdx=1001 t=386s best=0
+progress 1012/2256 nextIdx=1012 t=391s best=0
+progress 1023/2256 nextIdx=1023 t=397s best=0
+progress 1034/2256 nextIdx=1034 t=407s best=0
+progress 1045/2256 nextIdx=1045 t=413s best=0
+progress 1056/2256 nextIdx=1056 t=420s best=0
+progress 1067/2256 nextIdx=1067 t=424s best=0
+progress 1078/2256 nextIdx=1078 t=427s best=0
+progress 1089/2256 nextIdx=1089 t=432s best=0
+progress 1100/2256 nextIdx=1100 t=438s best=0
+progress 1111/2256 nextIdx=1111 t=442s best=0
+progress 1122/2256 nextIdx=1122 t=447s best=0
+progress 1133/2256 nextIdx=1133 t=453s best=0
+progress 1144/2256 nextIdx=1144 t=457s best=0
+progress 1155/2256 nextIdx=1155 t=464s best=0
+progress 1166/2256 nextIdx=1166 t=469s best=0
+progress 1177/2256 nextIdx=1177 t=476s best=0
+progress 1188/2256 nextIdx=1188 t=482s best=0
+progress 1199/2256 nextIdx=1199 t=487s best=0
+progress 1210/2256 nextIdx=1210 t=493s best=0
+progress 1221/2256 nextIdx=1221 t=498s best=0
+progress 1232/2256 nextIdx=1232 t=502s best=0
+progress 1243/2256 nextIdx=1243 t=508s best=0
+progress 1254/2256 nextIdx=1254 t=512s best=0
+progress 1265/2256 nextIdx=1265 t=518s best=0
+progress 1276/2256 nextIdx=1276 t=524s best=0
+progress 1287/2256 nextIdx=1287 t=529s best=0
+progress 1298/2256 nextIdx=1298 t=535s best=0
+progress 1309/2256 nextIdx=1309 t=539s best=0
+progress 1320/2256 nextIdx=1320 t=542s best=0
+progress 1331/2256 nextIdx=1331 t=547s best=0
+progress 1342/2256 nextIdx=1342 t=552s best=0
+progress 1353/2256 nextIdx=1353 t=557s best=0
+progress 1364/2256 nextIdx=1364 t=562s best=0
+progress 1375/2256 nextIdx=1375 t=569s best=0
+progress 1386/2256 nextIdx=1386 t=574s best=0
+progress 1397/2256 nextIdx=1397 t=580s best=0
+progress 1408/2256 nextIdx=1408 t=586s best=0
+progress 1419/2256 nextIdx=1419 t=592s best=0
+progress 1430/2256 nextIdx=1430 t=599s best=0
+progress 1441/2256 nextIdx=1441 t=607s best=0
+progress 1452/2256 nextIdx=1452 t=612s best=0
+progress 1463/2256 nextIdx=1463 t=617s best=0
+progress 1474/2256 nextIdx=1474 t=621s best=0
+progress 1485/2256 nextIdx=1485 t=626s best=0
+progress 1496/2256 nextIdx=1496 t=630s best=0
+progress 1507/2256 nextIdx=1507 t=634s best=0
+progress 1518/2256 nextIdx=1518 t=640s best=0
+progress 1529/2256 nextIdx=1529 t=645s best=0
+progress 1540/2256 nextIdx=1540 t=650s best=0
+progress 1551/2256 nextIdx=1551 t=654s best=0
+progress 1562/2256 nextIdx=1562 t=658s best=0
+progress 1573/2256 nextIdx=1573 t=661s best=0
+progress 1584/2256 nextIdx=1584 t=665s best=0
+progress 1595/2256 nextIdx=1595 t=669s best=0
+progress 1606/2256 nextIdx=1606 t=674s best=0
+progress 1617/2256 nextIdx=1617 t=683s best=0
+progress 1628/2256 nextIdx=1628 t=687s best=0
+progress 1639/2256 nextIdx=1639 t=691s best=0
+progress 1650/2256 nextIdx=1650 t=696s best=0
+progress 1661/2256 nextIdx=1661 t=700s best=0
+progress 1672/2256 nextIdx=1672 t=704s best=0
+progress 1683/2256 nextIdx=1683 t=709s best=0
+progress 1694/2256 nextIdx=1694 t=714s best=0
+progress 1705/2256 nextIdx=1705 t=720s best=0
+progress 1716/2256 nextIdx=1716 t=725s best=0
+progress 1727/2256 nextIdx=1727 t=734s best=0
+progress 1738/2256 nextIdx=1738 t=740s best=0
+progress 1749/2256 nextIdx=1749 t=745s best=0
+progress 1760/2256 nextIdx=1760 t=750s best=0
+progress 1771/2256 nextIdx=1771 t=757s best=0
+progress 1782/2256 nextIdx=1782 t=761s best=0
+progress 1793/2256 nextIdx=1793 t=767s best=0
+progress 1804/2256 nextIdx=1804 t=774s best=0
+progress 1815/2256 nextIdx=1815 t=780s best=0
+progress 1826/2256 nextIdx=1826 t=786s best=0
+progress 1837/2256 nextIdx=1837 t=793s best=0
+progress 1848/2256 nextIdx=1848 t=797s best=0
+progress 1859/2256 nextIdx=1859 t=804s best=0
+progress 1870/2256 nextIdx=1870 t=809s best=0
+progress 1881/2256 nextIdx=1881 t=814s best=0
+progress 1892/2256 nextIdx=1892 t=820s best=0
+progress 1903/2256 nextIdx=1903 t=824s best=0
+progress 1914/2256 nextIdx=1914 t=830s best=0
+progress 1925/2256 nextIdx=1925 t=835s best=0
+progress 1936/2256 nextIdx=1936 t=840s best=0
+progress 1947/2256 nextIdx=1947 t=843s best=0
+progress 1958/2256 nextIdx=1958 t=849s best=0
+progress 1969/2256 nextIdx=1969 t=854s best=0
+progress 1980/2256 nextIdx=1980 t=860s best=0
+progress 1991/2256 nextIdx=1991 t=865s best=0
+progress 2002/2256 nextIdx=2002 t=868s best=0
+progress 2013/2256 nextIdx=2013 t=871s best=0
+progress 2024/2256 nextIdx=2024 t=874s best=0
+progress 2035/2256 nextIdx=2035 t=879s best=0
+progress 2046/2256 nextIdx=2046 t=883s best=0
+progress 2057/2256 nextIdx=2057 t=887s best=0
+progress 2068/2256 nextIdx=2068 t=891s best=0
+progress 2079/2256 nextIdx=2079 t=899s best=0
+progress 2090/2256 nextIdx=2090 t=905s best=0
+progress 2101/2256 nextIdx=2101 t=910s best=0
+progress 2112/2256 nextIdx=2112 t=915s best=0
+progress 2123/2256 nextIdx=2123 t=919s best=0
+progress 2134/2256 nextIdx=2134 t=924s best=0
+progress 2145/2256 nextIdx=2145 t=930s best=0
+progress 2156/2256 nextIdx=2156 t=935s best=0
+progress 2167/2256 nextIdx=2167 t=942s best=0
+progress 2178/2256 nextIdx=2178 t=948s best=0
+progress 2189/2256 nextIdx=2189 t=953s best=0
+progress 2200/2256 nextIdx=2200 t=957s best=0
+progress 2211/2256 nextIdx=2211 t=965s best=0
+progress 2222/2256 nextIdx=2222 t=969s best=0
+progress 2233/2256 nextIdx=2233 t=975s best=0
+progress 2244/2256 nextIdx=2244 t=979s best=0
+progress 2255/2256 nextIdx=2255 t=984s best=0
+SUMMARY R180 n=7 k=1 roots=0,1 minF=190 tasksDone=2256/2256 (startIdx=0, last claimed=2256) timedOut=false nodes=3107681078 leaves=6215357926 Bleaves=96 ms=985115
+best two-sided valid total=428 (incl. palindromic leaves seen), best invalid any-port two-sided=311
+two-sided valid histogram top: 304:4 302:4 287:8 250:4 242:4 236:4 234:4 222:4 220:8 219:4 208:4 205:8 198:12 195:4
+distinct boards >= 381: 0
+=== 2026-12-17T21:59:12 END
+=== 2026-12-17T21:59:12 START -DminF=190 -Dsplit=8 NsFast2 7 R180 2 1 40000 0,1 381 out/r180_k2.txt
+tasks=5708 split=8 minF=190 start=0 genLeaves=1770 genBest=0
+progress 28/5708 nextIdx=28 t=28s best=0
+progress 56/5708 nextIdx=56 t=66s best=0
+progress 84/5708 nextIdx=84 t=98s best=0
+progress 112/5708 nextIdx=112 t=131s best=0
+progress 140/5708 nextIdx=140 t=163s best=0
+progress 168/5708 nextIdx=168 t=190s best=0
+progress 196/5708 nextIdx=196 t=219s best=0
+progress 224/5708 nextIdx=224 t=251s best=0
+NEW 382 t=1797563032
+col=0 hits=382 brokenPairs=2
+V
+\\...\\
+.\\\\\.
+.\\/.\.
+.\\.\/.
+./.\//.
+.\\///.
+\\...//
+
+progress 252/5708 nextIdx=252 t=280s best=382
+progress 280/5708 nextIdx=280 t=330s best=382
+progress 308/5708 nextIdx=308 t=373s best=382
+progress 336/5708 nextIdx=336 t=419s best=382
+progress 364/5708 nextIdx=364 t=455s best=382
+progress 392/5708 nextIdx=392 t=486s best=382
+progress 420/5708 nextIdx=420 t=526s best=382
+progress 448/5708 nextIdx=448 t=561s best=382
+progress 476/5708 nextIdx=476 t=598s best=382
+progress 504/5708 nextIdx=504 t=641s best=382
+progress 532/5708 nextIdx=532 t=682s best=382
+progress 560/5708 nextIdx=560 t=722s best=382
+progress 588/5708 nextIdx=588 t=756s best=382
+NEW 428 t=1797563543
+col=0 hits=428 brokenPairs=2
+V
+\\...\\
+.\\.\\.
+..\\\..
+../.\..
+..\\/..
+.\\.//.
+\\...//
+
+progress 616/5708 nextIdx=616 t=791s best=428
+progress 644/5708 nextIdx=644 t=829s best=428
+progress 672/5708 nextIdx=672 t=877s best=428
+progress 700/5708 nextIdx=700 t=918s best=428
+progress 728/5708 nextIdx=728 t=952s best=428
+progress 756/5708 nextIdx=756 t=982s best=428
+progress 784/5708 nextIdx=784 t=1032s best=428
+progress 812/5708 nextIdx=812 t=1069s best=428
+progress 840/5708 nextIdx=840 t=1091s best=428
+progress 868/5708 nextIdx=868 t=1127s best=428
+progress 896/5708 nextIdx=896 t=1173s best=428
+progress 924/5708 nextIdx=924 t=1219s best=428
+progress 952/5708 nextIdx=952 t=1250s best=428
+progress 980/5708 nextIdx=980 t=1289s best=428
+progress 1008/5708 nextIdx=1008 t=1332s best=428
+progress 1036/5708 nextIdx=1036 t=1370s best=428
+progress 1064/5708 nextIdx=1064 t=1409s best=428
+progress 1092/5708 nextIdx=1092 t=1440s best=428
+progress 1120/5708 nextIdx=1120 t=1482s best=428
+progress 1148/5708 nextIdx=1148 t=1510s best=428
+progress 1176/5708 nextIdx=1176 t=1551s best=428
+progress 1204/5708 nextIdx=1204 t=1596s best=428
+progress 1232/5708 nextIdx=1232 t=1631s best=428
+progress 1260/5708 nextIdx=1260 t=1662s best=428
+progress 1288/5708 nextIdx=1288 t=1693s best=428
+progress 1316/5708 nextIdx=1316 t=1730s best=428
+progress 1344/5708 nextIdx=1344 t=1767s best=428
+progress 1372/5708 nextIdx=1372 t=1798s best=428
+progress 1400/5708 nextIdx=1400 t=1830s best=428
+progress 1428/5708 nextIdx=1428 t=1859s best=428
+progress 1456/5708 nextIdx=1456 t=1904s best=428
+progress 1484/5708 nextIdx=1484 t=1936s best=428
+progress 1512/5708 nextIdx=1512 t=1986s best=428
+progress 1540/5708 nextIdx=1540 t=2033s best=428
+progress 1568/5708 nextIdx=1568 t=2068s best=428
+progress 1596/5708 nextIdx=1596 t=2107s best=428
+progress 1624/5708 nextIdx=1624 t=2140s best=428
+progress 1652/5708 nextIdx=1652 t=2170s best=428
+progress 1680/5708 nextIdx=1680 t=2205s best=428
+progress 1708/5708 nextIdx=1708 t=2235s best=428
+progress 1736/5708 nextIdx=1736 t=2267s best=428
+progress 1764/5708 nextIdx=1764 t=2309s best=428
+progress 1792/5708 nextIdx=1792 t=2343s best=428
+progress 1820/5708 nextIdx=1820 t=2377s best=428
+progress 1848/5708 nextIdx=1848 t=2416s best=428
+progress 1876/5708 nextIdx=1876 t=2448s best=428
+progress 1904/5708 nextIdx=1904 t=2474s best=428
+progress 1932/5708 nextIdx=1932 t=2525s best=428
+progress 1960/5708 nextIdx=1960 t=2554s best=428
+progress 1988/5708 nextIdx=1988 t=2587s best=428
+progress 2016/5708 nextIdx=2016 t=2621s best=428
+progress 2044/5708 nextIdx=2044 t=2663s best=428
+progress 2072/5708 nextIdx=2072 t=2702s best=428
+progress 2100/5708 nextIdx=2100 t=2735s best=428
+progress 2128/5708 nextIdx=2128 t=2781s best=428
+progress 2156/5708 nextIdx=2156 t=2821s best=428
+progress 2184/5708 nextIdx=2184 t=2864s best=428
+progress 2212/5708 nextIdx=2212 t=2911s best=428
+progress 2240/5708 nextIdx=2240 t=2949s best=428
+progress 2268/5708 nextIdx=2268 t=2982s best=428
+progress 2296/5708 nextIdx=2296 t=3016s best=428
+progress 2324/5708 nextIdx=2324 t=3054s best=428
+progress 2352/5708 nextIdx=2352 t=3096s best=428
+progress 2380/5708 nextIdx=2380 t=3125s best=428
+progress 2408/5708 nextIdx=2408 t=3164s best=428
+progress 2436/5708 nextIdx=2436 t=3198s best=428
+progress 2464/5708 nextIdx=2464 t=3242s best=428
+progress 2492/5708 nextIdx=2492 t=3278s best=428
+progress 2520/5708 nextIdx=2520 t=3309s best=428
+progress 2548/5708 nextIdx=2548 t=3341s best=428
+progress 2576/5708 nextIdx=2576 t=3372s best=428
+progress 2604/5708 nextIdx=2604 t=3405s best=428
+progress 2632/5708 nextIdx=2632 t=3447s best=428
+progress 2660/5708 nextIdx=2660 t=3479s best=428
+progress 2688/5708 nextIdx=2688 t=3523s best=428
+progress 2716/5708 nextIdx=2716 t=3554s best=428
+progress 2744/5708 nextIdx=2744 t=3588s best=428
+progress 2772/5708 nextIdx=2772 t=3621s best=428
+progress 2800/5708 nextIdx=2800 t=3657s best=428
+progress 2828/5708 nextIdx=2828 t=3690s best=428
+progress 2856/5708 nextIdx=2856 t=3719s best=428
+progress 2884/5708 nextIdx=2884 t=3749s best=428
+progress 2912/5708 nextIdx=2912 t=3780s best=428
+progress 2940/5708 nextIdx=2940 t=3818s best=428
+progress 2968/5708 nextIdx=2968 t=3847s best=428
+progress 2996/5708 nextIdx=2996 t=3884s best=428
+progress 3024/5708 nextIdx=3024 t=3922s best=428
+progress 3052/5708 nextIdx=3052 t=3968s best=428
+progress 3080/5708 nextIdx=3080 t=4006s best=428
+progress 3108/5708 nextIdx=3108 t=4038s best=428
+progress 3136/5708 nextIdx=3136 t=4079s best=428
+progress 3164/5708 nextIdx=3164 t=4110s best=428
+progress 3192/5708 nextIdx=3192 t=4148s best=428
+progress 3220/5708 nextIdx=3220 t=4177s best=428
+progress 3248/5708 nextIdx=3248 t=4217s best=428
+progress 3276/5708 nextIdx=3276 t=4250s best=428
+progress 3304/5708 nextIdx=3304 t=4280s best=428
+progress 3332/5708 nextIdx=3332 t=4311s best=428
+progress 3360/5708 nextIdx=3360 t=4348s best=428
+progress 3388/5708 nextIdx=3388 t=4397s best=428
+progress 3416/5708 nextIdx=3416 t=4421s best=428
+progress 3444/5708 nextIdx=3444 t=4460s best=428
+progress 3472/5708 nextIdx=3472 t=4487s best=428
+progress 3500/5708 nextIdx=3500 t=4522s best=428
+progress 3528/5708 nextIdx=3528 t=4557s best=428
+progress 3556/5708 nextIdx=3556 t=4599s best=428
+progress 3584/5708 nextIdx=3584 t=4630s best=428
+progress 3612/5708 nextIdx=3612 t=4661s best=428
+progress 3640/5708 nextIdx=3640 t=4710s best=428
+progress 3668/5708 nextIdx=3668 t=4749s best=428
+progress 3696/5708 nextIdx=3696 t=4780s best=428
+progress 3724/5708 nextIdx=3724 t=4819s best=428
+progress 3752/5708 nextIdx=3752 t=4850s best=428
+progress 3780/5708 nextIdx=3780 t=4879s best=428
+progress 3808/5708 nextIdx=3808 t=4925s best=428
+progress 3836/5708 nextIdx=3836 t=4958s best=428
+progress 3864/5708 nextIdx=3864 t=4994s best=428
+progress 3892/5708 nextIdx=3892 t=5045s best=428
+progress 3920/5708 nextIdx=3920 t=5075s best=428
+progress 3948/5708 nextIdx=3948 t=5108s best=428
+progress 3976/5708 nextIdx=3976 t=5145s best=428
+progress 4004/5708 nextIdx=4004 t=5171s best=428
+progress 4032/5708 nextIdx=4032 t=5213s best=428
+progress 4060/5708 nextIdx=4060 t=5256s best=428
+progress 4088/5708 nextIdx=4088 t=5290s best=428
+progress 4116/5708 nextIdx=4116 t=5323s best=428
+progress 4144/5708 nextIdx=4144 t=5366s best=428
+progress 4172/5708 nextIdx=4172 t=5394s best=428
+progress 4200/5708 nextIdx=4200 t=5438s best=428
+progress 4228/5708 nextIdx=4228 t=5472s best=428
+progress 4256/5708 nextIdx=4256 t=5499s best=428
+progress 4284/5708 nextIdx=4284 t=5540s best=428
+progress 4312/5708 nextIdx=4312 t=5572s best=428
+progress 4340/5708 nextIdx=4340 t=5611s best=428
+progress 4368/5708 nextIdx=4368 t=5654s best=428
+progress 4396/5708 nextIdx=4396 t=5691s best=428
+progress 4424/5708 nextIdx=4424 t=5729s best=428
+progress 4452/5708 nextIdx=4452 t=5768s best=428
+progress 4480/5708 nextIdx=4480 t=5798s best=428
+progress 4508/5708 nextIdx=4508 t=5836s best=428
+progress 4536/5708 nextIdx=4536 t=5867s best=428
+progress 4564/5708 nextIdx=4564 t=5907s best=428
+progress 4592/5708 nextIdx=4592 t=5935s best=428
+progress 4620/5708 nextIdx=4620 t=5970s best=428
+progress 4648/5708 nextIdx=4648 t=6009s best=428
+progress 4676/5708 nextIdx=4676 t=6045s best=428
+progress 4704/5708 nextIdx=4704 t=6080s best=428
+progress 4732/5708 nextIdx=4732 t=6108s best=428
+progress 4760/5708 nextIdx=4760 t=6140s best=428
+progress 4788/5708 nextIdx=4788 t=6172s best=428
+progress 4816/5708 nextIdx=4816 t=6203s best=428
+progress 4844/5708 nextIdx=4844 t=6233s best=428
+progress 4872/5708 nextIdx=4872 t=6260s best=428
+progress 4900/5708 nextIdx=4900 t=6290s best=428
+progress 4928/5708 nextIdx=4928 t=6327s best=428
+progress 4956/5708 nextIdx=4956 t=6377s best=428
+progress 4984/5708 nextIdx=4984 t=6409s best=428
+progress 5012/5708 nextIdx=5012 t=6459s best=428
+progress 5040/5708 nextIdx=5040 t=6497s best=428
+progress 5068/5708 nextIdx=5068 t=6539s best=428
+progress 5096/5708 nextIdx=5096 t=6571s best=428
+progress 5124/5708 nextIdx=5124 t=6602s best=428
+progress 5152/5708 nextIdx=5152 t=6648s best=428
+progress 5180/5708 nextIdx=5180 t=6681s best=428
+progress 5208/5708 nextIdx=5208 t=6706s best=428
+progress 5236/5708 nextIdx=5236 t=6742s best=428
+progress 5264/5708 nextIdx=5264 t=6780s best=428
+progress 5292/5708 nextIdx=5292 t=6826s best=428
+progress 5320/5708 nextIdx=5320 t=6862s best=428
+progress 5348/5708 nextIdx=5348 t=6895s best=428
+progress 5376/5708 nextIdx=5376 t=6943s best=428
+progress 5404/5708 nextIdx=5404 t=6978s best=428
+progress 5432/5708 nextIdx=5432 t=7013s best=428
+progress 5460/5708 nextIdx=5460 t=7058s best=428
+progress 5488/5708 nextIdx=5488 t=7088s best=428
+progress 5516/5708 nextIdx=5516 t=7121s best=428
+progress 5544/5708 nextIdx=5544 t=7166s best=428
+progress 5572/5708 nextIdx=5572 t=7204s best=428
+progress 5600/5708 nextIdx=5600 t=7242s best=428
+progress 5628/5708 nextIdx=5628 t=7277s best=428
+progress 5656/5708 nextIdx=5656 t=7321s best=428
+progress 5684/5708 nextIdx=5684 t=7360s best=428
+SUMMARY R180 n=7 k=2 roots=0,1 minF=190 tasksDone=5708/5708 (startIdx=0, last claimed=5708) timedOut=false nodes=27358682830 leaves=54717355582 Bleaves=3660 ms=7393762
+best two-sided valid total=428 (incl. palindromic leaves seen), best invalid any-port two-sided=312
+two-sided valid histogram top: 428:4 382:4 380:4 378:4 370:4 368:4 364:4 354:4 350:4 340:4 330:12 328:8 326:8 322:16 320:4 318:4 314:4 312:8 310:12 306:20 304:28 302:8 300:12 298:12 297:4 296:12 294:16 292:16 290:12 288:4
+distinct boards >= 381: 2
+col=0 hits=428 brokenPairs=2
+V
+\\...\\
+.\\.\\.
+..\\\..
+../.\..
+..\\/..
+.\\.//.
+\\...//
+col=0 hits=382 brokenPairs=2
+V
+\\...\\
+.\\\\\.
+.\\/.\.
+.\\.\/.
+./.\//.
+.\\///.
+\\...//
+=== 2026-12-18T00:02:26 END

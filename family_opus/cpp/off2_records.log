@@ -1,0 +1,20 @@
+B120 +2 N=7 off=(0,0) nodes=33415495 best=316 entry=T0 time=0.9s
+B120 +2 N=7 off=(0,1) nodes=5910196 best=313 entry=T1 time=0.2s
+B120 +2 N=7 off=(0,2) nodes=78107749 best=307 entry=T2 time=2.4s
+B120 +2 N=7 off=(1,0) nodes=15458404 best=273 entry=T1 time=0.5s
+B120 +2 N=7 off=(1,1) nodes=1582786 best=282 entry=T0 time=0.0s
+B120 +2 N=7 off=(1,2) nodes=9119575 best=308 entry=T3 time=0.3s
+B120 +2 N=7 off=(2,0) nodes=86923267 best=257 entry=R1 time=2.7s
+B120 +2 N=7 off=(2,1) nodes=5517820 best=235 entry=R4 time=0.1s
+B120 +2 N=7 off=(2,2) nodes=21241897 best=222 entry=L6 time=0.6s
+B233 +2 N=8 off=(0,0) nodes=815465285 best=269 entry=T4 time=24.2s
+B233 +2 N=8 off=(0,1) nodes=115200887 best=457 entry=T1 time=3.5s
+B233 +2 N=8 off=(0,2) nodes=1061145983 best=430 entry=T2 time=33.1s
+B233 +2 N=8 off=(1,0) nodes=96070778 best=316 entry=B1 time=3.0s
+B233 +2 N=8 off=(1,1) nodes=11456357 best=476 entry=T1 time=0.3s
+B233 +2 N=8 off=(1,2) nodes=49956605 best=486 entry=T4 time=1.4s
+B233 +2 N=8 off=(2,0) nodes=814289249 best=357 entry=L0 time=26.0s
+B233 +2 N=8 off=(2,1) nodes=51069959 best=519 entry=L0 time=1.4s
+B233 +2 N=8 off=(2,2) nodes=676937954 best=492 entry=T0 time=21.4s
+B472 +2 B472 +2 
+# B472 +2 offsets: placement (0,0) ran ~53 CPU-min without finishing; job stopped by hand (not completed).

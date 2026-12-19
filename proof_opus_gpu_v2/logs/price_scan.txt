@@ -1,0 +1,13 @@
+prices=3,2,2      init=680 nodes=18,627,426,200 cuts=6,838,487,253 leaves=5,579,796,880 done=True identity=True best=680 wall=8.0s build=9.5s
+prices=2,2,2      init=680 nodes=19,592,512,799 cuts=7,190,042,290 leaves=5,871,632,909 done=True identity=True best=680 wall=8.6s build=9.0s
+prices=4,2,2      init=680 nodes=19,428,293,075 cuts=7,133,209,730 leaves=5,818,985,653 done=True identity=True best=680 wall=8.5s build=0.0s
+prices=3,3,2      init=680 nodes=26,588,553,614 cuts=9,711,321,462 leaves=8,014,380,947 done=True identity=True best=680 wall=11.1s build=9.0s
+prices=3,1,2      init=680 nodes=22,793,366,780 cuts=8,381,069,150 leaves=6,814,508,703 done=True identity=True best=680 wall=9.7s build=9.3s
+prices=3,2,3      init=680 nodes=15,428,329,673 cuts=5,769,221,294 leaves=4,516,331,821 done=True identity=True best=680 wall=6.9s build=9.0s
+prices=3,2,1      init=680 nodes=48,801,014,414 cuts=17,533,309,180 leaves=15,000,700,429 done=True identity=True best=680 wall=20.1s build=10.7s
+prices=3,3,3      init=680 nodes=24,410,686,901 cuts=9,019,928,194 leaves=7,253,863,073 done=True identity=True best=680 wall=10.5s build=9.2s
+prices=3,2,4      init=680 nodes=56,205,410,209 cuts=20,103,644,772 leaves=17,366,628,700 done=True identity=True best=680 wall=23.3s build=9.4s
+prices=4,2,3      init=680 nodes=15,074,205,071 cuts=5,642,020,453 leaves=4,407,449,594 done=True identity=True best=680 wall=6.8s build=9.2s
+prices=2,2,3      init=680 nodes=15,816,623,438 cuts=5,911,116,313 leaves=4,633,299,312 done=True identity=True best=680 wall=7.1s build=10.8s
+prices=3,1,3      init=680 nodes=10,101,384,086 cuts=3,817,167,114 leaves=2,917,088,943 done=True identity=True best=680 wall=4.7s build=9.9s
+prices=3,2,5      init=680 nodes=209,641,856,469 cuts=71,491,423,453 leaves=68,269,814,192 done=True identity=True best=680 wall=87.9s build=11.8s

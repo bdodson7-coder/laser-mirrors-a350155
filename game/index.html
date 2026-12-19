@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0e1420">
+<title>Laser Mirrors</title>
+<style>
+:root{
+  --bg:#0e1420; --panel:#182233; --line:#2a3a55; --text:#e8eef7; --dim:#8fa3bd;
+  --accent:#41d6ff; --good:#5ef2a0; --warn:#ffcc66; --bad:#ff6b81;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+html,body{margin:0; height:100%; background:var(--bg); color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif; overscroll-behavior:none;}
+body{display:flex; flex-direction:column; align-items:center; min-height:100dvh;}
+header{width:100%; max-width:520px; padding:10px 14px 4px;}
+h1{font-size:18px; margin:0; letter-spacing:.5px;}
+h1 span{color:var(--accent);}
+.sub{font-size:12px; color:var(--dim); margin-top:2px;}
+#hud{display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;}
+.pill{background:var(--panel); border:1px solid var(--line); border-radius:999px;
+  padding:5px 12px; font-size:13px; color:var(--dim);}
+.pill b{color:var(--text); font-variant-numeric:tabular-nums;}
+#wrap{position:relative; width:100%; max-width:520px; padding:8px;}
+canvas{display:block; width:100%; border-radius:12px; background:#101827;
+  border:1px solid var(--line); touch-action:manipulation;}
+#msg{position:absolute; left:0; right:0; top:50%; transform:translateY(-50%);
+  margin:0 16px; padding:14px 16px; border-radius:12px; background:rgba(14,20,32,.92);
+  border:1px solid var(--line); text-align:center; font-size:15px; line-height:1.45;
+  opacity:0; pointer-events:none; transition:opacity .25s;}
+#msg.show{opacity:1; pointer-events:auto;}
+#msg .stars{font-size:26px; letter-spacing:4px; color:var(--warn);}
+#msg button{margin-top:10px;}
+#controls{width:100%; max-width:520px; padding:8px 14px 18px; display:flex; gap:10px;}
+button{flex:1; padding:13px; font-size:15px; border-radius:10px; border:1px solid var(--line);
+  background:var(--panel); color:var(--text); cursor:pointer;}
+button.primary{background:var(--accent); border-color:var(--accent); color:#06222c; font-weight:600;}
+button:active{transform:scale(.98);}
+#sides{width:100%; max-width:520px; padding:2px 14px 8px; display:flex; gap:8px;}
+#sides button{padding:9px 6px; font-size:13px;}
+#sides button.active{background:var(--accent); border-color:var(--accent); color:#06222c; font-weight:600;}
+.hint{font-size:12px; color:var(--dim); padding:0 16px 14px; text-align:center;}
+kbd{background:var(--panel); border:1px solid var(--line); border-bottom-width:2px; border-radius:4px;
+  padding:0 5px; font-size:11px; font-family:inherit;}
+#btnMute{flex:0 0 auto; min-width:52px; padding:13px 10px;}
+#msg .stars{display:inline-block;}
+#msg.show .stars{animation:pop .45s cubic-bezier(.2,1.6,.4,1);}
+@keyframes pop{0%{transform:scale(.3); opacity:0;} 100%{transform:scale(1); opacity:1;}}
+#msg.miss{border-color:var(--bad);}
+#msg.miss .stars{color:var(--bad);}
+#msg.show.miss{animation:shake .4s;}
+@keyframes shake{0%,100%{transform:translateY(-50%) translateX(0);} 25%{transform:translateY(-50%) translateX(-6px);} 75%{transform:translateY(-50%) translateX(6px);}}
+@media (prefers-reduced-motion:reduce){ *{animation:none!important; transition:none!important;} }
+</style>
+</head>
+<body>
+<header>
+  <h1>🪞 Laser <span>Mirrors</span></h1>
+  <div class="sub">Fire the beam from any side. Tap a mirror to flip it (/ ⇄ \), then fire — hit as many mirrors as you can.</div>
+</header>
+<div id="hud">
+  <div class="pill">Level <b id="uiLevel">1</b></div>
+  <div class="pill">Hits <b id="uiHits">0</b></div>
+  <div class="pill">Par <b id="uiPar">?</b></div>
+  <div class="pill">Best <b id="uiBest">–</b></div>
+</div>
+<div id="wrap">
+  <canvas id="board"></canvas>
+  <div id="msg"></div>
+</div>
+<div id="sides">
+  <button data-side="top">▲ Top</button>
+  <button data-side="right">▶ Right</button>
+  <button data-side="bottom">▼ Bottom</button>
+  <button data-side="left">◀ Left</button>
+</div>
+<div id="controls">
+  <button id="btnFire" class="primary">🔥 Fire</button>
+  <button id="btnReset">Reset</button>
+  <button id="btnNew">New board</button>
+  <button id="btnMute" title="Sound on/off" aria-label="Toggle sound">🔊</button>
+</div>
+<div class="hint">Tap a column / row to move the emitter, pick a side, then press <b>Fire</b>.
+Keys: <kbd>←→↑↓</kbd> emitter · <kbd>WASD</kbd>/<kbd>1-4</kbd> side · <kbd>Space</kbd> fire · <kbd>R</kbd> reset.</div>
+<script>
+"use strict";
+// ---------- deterministic RNG (mulberry32) ----------
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+
+// ---------- audio (Web Audio, synthesized — no files) ----------
+const Snd=(()=>{
+  let ac=null, master=null;
+  let muted=false;
+  try{muted=localStorage.getItem('lm7.mute')==='1';}catch(e){}
+  function ensure(){
+    if(!ac){
+      const AC=window.AudioContext||window.webkitAudioContext;
+      if(!AC)return null;
+      ac=new AC();
+      master=ac.createGain();
+      master.gain.value=muted?0:0.5;
+      master.connect(ac.destination);
+    }
+    if(ac.state==='suspended')ac.resume();
+    return ac;
+  }
+  function env(g,t0,a,peak,d){
+    g.gain.setValueAtTime(0.0001,t0);
+    g.gain.exponentialRampToValueAtTime(Math.max(peak,0.0002),t0+a);
+    g.gain.exponentialRampToValueAtTime(0.0001,t0+a+d);
+  }
+  function tone(type,f0,f1,t0,dur,peak,filterHz){
+    if(muted||!ensure())return;
+    const o=ac.createOscillator(), g=ac.createGain();
+    o.type=type;
+    o.frequency.setValueAtTime(f0,t0);
+    if(f1!==f0)o.frequency.exponentialRampToValueAtTime(Math.max(f1,1),t0+dur);
+    env(g,t0,0.008,peak,dur);
+    let node=o;
+    if(filterHz){const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=filterHz;o.connect(f);node=f;}
+    node.connect(g); g.connect(master);
+    o.start(t0); o.stop(t0+dur+0.1);
+  }
+  function noise(t0,dur,peak,hz){
+    if(muted||!ensure())return;
+    const len=Math.max(1,Math.floor(ac.sampleRate*dur));
+    const buf=ac.createBuffer(1,len,ac.sampleRate);
+    const d=buf.getChannelData(0);
+    for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*(1-i/len);
+    const s=ac.createBufferSource(); s.buffer=buf;
+    const f=ac.createBiquadFilter(); f.type='bandpass'; f.frequency.value=hz; f.Q.value=0.8;
+    const g=ac.createGain(); env(g,t0,0.005,peak,dur);
+    s.connect(f); f.connect(g); g.connect(master);
+    s.start(t0);
+  }
+  return {
+    unlock(){ensure();},
+    get muted(){return muted;},
+    toggle(){
+      muted=!muted;
+      try{localStorage.setItem('lm7.mute',muted?'1':'0');}catch(e){}
+      if(master)master.gain.value=muted?0:0.5;
+      return muted;
+    },
+    fire(){if(!ensure())return;const t=ac.currentTime;
+      tone('sawtooth',920,140,t,0.28,0.5,2400);
+      noise(t,0.22,0.35,1800);
+    },
+    flip(){if(!ensure())return;const t=ac.currentTime;
+      tone('square',520,760,t,0.06,0.25,3200);
+    },
+    hit(i){if(!ensure())return;const t=ac.currentTime;
+      const scale=[523,587,659,784,880,1047,1175,1319,1568,1760];
+      const f=scale[Math.min(i,scale.length-1)];
+      tone('sine',f,f,t,0.14,0.4);
+      tone('triangle',f*2,f*2,t,0.08,0.12);
+    },
+    win(){if(!ensure())return;const t=ac.currentTime;
+      [523,659,784,1047].forEach((f,i)=>tone('triangle',f,f,t+i*0.09,0.22,0.35));
+    },
+    lose(){if(!ensure())return;const t=ac.currentTime;
+      tone('sawtooth',160,70,t,0.35,0.3,900);
+    },
+    click(){if(!ensure())return;const t=ac.currentTime;
+      tone('sine',880,880,t,0.04,0.15);
+    },
+  };
+})();
+
+// ---------- level generation ----------
+const N=7;
+function genLevel(n){
+  const rnd=mulberry32(n*2654435761>>>0);
+  const count=Math.min(2+n, N-1);
+  const cells=[];
+  for(let y=0;y<N;y++)for(let x=0;x<N;x++)cells.push([x,y]);
+  for(let i=cells.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[cells[i],cells[j]]=[cells[j],cells[i]];}
+  const mirrors=cells.slice(0,count).map(([x,y])=>({x,y,type:rnd()<.5?0:1}));
+  return mirrors;
+}
+function cloneBoard(b){return b.map(m=>({x:m.x,y:m.y,type:m.type}));}
+
+// ---------- simulation ----------
+// Mirrors are corner reflectors: '\' (type 0) sends a beam down→right / right→down / up→left / left→up;
+// '/' (type 1) sends it down→left / left→down / up→right / right→up. Each hit flips the mirror
+// (/ ⇄ \), so a beam that revisits a cell sees the other mirror. The beam stops after bouncing
+// twice off the same mirror pair (infinite oscillation between two facing mirrors).
+// `entry` is {x, y, dx, dy}: an integer cell just outside the board edge with a unit
+// direction vector, so the beam steps cell to cell. '\\' (type 0) swaps (dx,dy);
+// '/' (type 1) negates and swaps them — same semantics as LaserSearch.java dir^=2/dir^=3.
+// Mirrors are never mutated; a per-cell flip count reproduces the reference's type flipping.
+function simulate(board, entry){
+  const map=new Map();
+  for(const m of board)map.set(m.x+','+m.y,m.type);
+  const flips=new Map();
+  let x=entry.x, y=entry.y, dx=entry.dx, dy=entry.dy;
+  const seen=new Set();
+  let hits=0, guard=0;
+  const path=[{x:x,y:y}];
+  const hitIdx=[]; // path indices where a mirror was struck (for fx timing)
+  while(guard++<1000){
+    x+=dx; y+=dy;
+    path.push({x:x,y:y});
+    if(x<0||x>=N||y<0||y>=N)break;
+    const base=map.get(x+','+y);
+    if(base===undefined)continue;
+    hits++;
+    hitIdx.push(path.length-1);
+    const c=flips.get(x+','+y)||0;
+    const type=(base^(c&1));
+    flips.set(x+','+y,c+1);
+    if(type===0){const t=dx;dx=dy;dy=t;} else {const t=dx;dx=-dy;dy=-t;}
+    const key=x+','+y+','+dx+','+dy;
+    if(seen.has(key))break;
+    seen.add(key);
+  }
+  return {hits,path,hitIdx};
+}
+function allTypes(board){return board.map(m=>m.type);}
+function maxHits(board){ // brute force over mirror flips (mirrors stay distinct cells)
+  const base=allTypes(board);
+  let best=0;
+  const n=base.length;
+  for(let mask=0;mask<(1<<n);mask++){
+    const t=base.slice();
+    for(let i=0;i<n;i++)t[i]^=((mask>>i)&1);
+    for(let lane=0;lane<N;lane++){
+      for(const e of [{x:lane,y:-1,dx:0,dy:1},{x:lane,y:N,dx:0,dy:-1},
+                       {x:-1,y:lane,dx:1,dy:0},{x:N,y:lane,dx:-1,dy:0}]){
+        const h=simulate(cloneT(board,t),e).hits;
+        if(h>best)best=h;
+      }
+    }
+  }
+  return best;
+}
+function cloneT(board,types){return board.map((m,i)=>({x:m.x,y:m.y,type:types[i]}));}
+
+// ---------- state ----------
+const KEY='laserMirrors.v1';
+let state={level:1,best:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY)); if(s&&s.level)state=s;}catch(e){}
+let board=genLevel(state.level);
+let parCache={};
+let par=parCache[state.level]!==undefined?parCache[state.level]:null;
+let selected=null; // tapped entry lane; null = center
+let side='top';    // firing edge: top|right|bottom|left
+let result=null;   // {hits,path} after a fire
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function parOf(n){if(parCache[n]===undefined)parCache[n]=maxHits(genLevel(n));return parCache[n];}
+
+// ---------- fx helpers ----------
+function spawnBurst(x,y,color,n,speed){
+  if(reduceMotion)return;
+  for(let i=0;i<n;i++){
+    const a=Math.random()*Math.PI*2, sp=speed*(.35+Math.random()*.85);
+    particles.push({x:x,y:y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,
+      born:performance.now(),life:380+Math.random()*420,
+      color:color,size:cell*(.04+Math.random()*.06)});
+  }
+}
+function startAnim(res,keepProgress){
+  const pts=res.path.map(p=>[(p.x+.5)*cell,(p.y+.5)*cell]);
+  const lens=[0];let total=0;
+  for(let i=1;i<pts.length;i++){total+=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);lens.push(total);}
+  const hitDists=res.hitIdx.map(i=>lens[i]);
+  const hitPts=res.hitIdx.map(i=>pts[i]);
+  const now=performance.now();
+  const prev=anim;
+  anim={t0:keepProgress&&prev?prev.t0:now,dur:reduceMotion?0:Math.max(.3,total/(cell*16)),
+    pts:pts,lens:lens,total:total,hitDists:hitDists,hitPts:hitPts,hitDone:keepProgress&&prev?prev.hitDone:0,
+    resolved:keepProgress&&prev?prev.resolved:false,res:res,endAt:0};
+  if(!keepProgress){
+    const em=emitterPos(side,selected===null?Math.floor(N/2):selected);
+    spawnBurst(em.x,em.y,'#41d6ff',12,cell*3);
+  }
+  ensureLoop();
+}
+function ensureLoop(){
+  if(!rafId){lastFrame=performance.now();rafId=requestAnimationFrame(tick);}
+}
+function tick(now){
+  rafId=0;
+  const dt=Math.min(.05,(now-lastFrame)/1000);lastFrame=now;
+  // advance beam + trigger hit fx
+  if(anim&&!anim.resolved){
+    const dist=anim.dur<=0?anim.total:anim.total*Math.min(1,(now-anim.t0)/(anim.dur*1000));
+    while(anim.hitDone<anim.hitDists.length&&anim.hitDists[anim.hitDone]<=dist){
+      const hp=anim.hitPts[anim.hitDone];
+      const fx=Math.floor(hp[0]/cell), fy=Math.floor(hp[1]/cell);
+      if(fx>=0&&fx<N&&fy>=0&&fy<N)flash.set(fx+','+fy,now);
+      lastHitTime=now;
+      Snd.hit(anim.hitDone);
+      anim.hitDone++;
+    }
+    if(dist>=anim.total){
+      anim.resolved=true;anim.endAt=now+450;
+      const hits=anim.res.hits,p=parOf(state.level);
+      if(hits>=p)Snd.win();else if(hits===0)Snd.lose();
+      spawnBurst(anim.pts[anim.pts.length-1][0],anim.pts[anim.pts.length-1][1],hits>=p?'#5ef2a0':'#ff6b81',hits>=p?26:10,cell*4);
+      onResult();
+    }
+  }
+  // particles
+  for(let i=particles.length-1;i>=0;i--){
+    const p=particles[i];
+    if(now-p.born>p.life){particles.splice(i,1);continue;}
+    p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.96;p.vy*=.96;
+  }
+  draw();
+  const flashLive=now-(lastHitTime||0)<400;
+  if((anim&&!anim.resolved)||particles.length||now<anim?.endAt||flashLive)ensureLoop();
+}
+let lastHitTime=0;
+
+// ---------- canvas ----------
+const cv=document.getElementById('board');
+const ctx=cv.getContext('2d');
+let dpr=1,cssSize=0,cell=0;
+// fx state
+let anim=null;        // {t0,dur,pts,lens,total,hitDists,hitPts,hitDone,resolved,res}
+let particles=[];     // {x,y,vx,vy,born,life,color,size}
+const flash=new Map(); // "x,y" -> timestamp of last mirror hit (for glow)
+const reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let rafId=0, lastFrame=0;
+function fit(){
+  dpr=Math.min(window.devicePixelRatio||1,2);
+  cssSize=cv.clientWidth||360;
+  cv.width=Math.round(cssSize*dpr);
+  cv.height=Math.round(cssSize*dpr);
+  cv.style.height=cssSize+'px';
+  cell=cssSize/N;
+  if(anim&&!anim.resolved)startAnim(anim.res,true); // rebuild pixel geometry, keep progress
+  draw();
+}
+window.addEventListener('resize',fit);
+
+function draw(){
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.clearRect(0,0,cssSize,cssSize);
+  // grid
+  ctx.strokeStyle='#1c2940'; ctx.lineWidth=1;
+  for(let i=1;i<N;i++){
+    ctx.beginPath();ctx.moveTo(i*cell,0);ctx.lineTo(i*cell,cssSize);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(0,i*cell);ctx.lineTo(cssSize,i*cell);ctx.stroke();
+  }
+  // tapped entry lane highlight
+  if(selected!==null){
+    ctx.fillStyle='rgba(65,214,255,.08)';
+    if(side==='top')ctx.fillRect(selected*cell,0,cell,cssSize);
+    else if(side==='bottom')ctx.fillRect(selected*cell,0,cell,cssSize);
+    else ctx.fillRect(0,selected*cell,cssSize,cell);
+  }
+  // beam path (progressive while animating, full once resolved)
+  const res=anim?anim.res:result;
+  if(res){
+    const pts=anim?anim.pts:res.path.map(p=>[(p.x+.5)*cell,(p.y+.5)*cell]);
+    let dist=Infinity;
+    if(anim&&!anim.resolved)dist=anim.dur<=0?anim.total:anim.total*Math.min(1,(performance.now()-anim.t0)/(anim.dur*1000));
+    // partial polyline up to dist
+    const shown=[pts[0]];
+    for(let i=1;i<pts.length;i++){
+      const segEnd=anim?anim.lens[i]:0, segStart=anim?anim.lens[i-1]:0;
+      if(!anim||segEnd<=dist){shown.push(pts[i]);}
+      else{
+        const t=(dist-segStart)/(segEnd-segStart||1);
+        shown.push([pts[i-1][0]+(pts[i][0]-pts[i-1][0])*t,pts[i-1][1]+(pts[i][1]-pts[i-1][1])*t]);
+        break;
+      }
+    }
+    if(shown.length>1){
+      ctx.save();
+      ctx.lineJoin='round'; ctx.lineCap='round';
+      ctx.shadowColor='#ff2d55'; ctx.shadowBlur=14;
+      ctx.strokeStyle='rgba(255,45,85,.55)'; ctx.lineWidth=cell*.28;
+      strokePath(shown);
+      ctx.shadowBlur=8;
+      ctx.strokeStyle='#ff5c7a'; ctx.lineWidth=cell*.14;
+      strokePath(shown);
+      ctx.shadowBlur=0;
+      ctx.strokeStyle='#ffd7e0'; ctx.lineWidth=cell*.05;
+      strokePath(shown);
+      // pulse marker at the beam tip (head of the traveling beam)
+      const tip=shown[shown.length-1];
+      ctx.beginPath();ctx.arc(tip[0],tip[1],cell*.2,0,7);
+      ctx.fillStyle='#ff2d55';ctx.fill();
+      ctx.beginPath();ctx.arc(tip[0],tip[1],cell*.1,0,7);
+      ctx.fillStyle='#fff';ctx.fill();
+      ctx.restore();
+    }
+  }
+  // particles
+  for(const p of particles){
+    const a=1-(performance.now()-p.born)/p.life;
+    if(a<=0)continue;
+    ctx.globalAlpha=a;
+    ctx.fillStyle=p.color;
+    ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,7);ctx.fill();
+  }
+  ctx.globalAlpha=1;
+  // mirrors
+  const now=performance.now();
+  for(const m of board){
+    const cx=(m.x+.5)*cell, cy=(m.y+.5)*cell, r=cell*.34;
+    const f=flash.get(m.x+','+m.y);
+    const glow=f!==undefined&&now-f<350&&!reduceMotion?(1-(now-f)/350):0;
+    ctx.save();
+    ctx.translate(cx,cy);
+    if(glow>0){ctx.shadowBlur=18*glow;ctx.shadowColor=m.type===0?'#41d6ff':'#5ef2a0';}
+    if(m.type===0){ // '\'
+      ctx.strokeStyle='#41d6ff'; ctx.lineWidth=Math.max(3,cell*.12)*(1+glow*.5); ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(-r,-r);ctx.lineTo(r,r);ctx.stroke();
+    }else{ // '/'
+      ctx.strokeStyle='#5ef2a0'; ctx.lineWidth=Math.max(3,cell*.12)*(1+glow*.5); ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(-r,r);ctx.lineTo(r,-r);ctx.stroke();
+    }
+    ctx.restore();
+  }
+  // emitter marker on the chosen side
+  const lane=selected===null?Math.floor(N/2):selected;
+  const em=emitterPos(side,lane);
+  ctx.save();
+  ctx.translate(em.x,em.y);
+  ctx.fillStyle='#41d6ff';
+  ctx.beginPath();ctx.arc(0,0,cell*.22,0,7);ctx.fill();
+  ctx.fillStyle='#0e1420';
+  ctx.font='bold '+Math.round(cell*.3)+'px system-ui';
+  ctx.textAlign='center';ctx.textBaseline='middle';
+  ctx.fillText('◉',0,1);
+  ctx.restore();
+}
+function strokePath(pts){
+  if(pts.length<2)return;
+  ctx.beginPath();ctx.moveTo(pts[0][0],pts[0][1]);
+  for(let i=1;i<pts.length;i++)ctx.lineTo(pts[i][0],pts[i][1]);
+  ctx.stroke();
+}
+// launch point + direction for a side/lane selection (cell units)
+function emitterPos(side,lane){
+  if(side==='top')return {x:(lane+.5)*cell,y:0,dx:0,dy:1};
+  if(side==='bottom')return {x:(lane+.5)*cell,y:cssSize,dx:0,dy:-1};
+  if(side==='left')return {x:0,y:(lane+.5)*cell,dx:1,dy:0};
+  return {x:cssSize,y:(lane+.5)*cell,dx:-1,dy:0};
+}
+function fire(){
+  const lane=selected===null?Math.floor(N/2):selected;
+  // entry cell just outside the edge, matching maxHits' entry points
+  let entry;
+  if(side==='top')entry={x:lane,y:-1,dx:0,dy:1};
+  else if(side==='bottom')entry={x:lane,y:N,dx:0,dy:-1};
+  else if(side==='left')entry={x:-1,y:lane,dx:1,dy:0};
+  else entry={x:N,y:lane,dx:-1,dy:0};
+  result=simulate(cloneBoard(board),entry);
+  Snd.unlock();
+  Snd.fire();
+  startAnim(result);
+}
+function onResult(){
+  const hits=result.hits;
+  const p=parOf(state.level);
+  const stars=hits>=p?3:(hits>0&&hits>=p-2)?2:1;
+  if((state.best[state.level]||0)<hits)state.best[state.level]=hits;
+  save();
+  updateHud();
+  draw();
+  showMsg(stars,hits,p);
+}
+function showMsg(stars,hits,par){
+  const el=document.getElementById('msg');
+  el.innerHTML='<div class="stars">'+'★'.repeat(stars)+'☆'.repeat(3-stars)+'</div>'
+    +'<div>Hits '+hits+' / par '+par+'</div>'
+    +'<button id="btnNext">Next level →</button>';
+  el.classList.add('show');
+  document.getElementById('btnNext').onclick=()=>{
+    Snd.click();
+    state.level++; save(); board=genLevel(state.level);
+    par=parCache[state.level]!==undefined?parCache[state.level]:null;
+    selected=null; result=null;
+    el.classList.remove('show');
+    updateHud(); draw();
+  };
+}
+function updateHud(){
+  document.getElementById('uiLevel').textContent=state.level;
+  document.getElementById('uiHits').textContent=result?result.hits:0;
+  document.getElementById('uiPar').textContent=par!==null?par:parOf(state.level);
+  document.getElementById('uiBest').textContent=state.best[state.level]!==undefined?state.best[state.level]:'–';
+}
+
+// ---------- input ----------
+cv.addEventListener('pointerdown',e=>{
+  const r=cv.getBoundingClientRect();
+  const x=Math.floor((e.clientX-r.left)/cell), y=Math.floor((e.clientY-r.top)/cell);
+  if(x<0||x>=N||y<0||y>=N)return;
+  const m=board.find(mm=>mm.x===x&&mm.y===y);
+  if(m){m.type^=1;Snd.flip();result=null;updateHud();draw();return;}
+  selected=(side==='left'||side==='right')?y:x; // tap to move the emitter
+  result=null;updateHud();draw();
+});
+document.querySelectorAll('#sides button').forEach(b=>{
+  b.onclick=()=>{
+    Snd.unlock(); Snd.click();
+    side=b.dataset.side;
+    document.querySelectorAll('#sides button').forEach(x=>x.classList.toggle('active',x===b));
+    result=null;updateHud();draw();
+  };
+});
+document.getElementById('btnFire').onclick=()=>{fire();};
+document.getElementById('btnReset').onclick=()=>{
+  Snd.unlock(); Snd.click();
+  board=genLevel(state.level); selected=null; result=null; updateHud(); draw();
+};
+document.getElementById('btnNew').onclick=()=>{
+  Snd.unlock(); Snd.click();
+  const seed=1000+Math.floor(Math.random()*1e6);
+  state.level=seed;
+  board=genLevel(seed);
+  delete parCache[seed];
+  par=null; selected=null; result=null;
+  updateHud(); draw();
+};
+const btnMute=document.getElementById('btnMute');
+function syncMuteLabel(){btnMute.textContent=Snd.muted?'🔇':'🔊';}
+btnMute.onclick=()=>{Snd.unlock(); Snd.toggle(); syncMuteLabel(); if(!Snd.muted)Snd.click();};
+syncMuteLabel();
+document.querySelector('#sides button[data-side="top"]').classList.add('active');
+
+// keyboard controls
+window.addEventListener('keydown',e=>{
+  if(e.target&&/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))return;
+  const k=e.key.toLowerCase();
+  let handled=true;
+  if(k===' '||k==='enter'){fire();}
+  else if(k==='r'){Snd.unlock();Snd.click();board=genLevel(state.level);selected=null;result=null;updateHud();draw();}
+  else if(k==='1'||k==='2'||k==='3'||k==='4'){
+    Snd.unlock();Snd.click();
+    side=['top','right','bottom','left'][+k-1];
+    document.querySelectorAll('#sides button').forEach(x=>x.classList.toggle('active',x.dataset.side===side));
+    result=null;updateHud();draw();
+  }
+  else{
+    const horiz=(side==='left'||side==='right');
+    let d=null;
+    if(horiz){ if(k==='arrowup'||k==='w')d=-1; else if(k==='arrowdown'||k==='s')d=1; }
+    else{ if(k==='arrowleft'||k==='a')d=-1; else if(k==='arrowright'||k==='d')d=1; }
+    if(d!==null){
+      const lane=selected===null?Math.floor(N/2):selected;
+      selected=Math.max(0,Math.min(N-1,lane+d));
+      result=null;updateHud();draw();
+    }
+    else handled=false;
+  }
+  if(handled)e.preventDefault();
+});
+
+fit();
+updateHud();
+</script>
+</body>
+</html>

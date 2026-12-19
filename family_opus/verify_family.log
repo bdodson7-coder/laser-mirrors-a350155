@@ -1,0 +1,32 @@
+1. simulator cross-check on the stored record boards
+   B120  n=5  sim.py T0=120  sim_indep T0=120  best port T0=120
+   B233  n=6  sim.py T0=233  sim_indep T0=233  best port T0=233
+   B428  n=7  sim.py T0=428  sim_indep T0=428  best port T0=428
+   B472  n=7  sim.py T0=472  sim_indep T0=472  best port T0=472
+   B810  n=8  sim.py T0=810  sim_indep T0=810  best port T0=810
+2. 2022 family: score, formula and interface for n = 3..16
+    n   T0 score(sim_indep)  sim.py   formula   (c, rB, rC)       interface ok
+    3           16              16        16   (16, 4, 4)   OK
+    4           38              38        38   (38, 6, 6)   OK
+    5           96              96        96   (96, 8, 8)   OK
+    6          190             190       190   (190, 10, 10)   OK
+    7          428             428       428   (428, 12, 12)   OK
+    8          810             810       810   (810, 14, 14)   OK
+    9         1768            1768      1768   (1768, 16, 16)   OK
+   10         3302            3302      3302   (3302, 18, 18)   OK
+   11         7140            7140      7140   (7140, 20, 20)   OK
+   12        13282           13282     13282   (13282, 22, 22)   OK
+   13        28640           28640     28640   (28640, 24, 24)   OK
+   14        53214           53214     53214   (53214, 26, 26)   OK
+   15       114652          114652    114652   (114652, 28, 28)   OK
+   16       212954          212954    212954   (212954, 30, 30)   OK
+3. kb2022(7) == sim.B428 : True,  kb2022(8) == sim.B810 : True
+4. best known board vs 2022, n = 7..12
+    n    2022 score   best known   (best port)   verdict
+    7          428          472   (T0=472)   BEATS 2022 (+44)
+    8          810          810   (T0=810)   = 2022
+    9         1768         1768   (T0=1768)   = 2022
+   10         3302         3302   (T0=3302)   = 2022
+   11         7140         7140   (T0=7140)   = 2022
+   12        13282        13282   (T0=13282)   = 2022
+done in 0.3s, ALL CHECKS PASSED

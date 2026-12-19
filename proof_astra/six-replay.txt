@@ -1,0 +1,8 @@
+All improvements replayed. Best 233 entry 0 steps 259 exit (-1+0j)
+\\/.\\
+/\\/\.
+/.\//\
+\.\\//
+\\/\/.
+\\\.//
+Tree identities and job counts PASS 5928953856 4989

@@ -1,0 +1,8 @@
+﻿=== 2026-12-17T21:36:36 START -DminF=190 -Dsplit=7 NsFast 7 UD 1 1 30000 0,1,2,3 381 out/ud_k1.txt
+tasks=26045 split=7 minF=190 start=0 genBest=12
+progress 130/26045 nextIdx=130 t=43s best=0
+progress 260/26045 nextIdx=260 t=110s best=0
+progress 390/26045 nextIdx=390 t=176s best=0
+progress 520/26045 nextIdx=520 t=213s best=0
+progress 650/26045 nextIdx=650 t=276s best=0
+progress 780/26045 nextIdx=780 t=351s best=0

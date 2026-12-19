@@ -1,0 +1,30 @@
+$ python percell_bound.py
+record board n=3: hits=18, visits=19: Lemma 1 and Lemma 2 hold (all orientations)
+record board n=4: hits=49, visits=50: Lemma 1 and Lemma 2 hold (all orientations)
+record board n=5: hits=120, visits=131: Lemma 1 and Lemma 2 hold (all orientations)
+record board n=6: hits=233, visits=259: Lemma 1 and Lemma 2 hold (all orientations)
+record board n=7: hits=472, visits=543: Lemma 1 and Lemma 2 hold (all orientations)
+exhaustive n=1: all 3 (board, entry) pairs satisfy the lemmas; max hits = 1
+exhaustive n=2: all 162 (board, entry) pairs satisfy the lemmas; max hits = 6
+exhaustive n=3: all 59049 (board, entry) pairs satisfy the lemmas; max hits = 18
+random boards n=4..10 (2800 boards): lemmas hold
+
+  n   a(n) known/lower  Thm A (exact max)  (5*3^n-2n^2-4n-7)/2  bound/3^n
+  1                 =1                  1                    1     0.3333
+  2                 =6                 11                   11     1.2222
+  3                =18                 49                   49     1.8148
+  4                =49                175                  175     2.1605
+  5               =120                569                  569     2.3416
+  6               =233               1771                 1771     2.4294
+  7              >=472               5401                 5401     2.4696
+  8              >=810              16319                16319     2.4873
+  9             >=1768              49105                49105     2.4948
+ 10             >=3302             147499               147499     2.4979
+ 11             >=7140             442721               442721     2.4992
+ 12            >=13282            1328431              1328431     2.4997
+ 13            >=28640            3985609              3985609     2.4999
+ 14            >=53214           11957195             11957195     2.5000
+ 15           >=114652           35872009             35872009     2.5000
+Theorem A closed form = exact maximum of the bound for n = 1..15; bound/3^n -> 5/2
+
+[exit code 0, 3.8 s]

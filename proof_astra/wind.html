@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font:14px/1.45 var(--font-sans,system-ui);color:var(--foreground,#24292f);margin:0}
+main{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center}
+.tile{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;width:144px;height:144px}
+.tile b{background:color-mix(in srgb,var(--color) 25%,transparent);display:grid;place-items:center;border-radius:3px;font-size:11px}
+.A{--color:var(--chart-1,#2085ab)}.B{--color:var(--chart-2,#e69532)}.C{--color:var(--chart-3,#49b381)}.D{--color:var(--chart-4,#975ed1)}
+.X{--color:var(--muted,#808080)}
+.row{display:grid;grid-template-columns:100px auto 50px;gap:9px;align-items:center;margin-top:10px}
+.bar{height:12px;background:var(--secondary,#eee);border-radius:3px}
+.bar div{height:12px;background:var(--chart-1,#2085ab);border-radius:3px}
+.row b{text-align:right;font-variant-numeric:tabular-nums}
+small{display:block;margin-top:10px;font-size:12px;opacity:.82}
+@media(max-width:520px){main{grid-template-columns:1fr;gap:12px}.tile{margin:auto}}
+</style></head><body><main><div class="tile"><b class="A">A</b><b class="A">A</b><b class="A">A</b><b class="A">A</b><b class="B">B</b><b class="B">B</b><b class="B">B</b><b class="A">A</b><b class="A">A</b><b class="A">A</b><b class="A">A</b><b class="B">B</b><b class="B">B</b><b class="B">B</b><b class="A">A</b><b class="A">A</b><b class="A">A</b><b class="A">A</b><b class="B">B</b><b class="B">B</b><b class="B">B</b><b class="D">D</b><b class="D">D</b><b class="D">D</b><b class="X">&bull;</b><b class="B">B</b><b class="B">B</b><b class="B">B</b><b class="D">D</b><b class="D">D</b><b class="D">D</b><b class="C">C</b><b class="C">C</b><b class="C">C</b><b class="C">C</b><b class="D">D</b><b class="D">D</b><b class="D">D</b><b class="C">C</b><b class="C">C</b><b class="C">C</b><b class="C">C</b><b class="D">D</b><b class="D">D</b><b class="D">D</b><b class="C">C</b><b class="C">C</b><b class="C">C</b><b class="C">C</b></div>
+<section><strong>7 &times; 7 global upper bounds</strong>
+<div class="row"><span>Cell flow</span><div class="bar"><div style="width:100%"></div></div><b>2,250</b></div><div class="row"><span>Rectangles</span><div class="bar"><div style="width:40.13333333333333%"></div></div><b>903</b></div><div class="row"><span>With search</span><div class="bar"><div style="width:35.111111111111114%"></div></div><b>790</b></div>
+<small>Four 3 &times; 4 rectangles share the center crossings. The best verified board scores 472.</small></section></main></body></html>

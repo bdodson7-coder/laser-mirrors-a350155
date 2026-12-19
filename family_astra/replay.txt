@@ -1,0 +1,111 @@
+m=3 top=1,3 bottom=1,3 inner=14,2,2 weight=48
+...
+...
+B.B
+m=3 top=1,3 bottom=1,3 inner=60,4,4 weight=192
+...
+BBB
+BBS
+m=3 top=1,3 bottom=1,3 inner=76,4,4 weight=240
+BBB
+S.B
+BBS
+FINAL m=3 peak=76 weight=240
+m=4 top=1,4 bottom=1,4 inner=14,2,2 weight=48
+....
+....
+....
+B..B
+m=4 top=1,4 bottom=1,4 inner=60,4,4 weight=192
+....
+....
+B.BB
+B.BS
+m=4 top=1,4 bottom=1,4 inner=76,4,4 weight=240
+....
+B.BB
+S..B
+B.BS
+m=4 top=1,4 bottom=1,4 inner=106,6,6 weight=336
+....
+B.BB
+SBBB
+BB.S
+m=4 top=1,4 bottom=1,4 inner=154,6,6 weight=480
+....
+BBBB
+.BB.
+BBSS
+m=4 top=1,4 bottom=1,4 inner=170,6,6 weight=528
+BBBB
+S..B
+.BB.
+BBSS
+FINAL m=4 peak=170 weight=528
+m=5 top=1,5 bottom=1,5 inner=14,2,2 weight=48
+.....
+.....
+.....
+.....
+B...B
+m=5 top=1,5 bottom=1,5 inner=60,4,4 weight=192
+.....
+.....
+.....
+B..BB
+B..BS
+m=5 top=1,5 bottom=1,5 inner=120,8,8 weight=384
+.....
+.....
+.....
+BBSBB
+BBSBS
+m=5 top=1,5 bottom=1,5 inner=136,8,8 weight=432
+.....
+.....
+B..BB
+SBS.B
+BBSBS
+m=5 top=1,5 bottom=1,5 inner=154,6,6 weight=480
+.....
+.....
+B.BBB
+..BB.
+B.BSS
+m=5 top=1,5 bottom=1,5 inner=186,6,6 weight=576
+.....
+.....
+BBSBB
+.B.B.
+BBBSS
+m=5 top=1,5 bottom=1,5 inner=216,8,8 weight=672
+.....
+B..BB
+SSS.S
+SBS.B
+BBSBS
+m=5 top=1,5 bottom=1,5 inner=280,8,8 weight=864
+.....
+B.BBB
+BBBBB
+SBBSS
+BBS.S
+m=5 top=1,5 bottom=1,5 inner=344,8,8 weight=1056
+.....
+BB.BB
+.BBB.
+.BBS.
+BB.SS
+m=5 top=1,5 bottom=1,5 inner=360,8,8 weight=1104
+BB.BB
+S...B
+.BBB.
+.BBS.
+BB.SS
+m=5 top=1,5 bottom=1,5 inner=408,8,8 weight=1248
+BB.BB
+.BBB.
+.S.B.
+.BBS.
+BB.SS
+FINAL m=5 peak=408 weight=1248

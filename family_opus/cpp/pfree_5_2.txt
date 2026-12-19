@@ -1,0 +1,270 @@
+FREE mid=M 1M + 0B + 0C + 0
+??.??????
+??.??????
+??ooooo??
+??ooooo??
+??ooooo??
+??ooooo??
+??ooooo??
+??????.??
+??????.??
+FREE mid=M 1M + 0B + 0C + 2
+..\??????
+??.??????
+??ooooo??
+??ooooo??
+??ooooo??
+??ooooo??
+??ooooo??
+??????.??
+??????\..
+FREE mid=M 1M + 0B + 0C + 4
+\.\??????
+??.??????
+??ooooo??
+??ooooo??
+??ooooo??
+??ooooo??
+??ooooo??
+??????.??
+??????\.\
+FREE mid=M 1M + 0B + 0C + 8
+/.\\....\
+.?.?????.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?????.?.
+\....\\./
+FREE mid=M 1M + 0B + 0C + 10
+/.\/....\
+.?.\.....
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.....\.?.
+\..../\./
+FREE mid=M 1M + 0B + 0C + 12
+/.\/....\
+...\...\.
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+.\...\...
+\..../\./
+FREE mid=M 1M + 0B + 0C + 14
+/.\/....\
+.\.\...\.
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+.\...\.\.
+\..../\./
+FREE mid=M 3M + 0B + 2C + 32
+/./\....\
+.\./../\.
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+.\\.././.
+\....\/./
+FREE mid=M 3M + 0B + 2C + 48
+/.//\...\
+.\.//./\.
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+.\\./\./.
+\...\\/./
+FREE mid=M 3M + 0B + 2C + 64
+/.//\\..\
+.\./\//\.
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+.\\//\./.
+\..\/\/./
+FREE mid=M 3M + 2B + 0C + 70
+/./\/\\\\
+./.\/\.\\
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+//.\/\.\.
+\//\/\/./
+FREE mid=M 3M + 0B + 2C + 72
+/.//\\.\?
+.\./\//.\
+..ooooo//
+..ooooo..
+..ooooo..
+..ooooo..
+\\ooooo..
+\.\//\./.
+?\.\/\/./
+FREE mid=M 3M + 2B + 0C + 74
+/./.\/.\\
+./..\/\\\
+..ooooo//
+..ooooo..
+..ooooo..
+..ooooo..
+//ooooo..
+\///\..\.
+\\./\././
+FREE mid=M 3M + 2B + 0C + 78
+/./.\/.\/
+./..\/\//
+..ooooo\/
+..ooooo\\
+..ooooo..
+//ooooo..
+\/ooooo..
+/\//\../.
+\\./\././
+FREE mid=M 3M + 2B + 0C + 80
+/./\/\\//
+./.\/\.//
+..ooooo/\
+..ooooo\\
+..ooooo..
+//ooooo..
+\/ooooo..
+//.\/\./.
+\//\/\/./
+FREE mid=M 3M + 2B + 0C + 94
+/./\/\\\\
+./.\/\.\\
+..ooooo\\
+..ooooo//
+..ooooo..
+//ooooo..
+\\ooooo..
+//.\/\.\.
+\//\/\/./
+FREE mid=M 3M + 2B + 0C + 98
+/./.\/.\\
+./..\/\\\
+..ooooo//
+..ooooo\\
+//ooooo//
+\\ooooo..
+//ooooo..
+\///\..\.
+\\./\././
+FREE mid=M 3M + 2B + 0C + 118
+/./\/\\\\
+./.\/\.\\
+..ooooo\\
+//ooooo//
+\\ooooo\\
+//ooooo//
+\\ooooo..
+//.\/\.\.
+\//\/\/./
+FREE mid=M 3M + 2B + 0C + 122
+/./.\/.\\
+./..\/\\\
+//ooooo//
+\\ooooo\\
+//ooooo//
+\\ooooo\\
+//ooooo//
+\///\..\.
+\\./\././
+FREE mid=M 5M + 0B + 4C + 60
+/\\/...\\
+/..\..\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\./../..\
+\\...\\//
+FREE mid=M 5M + 0B + 4C + 76
+/\\//..\\
+/../\.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\././\..\
+\\..\\\//
+FREE mid=M 5M + 0B + 4C + 92
+/\\/\/.\\
+/../\\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\.///\..\
+\\.\/\\//
+FREE mid=M 5M + 4B + 0C + 108
+//.\/\\\\
+/.\\/\..\
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\..\/\\./
+\\/\/\.\/
+FREE mid=M 5M + 2B + 2C + 114
+/\\???//\
+./\...\/.
+//ooooo//
+\\ooooo\\
+//ooooo//
+\\ooooo\\
+//ooooo//
+./\.../\.
+/\/???\//
+FREE mid=M 9M + 6B + 2C + 70
+\/\???/\\
+\.\...\.\
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\.\..././
+\//???\\/
+FREE mid=M 9M + 6B + 2C + 90
+/.\???/.\
+//\...\/\
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+//\...///
+/./???\./
+FREE mid=C 16M + 10B + 5C + 112
+\\.....\\
+.\\...\\.
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+.\\...//.
+\\.....//

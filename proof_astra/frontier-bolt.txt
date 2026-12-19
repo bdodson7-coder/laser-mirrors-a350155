@@ -1,0 +1,14 @@
+mode=bolt n=7 cutoff=472 K=12000 reps=12 seed=356407
+rep=1 nodes=6.849017e+13
+rep=2 nodes=1.014451e+14
+rep=3 nodes=7.751151e+13
+rep=4 nodes=7.292963e+13
+rep=5 nodes=8.454417e+13
+rep=6 nodes=8.209729e+13
+rep=7 nodes=1.064872e+14
+rep=8 nodes=1.073971e+14
+rep=9 nodes=7.456924e+13
+rep=10 nodes=7.256047e+13
+rep=11 nodes=8.212135e+13
+rep=12 nodes=1.062350e+14
+mean=8.636568e+13 SE=4.279e+12

@@ -1,0 +1,1040 @@
+DESIGN mid=B  M''= 4M + 1B + 2C + 60   B''= 0M + 0B + 1C + 12   C''= 0M + 1B + 0C + 12
+\\\.../\\
+.\\???...
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+...???\\.
+\\/...\//
+DESIGN mid=B  M''= 4M + 1B + 2C + 64   B''= 0M + 0B + 1C + 8   C''= 0M + 1B + 0C + 8
+\\/...\\\
+.\..../..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+../....\.
+\\/...\//
+DESIGN mid=B  M''= 4M + 3B + 0C + 36   B''= 0M + 0B + 1C + 12   C''= 0M + 1B + 0C + 12
+\\......\
+\\\...\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\.../\\
+\......\/
+DESIGN mid=B  M''= 4M + 3B + 0C + 36   B''= 0M + 0B + 1C + 12   C''= 0M + 1B + 0C + 12
+\.\\....\
+\..\..\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\..\..\
+\....\/./
+DESIGN mid=B  M''= 4M + 3B + 0C + 36   B''= 0M + 0B + 1C + 12   C''= 0M + 1B + 0C + 12
+\.\.\...\
+\...\.\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\.\...\
+\...\././
+DESIGN mid=B  M''= 4M + 3B + 0C + 60   B''= 0M + 0B + 1C + 20   C''= 0M + 1B + 0C + 20
+\\./\...\
+\\\/\.\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\.\//\\
+\...\/.\/
+DESIGN mid=B  M''= 4M + 3B + 0C + 36   B''= 0M + 0B + 1C + 12   C''= 0M + 1B + 0C + 12
+\.\..\..\
+\....\\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\\....\
+\..\.././
+DESIGN mid=B  M''= 4M + 3B + 0C + 60   B''= 0M + 0B + 1C + 20   C''= 0M + 1B + 0C + 20
+\\./.\..\
+\\\/.\\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\\.//\\
+\..\./.\/
+DESIGN mid=B  M''= 4M + 3B + 0C + 60   B''= 0M + 0B + 1C + 20   C''= 0M + 1B + 0C + 20
+\\../\..\
+\\\./\\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\\/./\\
+\..\/..\/
+DESIGN mid=B  M''= 4M + 3B + 0C + 60   B''= 0M + 0B + 1C + 20   C''= 0M + 1B + 0C + 20
+\.\\/\..\
+\..\/\\./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+/.\\/\..\
+\..\/\/./
+DESIGN mid=B  M''= 4M + 3B + 0C + 40   B''= 0M + 0B + 1C + 8   C''= 0M + 1B + 0C + 8
+\\......\
+/.\...\//
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/\.../.\
+\......\/
+DESIGN mid=B  M''= 4M + 3B + 0C + 64   B''= 0M + 0B + 1C + 16   C''= 0M + 1B + 0C + 16
+\\../\..\
+/.\./\\//
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/\\/./.\
+\..\/..\/
+DESIGN mid=B  M''= 4M + 3B + 0C + 64   B''= 0M + 0B + 1C + 16   C''= 0M + 1B + 0C + 16
+\\./.\..\
+/.\/.\\//
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/\\.//.\
+\..\./.\/
+DESIGN mid=B  M''= 4M + 3B + 0C + 64   B''= 0M + 0B + 1C + 16   C''= 0M + 1B + 0C + 16
+\\./\...\
+/.\/\.\//
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/\.\//.\
+\...\/.\/
+DESIGN mid=C  M''= 4M + 0B + 3C + 48   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\..\../\\
+\///..../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/..../\/\
+\\/..\../
+DESIGN mid=C  M''= 4M + 0B + 3C + 48   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\.\\../\\
+\/./..../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/...././\
+\\/..\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 48   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\...\./\\
+\//./.../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.../.\/\
+\\/.\.../
+DESIGN mid=C  M''= 4M + 0B + 3C + 64   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\..\\./\\
+\//\/.../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/...//\/\
+\\/.\/../
+DESIGN mid=C  M''= 4M + 0B + 3C + 48   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\.\.\./\\
+\/../.../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.../../\
+\\/.\././
+DESIGN mid=C  M''= 4M + 0B + 3C + 64   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\.\/\./\\
+\/.//.../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.../\./\
+\\/.\\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 48   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\....\/\\
+\//../../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../..\/\
+\\/\..../
+DESIGN mid=C  M''= 4M + 0B + 3C + 64   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\...\\/\\
+\//.\/../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/..//.\/\
+\\/\/.../
+DESIGN mid=C  M''= 4M + 0B + 3C + 64   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\..\.\/\\
+\//\./../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.././\/\
+\\/\./../
+DESIGN mid=C  M''= 4M + 0B + 3C + 80   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\..\/\/\\
+\//\//../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../\/\/\
+\\/\\/../
+DESIGN mid=C  M''= 4M + 0B + 3C + 48   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\.\..\/\\
+\/.../../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../.../\
+\\/\.././
+DESIGN mid=C  M''= 4M + 0B + 3C + 64   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\.\./\/\\
+\/..//../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../\../\
+\\/\\././
+DESIGN mid=C  M''= 4M + 0B + 3C + 64   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\.\/.\/\\
+\/././../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/../.\./\
+\\/\.\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 80   B''= 0M + 1B + 0C + 16   C''= 0M + 0B + 1C + 16
+\.\/\\/\\
+\/./\/../
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/..//\./\
+\\/\/\/./
+DESIGN mid=C  M''= 4M + 2B + 1C + 20   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\.\...\.\
+.?.???.?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?.???.?.
+\.\..././
+DESIGN mid=C  M''= 4M + 2B + 1C + 28   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\.\...\.\
+/......./
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+\.......\
+\.\..././
+DESIGN mid=C  M''= 4M + 0B + 3C + 60   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\/..\\.\
+/..../.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\....\
+\.\/..\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 60   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\/.\.\.\
+/.../..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..\...\
+\.\./.\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\/.\\\.\
+/.../\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\...\
+\.\//.\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\/./\\.\
+/...//.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\\...\
+\.\/\.\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 60   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\/\..\.\
+/../...\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/...\..\
+\.\../\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\/\\.\.\
+/../\..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/../\..\
+\.\.//\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\/\.\\.\
+/../.\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./.\..\
+\.\/./\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 92   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\/\/\\.\
+/..//\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\\..\
+\.\/\/\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\//.\\.\
+/.././.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\.\..\
+\.\/.\\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 92   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\//\\\.\
+/../\/.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\/\..\
+\.\//\\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\//\.\.\
+/..//..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..\\..\
+\.\./\\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 92   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\//\\\.\
+/..//\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\\..\
+\.\//\\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 44   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\....\.\
+/.\....\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..../.\
+\.\....//
+DESIGN mid=C  M''= 4M + 0B + 3C + 60   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\.../\.\
+/.\..\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./../.\
+\.\\...//
+DESIGN mid=C  M''= 4M + 0B + 3C + 60   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\../.\.\
+/.\.\..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.././.\
+\.\.\..//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\../\\.\
+/.\.\\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.//./.\
+\.\/\..//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\..\/\.\
+/.\.\/.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\/./.\
+\.\\/..//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\..\/\.\
+/.\.\\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.//./.\
+\.\\/..//
+DESIGN mid=C  M''= 4M + 0B + 3C + 60   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\./..\.\
+/.\\...\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/...//.\
+\.\..\.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\./\.\.\
+/.\\\..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..///.\
+\.\./\.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\./.\\.\
+/.\\.\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/././/.\
+\.\/.\.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 92   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\.//\\.\
+/.\\/\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\//.\
+\.\/\\.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\.\./\.\
+/.\\./.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.\.//.\
+\.\\././/
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\.\./\.\
+/.\\.\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/././/.\
+\.\\././/
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\.\/.\.\
+/.\\/..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..\//.\
+\.\.\/.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 92   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\.\//\.\
+/.\\/\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/./\//.\
+\.\\\/.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 76   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\.\/.\.\
+/.\\\..\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/..///.\
+\.\.\/.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 92   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\\.\/\\.\
+/.\\\\.\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.////.\
+\.\/\/.//
+DESIGN mid=C  M''= 4M + 2B + 1C + 44   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+\.\...\.\
+//.....\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\/.....\\
+\.\..././
+DESIGN mid=C  M''= 4M + 0B + 3C + 56   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\/\....\
+/../../\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//../..\
+\....\\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 56   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\.\....\
+/.\/../\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//..//.\
+\....\.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 56   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\/.\...\
+/..././\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//./...\
+\...\.\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 72   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\//\...\
+/..//./\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//./\..\
+\...\\\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 56   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\..\...\
+/.\././\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//././.\
+\...\..//
+DESIGN mid=C  M''= 4M + 0B + 3C + 72   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\.\\...\
+/.\\/./\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\//.///.\
+\...\/.//
+DESIGN mid=C  M''= 4M + 0B + 3C + 56   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\/..\..\
+/....//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///....\
+\..\..\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 72   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\/./\..\
+/...///\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///\...\
+\..\\.\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 72   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\//.\..\
+/.././/\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///.\..\
+\..\.\\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 88   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\//\\..\
+/../\//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\////\..\
+\..\/\\//
+DESIGN mid=C  M''= 4M + 0B + 3C + 56   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\...\..\
+/.\..//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///../.\
+\..\...//
+DESIGN mid=C  M''= 4M + 0B + 3C + 72   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\..\\..\
+/.\.\//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\////./.\
+\..\/..//
+DESIGN mid=C  M''= 4M + 0B + 3C + 72   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\.\.\..\
+/.\\.//\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///.//.\
+\..\././/
+DESIGN mid=C  M''= 4M + 0B + 3C + 88   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\.\/\..\
+/.\\///\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\///\//.\
+\..\\/.//
+DESIGN mid=C  M''= 4M + 2B + 1C + 20   B''= 0M + 1B + 0C + 4   C''= 0M + 0B + 1C + 4
+.???????.
+\.\...\.\
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+.?ooooo?.
+\.\..././
+.???????.
+DESIGN mid=C  M''= 4M + 0B + 3C + 52   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\....\.\\
+\//../\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\..\/\
+\\./..../
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\...\\.\\
+\//.\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\/.\/\
+\\.//.../
+DESIGN mid=C  M''= 4M + 0B + 3C + 52   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\...\..\\
+\//./.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.\.\/\
+\\../.../
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\...\/.\\
+\//.//\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\\.\/\
+\\.\/.../
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\..\.\.\\
+\//\./\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\./\/\
+\\././../
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\..\\..\\
+\//\/.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.\/\/\
+\\..//../
+DESIGN mid=C  M''= 4M + 0B + 3C + 84   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\..\\/.\\
+\//\//\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\\/\/\
+\\.\//../
+DESIGN mid=C  M''= 4M + 0B + 3C + 84   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\..\/\.\\
+\//\//\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\\/\/\
+\\./\/../
+DESIGN mid=C  M''= 4M + 0B + 3C + 52   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\..\...\\
+\///..\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\..\\/\
+\\.../../
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\..\/..\\
+\////.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.\\\/\
+\\..\/../
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\..\./.\\
+\///./\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\.\\/\
+\\.\./../
+DESIGN mid=C  M''= 4M + 0B + 3C + 84   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\..\\/.\\
+\///\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\/\\/\
+\\.\//../
+DESIGN mid=C  M''= 4M + 0B + 3C + 36   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\....\\
+\/....\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\..../\
+\\...././
+DESIGN mid=C  M''= 4M + 0B + 3C + 52   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\../.\\
+\/...\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/.../\
+\\.\.././
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\.//.\\
+\/../\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/\../\
+\\.\\././
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\./\.\\
+\/../\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/\../\
+\\./\././
+DESIGN mid=C  M''= 4M + 0B + 3C + 52   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\./..\\
+\/..\.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\./../\
+\\..\././
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\.//.\\
+\/..\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\/../\
+\\.\\././
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\/./.\\
+\/./.\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/.\./\
+\\.\.\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\/.\.\\
+\/./.\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\/.\./\
+\\./.\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\//..\\
+\/./\.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\./\./\
+\\..\\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 84   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\///.\\
+\/./\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\/\./\
+\\.\\\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\/\..\\
+\/./\.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\./\./\
+\\../\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 84   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\/\/.\\
+\/./\\\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\//\./\
+\\.\/\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 52   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\/...\\
+\/.\..\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.././\
+\\...\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\//..\\
+\/.\/.\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\.\/./\
+\\..\\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 68   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\/./.\\
+\/.\./\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\././\
+\\.\.\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 84   B''= 0M + 1B + 0C + 12   C''= 0M + 0B + 1C + 12
+\.\/\/.\\
+\/.\\/\./
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+/.\\//./\
+\\.\/\/./
+DESIGN mid=C  M''= 4M + 0B + 3C + 72   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\.\.../\\
+//....\\/
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+\\\....\\
+\\\..././
+DESIGN mid=C  M''= 16M + 10B + 5C + 112   B''= 0M + 1B + 0C + 8   C''= 0M + 0B + 1C + 8
+\\.....\\
+.\\...\\.
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+..ooooo..
+.\\...//.
+\\.....//

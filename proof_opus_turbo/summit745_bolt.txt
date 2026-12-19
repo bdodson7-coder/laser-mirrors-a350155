@@ -1,0 +1,8 @@
+n=7 mode=bolt target=745 workers=2 split=8 lanes=8
+tables n=7 hollow=0 setup=2.6771 direct=36 largestScore=468 full=531441
+setup=2.6820 jobs=7974
+col=0 nodes=362775181 cuts=144784049 leaves=97066072 jobs=1245 identity=PASS
+col=1 nodes=321555571 cuts=129532794 leaves=84837587 jobs=1884 identity=PASS
+col=2 nodes=291258598 cuts=118042989 leaves=76129410 jobs=2331 identity=PASS
+col=3 nodes=267490774 cuts=109262152 leaves=69065031 jobs=2514 identity=PASS
+done=true proved=true upper=745 nodes=1243080124 jobs=7974 searchSec=53.066 Mnodes/s=23.425 cpuSec=97.500 Mnodes/cpu-s=12.750 wallIncludingSetup=55.748

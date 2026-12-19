@@ -1,0 +1,9 @@
+emptyFirst=false
+n=7 h=3 w=4 setup=0.9127 full=531441 largestScore=468
+entry=0 coarse=903 precise=902 reflected=903
+entry=1 coarse=903 precise=901 reflected=901
+entry=2 coarse=903 precise=899 reflected=900
+entry=3 coarse=903 precise=897 reflected=897
+n=7 gate=0 stride=1 initial=472 done=false best=472 nodes=36241408 cuts=5263862 leaves=18897058 tests=17344349 sec=5.002032 Mnodes/s=7.245
+target=472 proved=false
+n=7 gate=99 stride=1 initial=0 done=false best=232 nodes=118964224 cuts=0 leaves=79309458 tests=0 sec=5.000370 Mnodes/s=23.791

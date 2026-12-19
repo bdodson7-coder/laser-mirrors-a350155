@@ -1,0 +1,7 @@
+# n=7 init=472 threads=65536 block=128 hollow=True regs=40 lmem=8 setup=1.84s tablesMiB=1664
+t=    10.0s nodes=4.3497e+09 rate=  433.40M/s active=65536 queue=56115 budget=1153 best=472 launches=68 splits=11
+t=    20.1s nodes=8.8478e+09 rate=  439.56M/s active=65536 queue=55601 budget=1137 best=472 launches=135 splits=11
+t=    30.2s nodes=1.3378e+10 rate=  442.70M/s active=65536 queue=55253 budget=1142 best=472 launches=202 splits=11
+t=    40.3s nodes=1.7752e+10 rate=  440.37M/s active=65536 queue=54927 budget=1131 best=472 launches=269 splits=11
+t=    50.5s nodes=2.2143e+10 rate=  438.90M/s active=65536 queue=54657 budget=1134 best=472 launches=336 splits=11
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 26494988673, "cuts": 7927279322, "leaves": 9735228815, "wall": 60.08706930000335, "rate_M": 440.9432675225936, "identity": null, "launches": 400, "splits": 11, "threads": 65536, "hollow": true, "peakMiB": 1842, "regs": 40}

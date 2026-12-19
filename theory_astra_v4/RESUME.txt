@@ -1,0 +1,77 @@
+A350155 round 4 handoff, 2026-12-18
+===================================
+
+All searches stopped. Only the six-state result is a new upper bound.
+For all n >= 1, a(n) <= 23.421 * (2.31259761)^n.
+See THEOREM_V4.txt and standalone.py. The file is byte-identical to the
+clean run in sol_global/clean (SHA256 B11909F7DDE7688B4004B4DC8022E4C28B5062E616B4A67F27C0C565B6ACE706).
+verification.txt records PASS. The two tables have unchanged integer entries.
+The correction has q=2. The lower growth bound remains 2.
+
+Run from theory_astra_v4 in Windows PowerShell, or repeat this setup after
+changing into any subdirectory below. Use the existing Python 3.13 with SciPy
+for searches and append the compiler directory so MSYS Python does not win.
+
+    [System.Diagnostics.Process]::GetCurrentProcess().PriorityClass='Idle'
+    [System.Diagnostics.Process]::GetCurrentProcess().ProcessorAffinity=255
+    $env:TEMP=$env:TMP=$env:TMPDIR=$PWD.Path
+    $env:OMP_NUM_THREADS=$env:OPENBLAS_NUM_THREADS=$env:MKL_NUM_THREADS='1'
+    $env:PATH="$env:PATH;C:\msys64\ucrt64\bin"
+
+1. Verified result. Copy standalone.py alone to a writable clean directory
+under v4, set the working directory and run python -B standalone.py --fast.
+The slower default is pure Python. The fast run checked 98 clips and
+87,421,248 transitions for each integer table, all 18 rational beam
+inequalities, all rational summations, and 56 board rotations for n=1..14.
+The printed factor is exactly 23421/1000. audit.py independently reconstructs
+the 18 tests from incoming states and checks table identity with v3, then
+reuses recorded local caps for the global arithmetic and replays (audit.log).
+The GPU cross-check below also matched both ordinary full-window caps.
+
+2. Full 4x4 at 2.31. Loaded v3 sol_rect/deep_m2_iter219.npy (1741 x 740,
+SHA256 3A1F00861A3AB01B3886CC88FFDA2305D7AE2F90CC2A1CEBF7A80FDC02306538).
+Four CPU workers split separation across masks with bounded graph cache.
+The latest completed save after resumed iteration 349 is deep_m2.npy
+(1648 x 740 int32, SHA256 4B276C994B170AAFC4DB7762A12553405D6EBA883822BBC0A000409887F3B045)
+and deep_m2.order (33280 distinct transpose representatives). Row pruning
+explains the lower count. At iteration 350 the LP objective was 528586.113
+with 76 more violated cuts, unsaved. The pool was fully loaded but separation
+stops early on violations. No feasibility or impossibility result. See resume.log.
+Resume using the existing DLL or rebuild it and run from this folder:
+
+    g++ -std=c++17 -O3 -march=native -static -shared deep.cpp -o deep.dll
+    python -B -u deep.py m 2 2.31 > next.log 2> next.err
+
+Save a copy of both checkpoint files first if retaining this exact iteration.
+2.30 and 2.29 were queued but never reached. If a candidate appears, use
+rounding.py and rebase.py to explore integer charges. The copied v3 verify.py,
+four.cpp and bundle.py are discovery helpers only. Adapt their old assertions
+and correction data before testing any new table. Require a fresh clean run.
+
+3. Seam synchronization. See sol_sync/NOTES.txt. In sol_sync with setup above
+run python -B -u search.py l 15 2.3125 2.3126. l15.npy has 2129 saved rows.
+Last unsaved iteration 15 at 2.3125 returned 129 violations at 4000/8448 masks.
+Perimeter and adjacent pair snapshots have no certificate yet. No multi-step
+order proof or larger-than-4x4 search was completed.
+
+4. Global extension. See sol_global/NOTES.txt. The 486-state neighborhood
+and table mixtures did not beat the six-state threshold numerically. The
+joint LP at 2.31 reported infeasible at round 3, with no exact obstruction.
+From sol_global run python -B joint.py l 2.310 2.311 2.312 2.3125 to reload
+v3 sharp_l2.npy. Additional in-memory cuts did not persist. The exploratory
+script samples only 1024 masks, so any candidate still needs full checking.
+
+5. Method limit. sol_limit/NOTES.txt proves a fixed finite collection of
+bounded window histories cannot uniformly charge a positive multiple of
+2^(-s) at every depth s. Each nested ring adds at least 2 to that weighted
+crossing total. This leaves the actual base and any strict gap above 2 open.
+Run python -B verify.py from sol_limit to replay both resets and the exact
+seam counts through 7 rings, n=17. See sol_limit/verification.txt.
+
+6. Optional GPU audit only. From v4 first check nvidia-smi for idle GPU.
+    ..\.venv\Scripts\python.exe -B cross.py ..\theory_astra_v3\primary.json ..\theory_astra_v3\correction.json
+RTX 3060 Ti, 3% utilization and 679 MiB used at start. Independent backwards
+integer relaxation (cross.cu via cudart.py) checked 76,527,504 full-window
+visits per table and reproduced 53194219007 and 34955873754 in 0.90 and
+0.57 seconds respectively, excluding startup. No GPU process remains.
+The portable proof requires neither CUDA nor any numerical solver.

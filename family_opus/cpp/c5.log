@@ -1,0 +1,25 @@
+[0s] new best 3A=36 (A=12.000) c=2 rB=2 rC=2
+[0s] new best 3A=72 (A=24.000) c=12 rB=4 rC=4
+[0s] new best 3A=120 (A=40.000) c=24 rB=8 rC=8
+[0s] new best 3A=132 (A=44.000) c=28 rB=8 rC=8
+[0s] new best 3A=144 (A=48.000) c=34 rB=6 rC=6
+[0s] new best 3A=168 (A=56.000) c=42 rB=6 rC=6
+[0s] new best 3A=192 (A=64.000) c=48 rB=8 rC=8
+[0s] new best 3A=240 (A=80.000) c=64 rB=8 rC=8
+[0s] new best 3A=288 (A=96.000) c=80 rB=8 rC=8
+[1s] new best 3A=300 (A=100.000) c=84 rB=8 rC=8
+[1s] new best 3A=336 (A=112.000) c=96 rB=8 rC=8
+DONE m=5 prefix= nodes=36708415 leaves=24472277 compatible=4087 best3A=336 bestC=96 time=1.0s
+top 3A values:
+  3A=336 : 1
+  3A=300 : 4
+  3A=288 : 5
+  3A=264 : 3
+  3A=252 : 28
+  3A=240 : 17
+  3A=228 : 149
+  3A=216 : 45
+  3A=204 : 210
+  3A=192 : 188
+  3A=180 : 571
+  3A=168 : 136

@@ -1,0 +1,16 @@
+# v2 n=7 init=600 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=1.29s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128, "FCACHE": 2, "SYM": 1}
+# tables=tables\n7_313_422 prices P=3,1,3 H=4,2,2 kernel=kernel_v3.cu
+t=    10.1s nodes=2.4470e+10 rate= 2427.93M/s active=29184 queue=2413 budget=15784 best=600 launches=74 splits=11
+t=    20.2s nodes=4.9485e+10 rate= 2454.28M/s active=29184 queue=23131 budget=15672 best=600 launches=141 splits=12
+t=    30.2s nodes=7.4289e+10 rate= 2456.33M/s active=29184 queue=4239 budget=15524 best=600 launches=208 splits=12
+t=    40.3s nodes=9.8946e+10 rate= 2453.15M/s active=29184 queue=29432 budget=14598 best=600 launches=275 splits=13
+t=    50.4s nodes=1.2341e+11 rate= 2447.88M/s active=29184 queue=12102 budget=14714 best=600 launches=342 splits=13
+t=    60.5s nodes=1.4778e+11 rate= 2442.72M/s active=29184 queue=41854 budget=14688 best=600 launches=409 splits=14
+t=    70.6s nodes=1.7203e+11 rate= 2437.54M/s active=29184 queue=20238 budget=14887 best=600 launches=476 splits=14
+t=    80.7s nodes=1.9618e+11 rate= 2432.33M/s active=29184 queue=2548 budget=15094 best=600 launches=543 splits=14
+t=    90.7s nodes=2.2044e+11 rate= 2429.29M/s active=29184 queue=22056 budget=15061 best=600 launches=610 splits=15
+t=   100.8s nodes=2.4446e+11 rate= 2424.56M/s active=29184 queue=44133 budget=14681 best=600 launches=677 splits=16
+t=   110.9s nodes=2.6836e+11 rate= 2419.60M/s active=29184 queue=8570 budget=14542 best=600 launches=744 splits=16
+t=   121.0s nodes=2.9215e+11 rate= 2414.67M/s active=29184 queue=8131 budget=14752 best=600 launches=811 splits=17
+t=   131.1s nodes=3.1581e+11 rate= 2409.49M/s active=29184 queue=21120 budget=14839 best=600 launches=878 splits=19
+{"n": 7, "init": 600, "done": true, "best": 600, "nodes": 335563634191, "cuts": 110139120780, "leaves": 113569968680, "symskips": 6, "roots": [0, 1, 2, 3], "wall": 139.919925400005, "rate_M": 2398.254810611756, "identity": true, "launches": 939, "splits": 31, "threads": 29184, "hollow": true, "peakMiB": 1717, "regs": 80, "setup": 1.29}

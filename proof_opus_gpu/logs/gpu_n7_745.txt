@@ -1,0 +1,4 @@
+# n=7 init=745 threads=131072 block=256 hollow=False regs=40 lmem=0 setup=0.88s tablesMiB=832
+{"n": 7, "init": 745, "done": true, "best": 745, "nodes": 1243075972, "cuts": 501619856, "leaves": 327097460, "wall": 3.0831037999960245, "rate_M": 403.18978945879246, "identity": true, "launches": 27, "splits": 26, "threads": 131072, "hollow": false, "peakMiB": 1185, "regs": 40}
+# n=7 init=745 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=1.33s tablesMiB=1664
+{"n": 7, "init": 745, "done": true, "best": 745, "nodes": 874209760, "cuts": 352381372, "leaves": 230425136, "wall": 2.7232619999995222, "rate_M": 321.01566430264637, "identity": true, "launches": 25, "splits": 24, "threads": 131072, "hollow": true, "peakMiB": 2017, "regs": 40}

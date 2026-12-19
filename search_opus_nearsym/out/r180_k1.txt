@@ -1,0 +1,4 @@
+SUMMARY R180 n=7 k=1 roots=0,1 minF=190 tasksDone=2256/2256 (startIdx=0, last claimed=2256) timedOut=false nodes=3107681078 leaves=6215357926 Bleaves=96 ms=985115
+best two-sided valid total=428 (incl. palindromic leaves seen), best invalid any-port two-sided=311
+two-sided valid histogram top: 304:4 302:4 287:8 250:4 242:4 236:4 234:4 222:4 220:8 219:4 208:4 205:8 198:12 195:4
+distinct boards >= 381: 0

@@ -1,0 +1,8 @@
+DESIGN mid=R1T-1  M0T0''=4M0T0+2R1B0+1R1T-1+20  R1B0''=0M0T0+1R1B0+0R1T-1+4  R1T-1''=0M0T0+0R1B0+1R1T-1+4
+\\...\\
+.ooooo.
+.ooooo.
+.ooooo.
+.ooooo.
+.ooooo.
+\\...//

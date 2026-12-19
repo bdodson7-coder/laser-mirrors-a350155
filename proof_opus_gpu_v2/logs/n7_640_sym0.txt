@@ -1,0 +1,6 @@
+# v2 n=7 init=640 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=1.43s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128, "FCACHE": 2, "SYM": 0}
+t=    10.1s nodes=2.5973e+10 rate= 2579.45M/s active=29184 queue=4078 budget=16265 best=640 launches=74 splits=12
+t=    20.1s nodes=5.4115e+10 rate= 2687.88M/s active=29184 queue=34436 budget=18470 best=640 launches=141 splits=14
+t=    30.2s nodes=8.0152e+10 rate= 2650.76M/s active=29184 queue=13426 budget=15768 best=640 launches=208 splits=15
+t=    40.3s nodes=1.0547e+11 rate= 2615.73M/s active=29041 queue=46264 budget=15720 best=640 launches=275 splits=18
+{"n": 7, "init": 640, "done": true, "best": 640, "nodes": 121552056757, "cuts": 41900922992, "leaves": 39133781514, "symskips": 0, "roots": [0, 1, 2, 3], "wall": 47.1975345000028, "rate_M": 2575.389965698161, "identity": true, "launches": 323, "splits": 30, "threads": 29184, "hollow": true, "peakMiB": 1717, "regs": 80, "setup": 1.43}

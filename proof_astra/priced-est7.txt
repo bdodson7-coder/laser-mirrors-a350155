@@ -1,0 +1,77 @@
+n=7 K=8000 reps=12 gate=0 stride=1 seed=20261224
+quantiles depth=0 count=4 cut=0 p50=903 p90=903 p99=903
+depth=0 rawPrior=4.0000 live=4.0000 before=4.0000 rejected=0.0000 after=4.0000
+depth=1 rawPrior=16.000 live=11.000 before=11.000 rejected=0.0000 after=11.000
+depth=2 rawPrior=49.000 live=24.000 before=24.000 rejected=0.0000 after=24.000
+depth=3 rawPrior=121.00 live=62.000 before=62.000 rejected=0.0000 after=62.000
+depth=4 rawPrior=307.00 live=155.00 before=155.00 rejected=0.0000 after=155.00
+quantiles depth=5 count=402 cut=0 p50=819 p90=886 p99=907
+depth=5 rawPrior=772.00 live=402.00 before=402.00 rejected=0.0000 after=402.00
+depth=6 rawPrior=1978.0 live=1019.0 before=1019.0 rejected=0.0000 after=1019.0
+depth=7 rawPrior=5035.0 live=2658.0 before=2658.0 rejected=0.0000 after=2658.0
+depth=8 rawPrior=13009 live=6841.0 before=6841.0 rejected=0.0000 after=6841.0
+depth=9 rawPrior=33532 live=17629 before=17629 rejected=4.4073 after=17625
+quantiles depth=10 count=8000 cut=6 p50=729 p90=816 p99=890
+depth=10 rawPrior=86419 live=44864 before=44847 rejected=16.824 after=44830
+depth=11 rawPrior=2.2101e+05 live=1.1385e+05 before=1.1372e+05 rejected=128.08 after=1.1359e+05
+depth=12 rawPrior=5.6255e+05 live=2.8480e+05 before=2.8402e+05 rejected=534.00 after=2.8349e+05
+depth=13 rawPrior=1.4170e+06 live=7.1126e+05 before=7.0761e+05 rejected=2222.7 after=7.0539e+05
+depth=14 rawPrior=3.5507e+06 live=1.7609e+06 before=1.7457e+06 rejected=10786 after=1.7349e+06
+quantiles depth=15 count=8000 cut=176 p50=643 p90=753 p99=837
+depth=15 rawPrior=8.8334e+06 live=4.3360e+06 before=4.2764e+06 rejected=37940 after=4.2384e+06
+depth=16 rawPrior=2.1841e+07 live=1.0641e+07 before=1.0402e+07 rejected=1.3833e+05 after=1.0263e+07
+depth=17 rawPrior=5.3765e+07 live=2.5954e+07 before=2.4967e+07 rejected=3.8606e+05 after=2.4581e+07
+depth=18 rawPrior=1.3163e+08 live=6.2847e+07 before=5.9327e+07 rejected=1.4140e+06 after=5.7913e+07
+depth=19 rawPrior=3.2016e+08 live=1.5022e+08 before=1.3895e+08 rejected=4.1122e+06 after=1.3484e+08
+quantiles depth=20 count=8000 cut=1068 p50=568 p90=684 p99=777
+depth=20 rawPrior=7.7082e+08 live=3.5707e+08 before=3.1824e+08 rejected=1.1248e+07 after=3.0699e+08
+depth=21 rawPrior=1.8420e+09 live=8.3782e+08 before=7.1937e+08 rejected=3.1942e+07 after=6.8743e+08
+depth=22 rawPrior=4.3555e+09 live=1.9473e+09 before=1.5846e+09 rejected=7.7405e+07 after=1.5072e+09
+depth=23 rawPrior=1.0197e+10 live=4.4871e+09 before=3.4298e+09 rejected=2.0977e+08 after=3.2200e+09
+depth=24 rawPrior=2.3659e+10 live=1.0214e+10 before=7.2675e+09 rejected=5.2093e+08 after=6.7465e+09
+quantiles depth=25 count=8000 cut=3162 p50=496 p90=615 p99=715
+depth=25 rawPrior=5.4301e+10 live=2.3114e+10 before=1.4949e+10 rejected=1.2308e+09 after=1.3718e+10
+depth=26 rawPrior=1.2364e+11 live=5.1497e+10 before=3.0177e+10 rejected=2.7229e+09 after=2.7454e+10
+depth=27 rawPrior=2.7813e+11 live=1.1250e+11 before=5.8990e+10 rejected=5.8357e+09 after=5.3154e+10
+depth=28 rawPrior=6.1562e+11 live=2.4379e+11 before=1.1376e+11 rejected=1.3470e+10 after=1.0029e+11
+depth=29 rawPrior=1.3470e+12 live=5.2370e+11 before=2.1020e+11 rejected=2.5334e+10 after=1.8486e+11
+quantiles depth=30 count=8000 cut=5474 p50=432 p90=548 p99=643
+depth=30 rawPrior=2.9181e+12 live=1.0964e+12 before=3.7909e+11 rejected=4.9613e+10 after=3.2947e+11
+depth=31 rawPrior=6.2074e+12 live=2.2851e+12 before=6.6810e+11 rejected=9.4260e+10 after=5.7384e+11
+depth=32 rawPrior=1.3063e+13 live=4.6867e+12 before=1.1652e+12 rejected=1.7399e+11 after=9.9124e+11
+depth=33 rawPrior=2.7123e+13 live=9.3734e+12 before=1.8934e+12 rejected=3.0698e+11 after=1.5864e+12
+depth=34 rawPrior=5.5243e+13 live=1.8324e+13 before=2.8975e+12 rejected=4.7184e+11 after=2.4256e+12
+quantiles depth=35 count=8000 cut=7057 p50=371 p90=481 p99=575
+depth=35 rawPrior=1.1021e+14 live=3.5234e+13 before=4.6465e+12 rejected=9.5573e+11 after=3.6908e+12
+depth=36 rawPrior=2.1592e+14 live=6.5950e+13 before=6.8588e+12 rejected=1.3190e+12 after=5.5398e+12
+depth=37 rawPrior=4.1377e+14 live=1.1943e+14 before=1.0151e+13 rejected=1.9706e+12 after=8.1808e+12
+depth=38 rawPrior=7.7205e+14 live=2.0992e+14 before=1.3881e+13 rejected=2.8340e+12 after=1.1047e+13
+depth=39 rawPrior=1.4018e+15 live=3.5477e+14 before=1.7517e+13 rejected=5.0998e+12 after=1.2417e+13
+quantiles depth=40 count=8000 cut=7768 p50=315 p90=416 p99=508
+depth=40 rawPrior=2.4661e+15 live=5.8120e+14 before=1.9616e+13 rejected=6.0300e+12 after=1.3586e+13
+depth=41 rawPrior=4.2097e+15 live=9.0820e+14 before=2.0207e+13 rejected=6.5845e+12 after=1.3623e+13
+depth=42 rawPrior=6.9343e+15 live=1.3293e+15 before=2.0437e+13 rejected=6.6463e+12 after=1.3791e+13
+depth=43 rawPrior=1.0922e+16 live=1.8407e+15 before=1.9327e+13 rejected=6.9026e+12 after=1.2425e+13
+depth=44 rawPrior=1.6444e+16 live=2.3674e+15 before=1.4796e+13 rejected=6.5103e+12 after=8.2858e+12
+quantiles depth=45 count=8000 cut=7976 p50=255 p90=348 p99=439
+depth=45 rawPrior=2.3546e+16 live=2.7441e+15 before=1.0633e+13 rejected=4.8021e+12 after=5.8312e+12
+depth=46 rawPrior=3.1779e+16 live=2.8885e+15 before=7.5823e+12 rejected=3.9717e+12 after=3.6106e+12
+depth=47 rawPrior=4.0444e+16 live=2.3646e+15 before=3.6106e+12 rejected=1.8053e+12 after=1.8053e+12
+depth=48 rawPrior=4.7538e+16 live=1.5186e+15 before=1.8053e+12 rejected=7.2212e+11 after=1.0832e+12
+rep=1 raw=5.20937e+16 pruned=3.63645e+14 tests=1.78515e+14 cuts=5.73001e+13 leaves=3.47291e+16 elapsed=1.542
+rep=2 raw=5.66773e+16 pruned=3.16361e+14 tests=1.52832e+14 cuts=4.73787e+13 leaves=3.77849e+16 elapsed=1.924
+rep=3 raw=5.91934e+16 pruned=2.57460e+14 tests=1.24474e+14 cuts=3.86537e+13 leaves=3.94623e+16 elapsed=2.311
+rep=4 raw=5.97242e+16 pruned=4.17750e+14 tests=2.00984e+14 cuts=6.17343e+13 leaves=3.98161e+16 elapsed=2.663
+rep=5 raw=5.47710e+16 pruned=3.01286e+14 tests=1.40680e+14 cuts=4.02514e+13 leaves=3.65140e+16 elapsed=3.014
+rep=6 raw=5.67646e+16 pruned=3.32015e+14 tests=1.58888e+14 cuts=4.82159e+13 leaves=3.78431e+16 elapsed=3.342
+rep=7 raw=6.02022e+16 pruned=4.04259e+14 tests=1.94728e+14 cuts=5.99752e+13 leaves=4.01348e+16 elapsed=3.681
+rep=8 raw=5.27183e+16 pruned=2.61428e+14 tests=1.19235e+14 cuts=3.20919e+13 leaves=3.51456e+16 elapsed=3.990
+rep=9 raw=6.00240e+16 pruned=4.46640e+14 tests=2.13924e+14 cuts=6.50438e+13 leaves=4.00160e+16 elapsed=4.316
+rep=10 raw=5.08704e+16 pruned=2.77200e+14 tests=1.25559e+14 cuts=3.31587e+13 leaves=3.39136e+16 elapsed=4.662
+rep=11 raw=5.06239e+16 pruned=3.02141e+14 tests=1.44145e+14 cuts=4.34312e+13 leaves=3.37493e+16 elapsed=4.972
+rep=12 raw=5.97237e+16 pruned=4.28267e+14 tests=2.05137e+14 cuts=6.23813e+13 leaves=3.98158e+16 elapsed=5.309
+raw mean=5.61156e+16 SE=1.09e+15
+pruned mean=3.42371e+14 SE=1.95e+13
+tests mean=1.63258e+14 SE=9.86e+12
+cuts mean=4.91347e+13 SE=3.42e+12
+leaves mean=3.74104e+16 SE=7.23e+14

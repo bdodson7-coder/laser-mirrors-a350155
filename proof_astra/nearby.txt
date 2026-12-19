@@ -1,0 +1,5 @@
+edits=0 count=1 best=472
+edits=1 count=98 best=472
+edits=2 count=4704 best=255
+edits=3 count=147392 best=241
+edits=4 count=3390016 best=236

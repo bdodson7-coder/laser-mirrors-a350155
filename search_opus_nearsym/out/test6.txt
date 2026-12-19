@@ -1,0 +1,21 @@
+total=233
+col=0 hits=233 brokenPairs=2
+V
+\\/.\\
+/\\/\.
+/.\//\
+\.\\//
+\\/\/.
+\\\.//
+SUMMARY UD n=6 k=2 roots=0,1,2 minF=117 tasksDone=5746/5746 (startIdx=0, last claimed=5746) timedOut=false nodes=172668797 leaves=351058768 Bleaves=348 ms=15062
+best two-sided valid total=233 (incl. palindromic leaves seen), best invalid any-port two-sided=166
+two-sided valid histogram top: 233:1 210:1 199:1 189:1 182:1 178:2 176:1 175:1 174:2 172:2 170:2 168:2 166:3 165:1 164:3 162:2 161:3 160:3 159:2 158:4 157:3 156:7 155:1 154:8 153:1 152:5 151:2 150:6 149:4 148:7
+distinct boards >= 226: 1
+col=0 hits=233 brokenPairs=2
+V
+\\/.\\
+/\\/\.
+/.\//\
+\.\\//
+\\/\/.
+\\\.//

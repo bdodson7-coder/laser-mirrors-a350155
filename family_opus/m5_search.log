@@ -1,0 +1,89 @@
+[0.0s] new best compatible core: c=2 rB=2 rC=2
+.....
+.....
+.....
+.....
+\...\
+[0.0s] new best compatible core: c=12 rB=4 rC=4
+.....
+.....
+.....
+\..\\
+\..\/
+[0.0s] new best compatible core: c=24 rB=8 rC=8
+.....
+.....
+.....
+\\/\\
+\\/\/
+[0.1s] new best compatible core: c=28 rB=8 rC=8
+.....
+.....
+\..\\
+/\/.\
+\\/\/
+[0.1s] new best compatible core: c=34 rB=6 rC=6
+.....
+.....
+\.\\\
+..\\.
+\.\//
+[0.1s] new best compatible core: c=42 rB=6 rC=6
+.....
+.....
+\\/\\
+.\.\.
+\\\//
+[0.2s] new best compatible core: c=48 rB=8 rC=8
+.....
+\..\\
+///./
+/\/.\
+\\/\/
+[0.2s] new best compatible core: c=50 rB=6 rC=6
+.....
+\..\\
+/\/.\
+\\.\/
+\\\//
+[0.2s] new best compatible core: c=64 rB=8 rC=8
+.....
+\.\\\
+\\\\\
+/\\//
+\\/./
+[0.3s] new best compatible core: c=80 rB=8 rC=8
+.....
+\\.\\
+.\\\.
+.\\/.
+\\.//
+[0.7s] new best compatible core: c=84 rB=8 rC=8
+\\.\\
+/...\
+.\\\.
+.\\/.
+\\.//
+[0.8s] new best compatible core: c=96 rB=8 rC=8
+\\.\\
+.\\\.
+./.\.
+.\\/.
+\\.//
+DONE m=5 nodes=36708415 leaves=24472277 leavesBR=1601776 compatible=4087 bestAny=120 bestBR=108 bestCompatible=96 time=1.0s
+histogram of compatible scores (top 15):
+  c=96 : 1
+  c=86 : 1
+  c=84 : 3
+  c=80 : 5
+  c=70 : 17
+  c=68 : 8
+  c=66 : 6
+  c=64 : 12
+  c=62 : 72
+  c=60 : 33
+  c=58 : 63
+  c=56 : 35
+  c=54 : 76
+  c=52 : 92
+  c=50 : 139

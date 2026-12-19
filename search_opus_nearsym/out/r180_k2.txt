@@ -1,0 +1,42 @@
+total=382
+col=0 hits=382 brokenPairs=2
+V
+\\...\\
+.\\\\\.
+.\\/.\.
+.\\.\/.
+./.\//.
+.\\///.
+\\...//
+total=428
+col=0 hits=428 brokenPairs=2
+V
+\\...\\
+.\\.\\.
+..\\\..
+../.\..
+..\\/..
+.\\.//.
+\\...//
+SUMMARY R180 n=7 k=2 roots=0,1 minF=190 tasksDone=5708/5708 (startIdx=0, last claimed=5708) timedOut=false nodes=27358682830 leaves=54717355582 Bleaves=3660 ms=7393762
+best two-sided valid total=428 (incl. palindromic leaves seen), best invalid any-port two-sided=312
+two-sided valid histogram top: 428:4 382:4 380:4 378:4 370:4 368:4 364:4 354:4 350:4 340:4 330:12 328:8 326:8 322:16 320:4 318:4 314:4 312:8 310:12 306:20 304:28 302:8 300:12 298:12 297:4 296:12 294:16 292:16 290:12 288:4
+distinct boards >= 381: 2
+col=0 hits=428 brokenPairs=2
+V
+\\...\\
+.\\.\\.
+..\\\..
+../.\..
+..\\/..
+.\\.//.
+\\...//
+col=0 hits=382 brokenPairs=2
+V
+\\...\\
+.\\\\\.
+.\\/.\.
+.\\.\/.
+./.\//.
+.\\///.
+\\...//

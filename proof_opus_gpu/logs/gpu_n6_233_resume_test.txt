@@ -1,0 +1,3 @@
+# resumed ckpt/test6.pt: prior wall 5.4s, nodes so far 3,370,143,996
+# n=6 init=233 threads=131072 block=256 hollow=False regs=40 lmem=0 setup=0.52s tablesMiB=10
+{"n": 6, "init": 233, "done": true, "best": 233, "nodes": 5734084167, "cuts": 1241719537, "leaves": 2581003242, "wall": 8.889540800002578, "rate_M": 645.0371617618694, "identity": true, "launches": 64, "splits": 25, "threads": 131072, "hollow": false, "peakMiB": 452, "regs": 40}

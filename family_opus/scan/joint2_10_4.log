@@ -1,0 +1,3 @@
+P=('T', 0) Q=('T', 0) TIMEOUT nodes=30000001 accepted=0 t=34
+P=('T', 0) Q=('T', 1) TIMEOUT nodes=30000001 accepted=0 t=69
+P=('T', 0) Q=('T', 'c') TIMEOUT nodes=30000001 accepted=0 t=104

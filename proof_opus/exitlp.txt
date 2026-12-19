@@ -1,0 +1,2 @@
+exitLP n=3 inc=18 best=18 complete=True decisionNodes=47 sec=1.2
+exitLP n=4 inc=49 best=49 complete=True decisionNodes=2826 sec=79.9

@@ -1,0 +1,10 @@
+# v2 n=7 init=640 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=1.34s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128}
+# tables=./\proof_opus_gpu_v2\tables\n7_313_422 prices P=3,1,3 H=4,2,2 kernel=kernel_v3.cu
+{"n": 7, "init": 640, "done": false, "best": 640, "nodes": 21545736906, "cuts": 8052944740, "leaves": 6310612188, "symskips": 5, "roots": [0, 1, 2, 3], "wall": 9.261683600001561, "rate_M": 2326.3304855281785, "identity": null, "launches": 66, "splits": 14, "threads": 29184, "hollow": true, "peakMiB": 1749, "regs": 80, "setup": 1.34}
+# resumed ckpt/resume_test.pt: prior wall 9.1s, nodes so far 21,545,736,906
+# v2 n=7 init=640 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=1.36s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128}
+# tables=./\proof_opus_gpu_v2\tables\n7_313_422 prices P=3,1,3 H=4,2,2 kernel=kernel_v3.cu
+# resumed ckpt/resume_test.pt: prior wall 15.2s, nodes so far 36,711,231,303
+# v2 n=7 init=640 threads=29184 block=128 blocks/SM=6 hollow=True regs=80 lmem=0 smem=15120 setup=1.38s tablesMiB=1664 defs={"NSIDE": 7, "HOLLOW": 1, "BLK": 128}
+# tables=./\proof_opus_gpu_v2\tables\n7_313_422 prices P=3,1,3 H=4,2,2 kernel=kernel_v3.cu
+{"n": 7, "init": 640, "done": true, "best": 640, "nodes": 59546907317, "cuts": 20999429799, "leaves": 18698508412, "symskips": 5, "roots": [0, 1, 2, 3], "wall": 25.073730500007514, "rate_M": 2374.8722718776194, "identity": true, "launches": 172, "splits": 29, "threads": 29184, "hollow": true, "peakMiB": 1746, "regs": 80, "setup": 1.38}

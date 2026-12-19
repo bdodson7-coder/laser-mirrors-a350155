@@ -1,0 +1,15 @@
+$ python verify_certificates.py
+cert_k1_g3_1.json: k=1 gamma=3 (=3.000000) weights=[1]
+   12 transitions OK (6 tight);  E = 2 = 2.0000;  theta = 1 = 1.0000;  H = 0 = 0.0000
+cert_k2_g79_10.json: k=2 gamma=79/10 (=7.900000) weights=[49, 20]
+   648 transitions OK (218 tight);  E = 436 = 436.0000;  theta = 4 = 4.0000;  H = 2 = 2.0000
+cert_k2_g8_1.json: k=2 gamma=8 (=8.000000) weights=[5, 2]
+   648 transitions OK (218 tight);  E = 44 = 44.0000;  theta = 4 = 4.0000;  H = 2 = 2.0000
+cert_k3_g19773_1000.json: k=3 gamma=19773/1000 (=19.773000) weights=[10000000, 4806424, 1765514]
+   236196 transitions OK (58162 tight);  E = 311103796 = 311103796.0000;  theta = 13 = 13.0000;  H = 8 = 8.0000
+cert_k3_g791_40.json: k=3 gamma=791/40 (=19.775000) weights=[100000, 48065, 17655]
+   236196 transitions OK (132 tight);  E = 101785797/20 = 5089289.8500;  theta = 13 = 13.0000;  H = 8 = 8.0000
+cert_k2_exact_3p2sqrt6.json: gamma = 3 + 2 sqrt6, weights (sqrt6, 1): 648 transitions OK (222 tight); spread(phi) = 4/5 + 4/5*sqrt6 ~ 2.7596
+ALL CERTIFICATES VERIFIED
+
+[exit code 0, 3.4 s]

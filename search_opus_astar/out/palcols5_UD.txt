@@ -1,0 +1,28 @@
+PalCols n=5 class=UD EXHAUSTIVE leaves=183226 ms=52
+col=0 best=120 leaves=84448
+score=120 resim=120 OK col=0
+V    
+\\\.\
+/\\\\
+/./\\
+\/\//
+\\/./
+
+col=1 best=114 leaves=59936
+score=114 resim=114 OK col=1
+ V   
+/\.\\
+/\//\
+./\\.
+\\/\/
+\\.//
+
+col=2 best=110 leaves=38842
+score=110 resim=110 OK col=2
+  V  
+//\\\
+//./\
+\/\\/
+.\\/.
+\\\//
+

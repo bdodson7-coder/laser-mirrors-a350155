@@ -1,0 +1,4 @@
+# resumed ckpt/n7_472.pt: prior wall 300.2s, nodes so far 139,102,240,928
+# n=7 init=472 threads=131072 block=256 hollow=True regs=40 lmem=8 setup=8.31s tablesMiB=1664
+t=   310.2s nodes=1.4375e+11 rate=  463.33M/s active=131072 queue=174061 budget=601 best=472 launches=2064 splits=12
+{"n": 7, "init": 472, "done": false, "best": 472, "nodes": 148310572812, "cuts": 43124707819, "leaves": 55747444663, "wall": 321.90922529999807, "rate_M": 460.7217226340263, "identity": null, "launches": 2130, "splits": 12, "threads": 131072, "hollow": true, "peakMiB": 2262, "regs": 40}
